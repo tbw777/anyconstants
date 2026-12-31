@@ -1,5 +1,9 @@
 # anyconstants
 
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.tbw777/anyconstants?label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.tbw777/anyconstants)
+[![Javadoc](https://javadoc.io/badge2/io.github.tbw777/anyconstants/javadoc.svg)](https://javadoc.io/doc/io.github.tbw777/anyconstants/1.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
+
 **Compile-time constants for Java 8. Inlined by javac at every use site.**
 
 A Java 8 library of named, compile-time constants built from official
@@ -94,20 +98,9 @@ compile-time model.
 
 ## Install
 
-The build coordinates are:
+The library is published on [Maven Central](https://central.sonatype.com/artifact/io.github.tbw777/anyconstants/1.0).
 
-```text
-io.github.tbw777:anyconstants:1.0
-```
-
-The project is not published to Maven Central yet. Publish it to your configured
-GitHub Packages or external Maven repository, or install it locally:
-
-```powershell
-.\gradlew.bat publishToMavenLocal
-```
-
-Then use the normal coordinates:
+Maven:
 
 ```xml
 <dependency>
@@ -115,6 +108,12 @@ Then use the normal coordinates:
   <artifactId>anyconstants</artifactId>
   <version>1.0</version>
 </dependency>
+```
+
+Gradle:
+
+```groovy
+implementation 'io.github.tbw777:anyconstants:1.0'
 ```
 
 The Java package root is `org.anyconstants`, a neutral namespace independent of
