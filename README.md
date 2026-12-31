@@ -460,9 +460,6 @@ Do not edit files under `src/main/java/` manually. Edit a manual TSV under
 [`constants-src/README.md`](constants-src/README.md) documents the manual TSV
 format.
 
-CI in [.github/workflows/ci.yml](.github/workflows/ci.yml) runs the tests and
-`verifyConstants` on JDK 8 and 17.
-
 ## Design boundaries
 
 Only scalar compile-time values are emitted: primitives and `String`. Values
