@@ -49,6 +49,7 @@ dependencies {
 }
 
 def generatedSourcesTsvDir = "$buildDir/generated/constants-sources-tsv"
+def centralStagingDir = layout.buildDirectory.dir('central-staging')
 def projectUrl = 'https://github.com/tbw777/anyconstants'
 def projectDescription = 'Java 8 library of grouped compile-time constants from IANA, Unicode/CLDR, tzdb, ISO datasets and curated tables.'
 
@@ -135,6 +136,10 @@ publishing {
     }
   }
   repositories {
+    maven {
+      name = 'CentralStaging'
+      url = centralStagingDir.get().asFile.toURI()
+    }
     def githubRepository = System.getenv('GITHUB_REPOSITORY')
     def githubActor = System.getenv('GITHUB_ACTOR')
     def githubToken = System.getenv('GITHUB_TOKEN')
@@ -164,12 +169,58 @@ publishing {
   }
 }
 
+tasks.register('cleanCentralStaging', Delete) {
+  delete centralStagingDir
+}
+
+tasks.named('publishMavenJavaPublicationToCentralStagingRepository') {
+  dependsOn tasks.named('cleanCentralStaging')
+}
+
 def signingKey = System.getenv('SIGNING_KEY')
 def signingPassword = System.getenv('SIGNING_PASSWORD')
 if (signingKey) {
   signing {
     useInMemoryPgpKeys(signingKey, signingPassword == null ? '' : signingPassword)
     sign publishing.publications.mavenJava
+  }
+}
+
+tasks.register('centralBundle', Zip) {
+  group = 'publishing'
+  description = 'Builds a signed Maven Central deployment bundle.'
+  dependsOn tasks.named('publishMavenJavaPublicationToCentralStagingRepository')
+  archiveFileName = "anyconstants-${project.version}-central-bundle.zip"
+  destinationDirectory = layout.buildDirectory.dir('distributions')
+  from(centralStagingDir.get().asFile) {
+    exclude '**/maven-metadata.xml*'
+  }
+  doFirst {
+    def versionDir = new File(
+        centralStagingDir.get().asFile,
+        "${project.group.toString().replace('.', '/')}/anyconstants/${project.version}"
+    )
+    def base = "anyconstants-${project.version}"
+    [
+        base + '.pom',
+        base + '.module',
+        base + '.jar',
+        base + '-sources.jar',
+        base + '-javadoc.jar'
+    ].each { name ->
+      def artifact = new File(versionDir, name)
+      if (!artifact.isFile()) {
+        throw new GradleException("Central bundle is missing ${name}.")
+      }
+      if (!new File(versionDir, name + '.asc').isFile()) {
+        throw new GradleException("Central bundle is missing ${name}.asc. Set SIGNING_KEY and SIGNING_PASSWORD and build a signed release.")
+      }
+      ['.md5', '.sha1'].each { suffix ->
+        if (!new File(versionDir, name + suffix).isFile()) {
+          throw new GradleException("Central bundle is missing ${name}${suffix}.")
+        }
+      }
+    }
   }
 }
 
