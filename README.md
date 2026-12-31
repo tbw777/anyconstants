@@ -490,31 +490,6 @@ Registry-specific boundaries are intentional:
 Each profile's row and field counts make these selections reviewable and
 detect upstream changes.
 
-## Publishing
-
-```powershell
-# local Maven repository
-.\gradlew.bat publishToMavenLocal
-
-# version override for a local or CI publication
-.\gradlew.bat "-PreleaseVersion=1.0" publish
-```
-
-The project publishes the main jar, sources jar, Javadoc jar, POM and Gradle
-module metadata. GitHub Packages is enabled by `GITHUB_REPOSITORY`,
-`GITHUB_ACTOR` and `GITHUB_TOKEN`; a generic repository is enabled by
-`MAVEN_REPO_URL`, `MAVEN_REPO_USERNAME` and `MAVEN_REPO_PASSWORD`. Signing is
-enabled by `SIGNING_KEY` and optionally `SIGNING_PASSWORD`.
-
-Pushing a tag such as `v1.0` runs
-[.github/workflows/release.yml](.github/workflows/release.yml), which derives
-version `1.0`, tests the build and publishes it.
-
-The main, sources and Javadoc jars embed [LICENSE.txt](LICENSE.txt),
-[NOTICE.md](NOTICE.md), and the upstream license texts for the Countries
-Dataset, Unicode, CLDR and tzdb; the main jar also embeds the source manifests.
-For a local release-version override, pass `-PreleaseVersion=<version>`.
-
 ## License
 
 The library code and project documentation are licensed under the MIT License;
