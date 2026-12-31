@@ -462,9 +462,7 @@ Do not edit files under `src/main/java/` manually. Edit a manual TSV under
 format.
 
 CI in [.github/workflows/ci.yml](.github/workflows/ci.yml) runs the tests and
-`verifyConstants` on JDK 8 and 17. The release workflow in
-[.github/workflows/release.yml](.github/workflows/release.yml) tests and
-publishes a version from a `v*` tag.
+`verifyConstants` on JDK 8 and 17.
 
 ## Design boundaries
 
