@@ -1,0 +1,56 @@
+# Source: ISO 4217 currency codes, current list (list-one.xml, published 2026-09-17), SIX Group / ISO 4217 maintenance agency:
+# https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml
+# Note: values are ISO 4217 numeric codes as decimal integers; strFormat=iso3 makes the generated *_STR field zero-padded to three digits.
+name	type	value	strFormat
+NUM_USD	int	840	iso3
+NUM_EUR	int	978	iso3
+NUM_CNY	int	156	iso3
+NUM_JPY	int	392	iso3
+NUM_GBP	int	826	iso3
+NUM_RUB	int	643	iso3
+NUM_INR	int	356	iso3
+NUM_KRW	int	410	iso3
+NUM_AUD	int	36	iso3
+NUM_CAD	int	124	iso3
+NUM_CHF	int	756	iso3
+NUM_BRL	int	986	iso3
+NUM_HKD	int	344	iso3
+NUM_SGD	int	702	iso3
+NUM_NZD	int	554	iso3
+NUM_SEK	int	752	iso3
+NUM_NOK	int	578	iso3
+NUM_DKK	int	208	iso3
+NUM_PLN	int	985	iso3
+NUM_CZK	int	203	iso3
+NUM_HUF	int	348	iso3
+NUM_RON	int	946	iso3
+NUM_TRY	int	949	iso3
+NUM_ZAR	int	710	iso3
+NUM_MXN	int	484	iso3
+NUM_ARS	int	32	iso3
+NUM_CLP	int	152	iso3
+NUM_COP	int	170	iso3
+NUM_PEN	int	604	iso3
+NUM_ILS	int	376	iso3
+NUM_AED	int	784	iso3
+NUM_SAR	int	682	iso3
+NUM_QAR	int	634	iso3
+NUM_KWD	int	414	iso3
+NUM_THB	int	764	iso3
+NUM_IDR	int	360	iso3
+NUM_MYR	int	458	iso3
+NUM_PHP	int	608	iso3
+NUM_VND	int	704	iso3
+NUM_EGP	int	818	iso3
+NUM_NGN	int	566	iso3
+NUM_KES	int	404	iso3
+NUM_PKR	int	586	iso3
+NUM_BDT	int	50	iso3
+NUM_UAH	int	980	iso3
+NUM_KZT	int	398	iso3
+NUM_XAU	int	959	iso3
+NUM_XDR	int	960	iso3
+# Source: ISO 4217 historic currencies (list-three.xml, published 2026-01-01), SIX Group:
+# https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-three.xml
+# Note: NUM_BGN (975) is a withdrawn code (withdrawn 2026-01), retained because the class has this field.
+NUM_BGN	int	975	iso3

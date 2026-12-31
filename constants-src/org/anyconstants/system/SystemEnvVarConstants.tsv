@@ -1,0 +1,73 @@
+# Environment variable names. Values are the variable names themselves, as passed to System.getenv.
+# Source: POSIX.1-2017 Chapter 8 "Environment Variables" (HOME, LOGNAME, PATH, PWD, SHELL, TMPDIR, TZ, LANG, LC_ALL)
+#   https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap08.html
+# Source: Microsoft Learn "Recognized Environment Variables" (Windows variables)
+#   https://learn.microsoft.com/windows/deployment/usmt/usmt-recognized-environment-variables
+#   Windows names are case-insensitive; Microsoft's conventional mixed-case spellings are used for
+#   ProgramData, ProgramFiles, ProgramFiles(x86), SystemDrive, SystemRoot, windir and ComSpec.
+# Source: Java toolchain conventions: CLASSPATH/JAVA_HOME (java command docs), JDK_HOME/JRE_HOME,
+#   MAVEN_HOME (Maven), GRADLE_HOME (Gradle), ANT_HOME (Ant), CATALINA_HOME (Tomcat), TOMCAT_HOME.
+# Source: AWS CLI environment variables (AWS_*), Git environment variables (GIT_SSH_COMMAND, GIT_ASKPASS),
+#   Docker CLI (DOCKER_HOST), Kubernetes (KUBECONFIG).
+# Source: dynamic linkers (LD_LIBRARY_PATH, DYLD_LIBRARY_PATH) and the Windows SDK (LIB, INCLUDE).
+# Note: GIT_HOME is a conventional/custom variable name; Git itself documents GIT_DIR and GIT_EXEC_PATH,
+#   not GIT_HOME. It is kept because the field name fixes the value and the class is a name catalogue.
+name	type	value	strFormat
+PATH	String	PATH	
+CLASSPATH	String	CLASSPATH	
+JAVA_HOME	String	JAVA_HOME	
+JDK_HOME	String	JDK_HOME	
+JRE_HOME	String	JRE_HOME	
+MAVEN_HOME	String	MAVEN_HOME	
+GRADLE_HOME	String	GRADLE_HOME	
+ANT_HOME	String	ANT_HOME	
+CATALINA_HOME	String	CATALINA_HOME	
+TOMCAT_HOME	String	TOMCAT_HOME	
+HOME	String	HOME	
+USER	String	USER	
+LOGNAME	String	LOGNAME	
+SHELL	String	SHELL	
+PWD	String	PWD	
+LANG	String	LANG	
+LC_ALL	String	LC_ALL	
+TMPDIR	String	TMPDIR	
+TZ	String	TZ	
+USERNAME	String	USERNAME	
+USERPROFILE	String	USERPROFILE	
+USERDOMAIN	String	USERDOMAIN	
+HOMEDRIVE	String	HOMEDRIVE	
+HOMEPATH	String	HOMEPATH	
+TEMP	String	TEMP	
+TMP	String	TMP	
+APPDATA	String	APPDATA	
+LOCALAPPDATA	String	LOCALAPPDATA	
+PROGRAMDATA	String	ProgramData	
+PROGRAMFILES	String	ProgramFiles	
+PROGRAMFILES_X86	String	ProgramFiles(x86)	
+SYSTEMDRIVE	String	SystemDrive	
+SYSTEMROOT	String	SystemRoot	
+WINDIR	String	windir	
+COMSPEC	String	ComSpec	
+PATHEXT	String	PATHEXT	
+COMPUTERNAME	String	COMPUTERNAME	
+NUMBER_OF_PROCESSORS	String	NUMBER_OF_PROCESSORS	
+PROCESSOR_ARCHITECTURE	String	PROCESSOR_ARCHITECTURE	
+OS	String	OS	
+HTTP_PROXY	String	HTTP_PROXY	
+HTTPS_PROXY	String	HTTPS_PROXY	
+NO_PROXY	String	NO_PROXY	
+LD_LIBRARY_PATH	String	LD_LIBRARY_PATH	
+DYLD_LIBRARY_PATH	String	DYLD_LIBRARY_PATH	
+LIB	String	LIB	
+INCLUDE	String	INCLUDE	
+GIT_HOME	String	GIT_HOME	
+GIT_SSH_COMMAND	String	GIT_SSH_COMMAND	
+GIT_ASKPASS	String	GIT_ASKPASS	
+AWS_ACCESS_KEY_ID	String	AWS_ACCESS_KEY_ID	
+AWS_SECRET_ACCESS_KEY	String	AWS_SECRET_ACCESS_KEY	
+AWS_SESSION_TOKEN	String	AWS_SESSION_TOKEN	
+AWS_REGION	String	AWS_REGION	
+AWS_DEFAULT_REGION	String	AWS_DEFAULT_REGION	
+AWS_PROFILE	String	AWS_PROFILE	
+DOCKER_HOST	String	DOCKER_HOST	
+KUBECONFIG	String	KUBECONFIG	

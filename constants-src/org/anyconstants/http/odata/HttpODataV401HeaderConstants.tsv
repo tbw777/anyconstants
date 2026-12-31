@@ -1,0 +1,9 @@
+# Source: OData Version 4.01, Part 1: Protocol, Section 8 "Header Fields", https://docs.oasis-open.org/odata/odata/v4.01/odata-v4.01-part1-protocol.html.
+# OData 4.01 names the EntityId and Isolation headers without the OData- prefix; OData-Version and OData-MaxVersion keep it.
+name	type	value	strFormat
+ODATA_VERSION	String	OData-Version	
+ODATA_MAX_VERSION	String	OData-MaxVersion	
+ENTITY_ID	String	EntityId	
+ISOLATION	String	Isolation	
+ASYNC_RESULT	String	AsyncResult	
+SCHEMA_VERSION	String	SchemaVersion	

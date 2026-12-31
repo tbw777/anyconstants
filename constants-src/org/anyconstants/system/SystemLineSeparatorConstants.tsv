@@ -1,0 +1,15 @@
+# Literal line separator strings and their lengths.
+# Source: JLS 3.4 "Line Terminators" (CR, LF, CR LF) and java.lang.System#lineSeparator() javadoc;
+#   POSIX.1-2017 Base Definitions 3.143 "Line" (LF), Windows CRLF convention, classic Mac OS CR convention.
+# Convention used by this class: UNIX/LF = \n, WINDOWS/CRLF = \r\n, MAC_CLASSIC/CR = \r.
+# SYSTEM_LINE is intentionally omitted: System.lineSeparator() returns a runtime-dependent value.
+name	type	value	strFormat
+LF	String	\n	
+CR	String	\r	
+CRLF	String	\r\n	
+UNIX	String	\n	
+WINDOWS	String	\r\n	
+MAC_CLASSIC	String	\r	
+LF_LENGTH	int	1	
+CR_LENGTH	int	1	
+CRLF_LENGTH	int	2	

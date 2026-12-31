@@ -1,0 +1,15 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+CONTENT_TYPE	String	Content-Type	
+CONTENT_LENGTH	String	Content-Length	
+CONTENT_ENCODING	String	Content-Encoding	
+CONTENT_LANGUAGE	String	Content-Language	
+CONTENT_LOCATION	String	Content-Location	
+CONTENT_RANGE	String	Content-Range	
+CONTENT_DISPOSITION	String	Content-Disposition	
+CONTENT_BASE	String	Content-Base	
+CONTENT_ID	String	Content-ID	
+CONTENT_MD5	String	Content-MD5	
+CONTENT_TRANSFER_ENCODING	String	Content-Transfer-Encoding	

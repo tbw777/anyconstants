@@ -1,0 +1,12 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+BASIC_PREFIX	String	Basic 	
+DIGEST_PREFIX	String	Digest 	
+BEARER_PREFIX	String	Bearer 	
+NEGOTIATE_PREFIX	String	Negotiate 	
+NTLM_PREFIX	String	NTLM 	
+OAUTH_PREFIX	String	OAuth 	
+AWS4_HMAC_SHA256_PREFIX	String	AWS4-HMAC-SHA256 	

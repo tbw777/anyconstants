@@ -1,0 +1,19 @@
+# Source: java.lang.Long limits and sizes; Java Language Specification integer types.
+# https://docs.oracle.com/javase/8/docs/api/java/lang/Long.html
+name	type	value	strFormat
+MAX_VALUE	long	9223372036854775807	
+MIN_VALUE	long	-9223372036854775808	
+SIZE	int	64	
+BYTES	int	8	
+ZERO	long	0	
+ONE	long	1	
+TWO	long	2	
+TEN	long	10	
+HUNDRED	long	100	
+THOUSAND	long	1000	
+MILLION	long	1000000	
+BILLION	long	1000000000	
+TRILLION	long	1000000000000	
+QUADRILLION	long	1000000000000000	
+MAX_POWER_OF_TWO	long	4611686018427387904	
+MIN_POWER_OF_TWO	long	-9223372036854775808	

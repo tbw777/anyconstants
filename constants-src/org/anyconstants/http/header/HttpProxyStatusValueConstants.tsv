@@ -1,0 +1,31 @@
+# Source: RFC 9209 "The Proxy-Status HTTP Response Header Field" and IANA HTTP Proxy-Status Error Types registry.
+# https://www.rfc-editor.org/rfc/rfc9209
+# https://www.iana.org/assignments/http-proxy-status/http-proxy-status.xhtml
+# Section: Proxy-Status error types.
+name	type	value	strFormat
+NEXT_HOP	String	next_hop	
+CONNECTION_REFUSED	String	connection_refused	
+CONNECTION_TERMINATED	String	connection_terminated	
+CONNECTION_TIMEOUT	String	connection_timeout	
+CONTENT_LENGTH_MISMATCH	String	content_length_mismatch	
+DNS_ERROR	String	dns_error	
+DNS_TIMEOUT	String	dns_timeout	
+DESTINATION_IP_PROHIBITED	String	destination_ip_prohibited	
+DESTINATION_IP_UNROUTABLE	String	destination_ip_unroutable	
+HTTP_PROTOCOL_ERROR	String	http_protocol_error	
+HTTP_REQUEST_DENIED	String	http_request_denied	
+HTTP_REQUEST_ERROR	String	http_request_error	
+HTTP_REQUEST_INVALID	String	http_request_invalid	
+HTTP_REQUEST_REJECTED	String	http_request_rejected	
+HTTP_RESPONSE_ERROR	String	http_response_error	
+HTTP_RESPONSE_INCOMPLETE	String	http_response_incomplete	
+HTTP_RESPONSE_INVALID	String	http_response_invalid	
+HTTP_RESPONSE_TRAILER_INVALID	String	http_response_trailer_invalid	
+HTTP_UPGRADE_FAILED	String	http_upgrade_failed	
+PROXY_INTERNAL_RESPONSE	String	proxy_internal_response	
+PROXY_INTERNAL_ERROR	String	proxy_internal_error	
+PROXY_CONFIGURATION_ERROR	String	proxy_configuration_error	
+PROXY_LOOP_DETECTED	String	proxy_loop_detected	
+TLS_CERTIFICATE_ERROR	String	tls_certificate_error	
+TLS_ALERT_RECEIVED	String	tls_alert_received	
+TLS_UNEXPECTED_ERROR	String	tls_unexpected_error	

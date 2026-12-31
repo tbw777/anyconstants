@@ -1,0 +1,73 @@
+// Generated from org/anyconstants/tls/TlsExtensionTypeConstants.tsv by anyconstants generator. Do not edit.
+package org.anyconstants.tls;
+
+public final class TlsExtensionTypeConstants {
+    private TlsExtensionTypeConstants() {}
+
+    public static final int SERVER_NAME = 0;
+    public static final int MAX_FRAGMENT_LENGTH = 1;
+    public static final int CLIENT_CERTIFICATE_URL = 2;
+    public static final int TRUSTED_CA_KEYS = 3;
+    public static final int TRUNCATED_HMAC = 4;
+    public static final int STATUS_REQUEST = 5;
+    public static final int USER_MAPPING = 6;
+    public static final int CLIENT_AUTHZ = 7;
+    public static final int SERVER_AUTHZ = 8;
+    public static final int CERT_TYPE = 9;
+    public static final int SUPPORTED_GROUPS_RENAMED_FROM_ELLIPTIC_CURVES = 10;
+    public static final int EC_POINT_FORMATS = 11;
+    public static final int SRP = 12;
+    public static final int SIGNATURE_ALGORITHMS = 13;
+    public static final int USE_SRTP = 14;
+    public static final int HEARTBEAT = 15;
+    public static final int APPLICATION_LAYER_PROTOCOL_NEGOTIATION = 16;
+    public static final int STATUS_REQUEST_V2 = 17;
+    public static final int SIGNED_CERTIFICATE_TIMESTAMP = 18;
+    public static final int CLIENT_CERTIFICATE_TYPE = 19;
+    public static final int SERVER_CERTIFICATE_TYPE = 20;
+    public static final int PADDING = 21;
+    public static final int ENCRYPT_THEN_MAC = 22;
+    public static final int EXTENDED_MAIN_SECRET = 23;
+    public static final int TOKEN_BINDING = 24;
+    public static final int CACHED_INFO = 25;
+    public static final int TLS_LTS = 26;
+    public static final int COMPRESS_CERTIFICATE = 27;
+    public static final int RECORD_SIZE_LIMIT = 28;
+    public static final int PWD_PROTECT = 29;
+    public static final int PWD_CLEAR = 30;
+    public static final int PASSWORD_SALT = 31;
+    public static final int TICKET_PINNING = 32;
+    public static final int TLS_CERT_WITH_EXTERN_PSK = 33;
+    public static final int DELEGATED_CREDENTIAL = 34;
+    public static final int SESSION_TICKET_RENAMED_FROM_SESSIONTICKET_TLS = 35;
+    public static final int TLMSP = 36;
+    public static final int TLMSP_PROXYING = 37;
+    public static final int TLMSP_DELEGATE = 38;
+    public static final int SUPPORTED_EKT_CIPHERS = 39;
+    public static final int PRE_SHARED_KEY = 41;
+    public static final int EARLY_DATA = 42;
+    public static final int SUPPORTED_VERSIONS = 43;
+    public static final int COOKIE = 44;
+    public static final int PSK_KEY_EXCHANGE_MODES = 45;
+    public static final int CERTIFICATE_AUTHORITIES = 47;
+    public static final int OID_FILTERS = 48;
+    public static final int POST_HANDSHAKE_AUTH = 49;
+    public static final int SIGNATURE_ALGORITHMS_CERT = 50;
+    public static final int KEY_SHARE = 51;
+    public static final int TRANSPARENCY_INFO = 52;
+    public static final int CONNECTION_ID_DEPRECATED = 53;
+    public static final int CONNECTION_ID = 54;
+    public static final int EXTERNAL_ID_HASH = 55;
+    public static final int EXTERNAL_SESSION_ID = 56;
+    public static final int QUIC_TRANSPORT_PARAMETERS = 57;
+    public static final int TICKET_REQUEST = 58;
+    public static final int DNSSEC_CHAIN = 59;
+    public static final int SEQUENCE_NUMBER_ENCRYPTION_ALGORITHMS = 60;
+    public static final int RRC = 61;
+    public static final int TLS_FLAGS = 62;
+    public static final int DANE_CLIENTID = 63;
+    public static final int TRUST_ANCHORS_TEMPORARY_REGISTERED_2026_11_18_EXPIRES_2027_11_18 = 51764;
+    public static final int ECH_OUTER_EXTENSIONS = 64768;
+    public static final int ENCRYPTED_CLIENT_HELLO = 65037;
+    public static final int RENEGOTIATION_INFO = 65281;
+}

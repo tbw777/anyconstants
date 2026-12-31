@@ -1,0 +1,5 @@
+# Source: NIST FIPS 186-4/186-5 (DSA key sizes L=1024/2048/3072) and Oracle JDK 17 Security Developer's Guide "SunDSA/SunEC provider" DSA key-size restrictions: https://docs.oracle.com/en/java/javase/17/security/oracle-providers.html
+name	type	value	strFormat
+DSA_1024	int	1024	
+DSA_2048	int	2048	
+DSA_3072	int	3072	

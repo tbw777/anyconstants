@@ -1,0 +1,12 @@
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Standard Options for Java (-enableassertions/-ea, -disableassertions/-da,
+#          -enablesystemassertions/-esa, -disablesystemassertions/-dsa)
+name	type	value	strFormat
+ENABLE_ASSERTIONS	String	-ea	
+ENABLE_ASSERTIONS_LONG	String	-enableassertions	
+DISABLE_ASSERTIONS	String	-da	
+DISABLE_ASSERTIONS_LONG	String	-disableassertions	
+ENABLE_SYSTEM_ASSERTIONS	String	-esa	
+ENABLE_SYSTEM_ASSERTIONS_LONG	String	-enablesystemassertions	
+DISABLE_SYSTEM_ASSERTIONS	String	-dsa	
+DISABLE_SYSTEM_ASSERTIONS_LONG	String	-disablesystemassertions	

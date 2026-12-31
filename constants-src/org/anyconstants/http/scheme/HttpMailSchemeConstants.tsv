@@ -1,0 +1,10 @@
+# Source: IANA URI Schemes registry (registered schemes mailto, imap, smtp) https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml .
+# imaps, pop3, pop3s, smtps are conventional mail-scheme names (not currently registered by IANA).
+name	type	value	strFormat
+SCHEME_MAILTO	String	mailto	
+SCHEME_IMAP	String	imap	
+SCHEME_SMTP	String	smtp	
+SCHEME_IMAPS	String	imaps	
+SCHEME_POP3	String	pop3	
+SCHEME_POP3S	String	pop3s	
+SCHEME_SMTPS	String	smtps	

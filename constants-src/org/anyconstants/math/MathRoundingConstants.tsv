@@ -1,0 +1,21 @@
+# Source: project conventions for decimal rounding and epsilon defaults; java.math.BigDecimal rounding modes (ROUND_*).
+# https://docs.oracle.com/javase/8/docs/api/java/math/BigDecimal.html
+# The epsilon and scale values are conventional defaults, not values defined by an external standard.
+name	type	value	strFormat
+EPSILON	double	1e-09	
+EPSILON_FLOAT	double	1e-06	
+EPSILON_STRICT	double	1e-15	
+DEFAULT_SCALE	int	6	
+DEFAULT_SCALE_FINANCE	int	2	
+DEFAULT_SCALE_PERCENT	int	2	
+DEFAULT_SCALE_SCIENCE	int	10	
+ROUND_UP	int	0	
+ROUND_DOWN	int	1	
+ROUND_CEILING	int	2	
+ROUND_FLOOR	int	3	
+ROUND_HALF_UP	int	4	
+ROUND_HALF_DOWN	int	5	
+ROUND_HALF_EVEN	int	6	
+ROUND_UNNECESSARY	int	7	
+ROUND_SCALE	int	2	
+PERCENT_SCALE	int	2	

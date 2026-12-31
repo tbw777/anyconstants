@@ -1,0 +1,60 @@
+# Documented and reported values of selected system properties (os.name, os.arch, charsets, separators).
+# Source: Oracle "System Properties" (Java SE 21) and java.lang.System#getProperties() specification
+#   https://docs.oracle.com/en/java/javase/21/docs/api/system-properties.html
+# Source: JEP 400 "UTF-8 by Default" (native.encoding, stdout.encoding, stderr.encoding, COMPAT value)
+#   https://openjdk.org/jeps/400
+# Source: Oracle/OpenJDK "System Properties" values for os.name/os.arch on supported platforms
+#   (Linux, Mac OS X, Windows, Solaris, AIX, FreeBSD, OpenBSD, NetBSD; x86, i386, i586, amd64, x86_64,
+#   aarch64, arm, ppc, ppc64, sparc). OpenJDK also recognizes x86_64 and i386 as os.arch values.
+# Source: JDK-8274499 "os.name should print Windows 11 in place of Windows 10" (fixed in JDK 19)
+#   https://bugs.openjdk.org/browse/JDK-8274499
+#   => "Windows 11" is reported by JDK 19+; earlier JDKs report "Windows 10" on Windows 11.
+# Source: OpenJDK RISC-V port: os.arch is "riscv64" on RISC-V 64-bit builds
+#   (System.getProperty("os.arch").equals("riscv64"), openjdk/riscv-port).
+# Source: charset names are the canonical names from java.nio.charset.StandardCharsets and the
+#   IANA Character Sets registry; file.encoding=COMPAT is the special JEP 400 value.
+# Source: JLS 3.4 line terminators; java.io.File#separator / #pathSeparator platform conventions.
+# Values that vary at runtime (line.separator, file.separator, path.separator) are represented by
+# their platform-specific literals here (UNIX/WINDOWS), not by a runtime lookup.
+name	type	value	strFormat
+OS_LINUX	String	Linux	
+OS_MAC_OS_X	String	Mac OS X	
+OS_WINDOWS	String	Windows	
+OS_WINDOWS_7	String	Windows 7	
+OS_WINDOWS_8	String	Windows 8	
+OS_WINDOWS_10	String	Windows 10	
+OS_WINDOWS_11	String	Windows 11	
+OS_WINDOWS_XP	String	Windows XP	
+OS_WINDOWS_VISTA	String	Windows Vista	
+OS_SOLARIS	String	Solaris	
+OS_AIX	String	AIX	
+OS_FREEBSD	String	FreeBSD	
+OS_OPENBSD	String	OpenBSD	
+OS_NETBSD	String	NetBSD	
+ARCH_X86	String	x86	
+ARCH_I386	String	i386	
+ARCH_I586	String	i586	
+ARCH_AMD64	String	amd64	
+ARCH_X86_64	String	x86_64	
+ARCH_AARCH64	String	aarch64	
+ARCH_ARM	String	arm	
+ARCH_PPC	String	ppc	
+ARCH_PPC64	String	ppc64	
+ARCH_SPARC	String	sparc	
+ARCH_RISCV	String	riscv64	
+ENCODING_UTF_8	String	UTF-8	
+ENCODING_UTF_16	String	UTF-16	
+ENCODING_UTF_16LE	String	UTF-16LE	
+ENCODING_UTF_16BE	String	UTF-16BE	
+ENCODING_ISO_8859_1	String	ISO-8859-1	
+ENCODING_US_ASCII	String	US-ASCII	
+ENCODING_WINDOWS_1251	String	windows-1251	
+ENCODING_WINDOWS_1252	String	windows-1252	
+ENCODING_COMPAT	String	COMPAT	
+LINE_SEPARATOR_UNIX	String	\n	
+LINE_SEPARATOR_WINDOWS	String	\r\n	
+LINE_SEPARATOR_MAC_CLASSIC	String	\r	
+FILE_SEPARATOR_UNIX	String	/	
+FILE_SEPARATOR_WINDOWS	String	\\	
+PATH_SEPARATOR_UNIX	String	:	
+PATH_SEPARATOR_WINDOWS	String	;	

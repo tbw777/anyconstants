@@ -1,0 +1,25 @@
+# Source: IANA Media Types registry, "image" tree (see each entry's RFC or
+# registration reference in the registry).
+# https://www.iana.org/assignments/media-types/image.csv
+# Section: IANA Media Types registry, image tree.
+name	type	value	strFormat
+IMAGE_APNG	String	image/apng	
+IMAGE_AVIF	String	image/avif	
+IMAGE_BMP	String	image/bmp	
+IMAGE_CGM	String	image/cgm	
+IMAGE_G3FAX	String	image/g3fax	
+IMAGE_GIF	String	image/gif	
+IMAGE_HEIC	String	image/heic	
+IMAGE_HEIF	String	image/heif	
+IMAGE_JPEG	String	image/jpeg	
+IMAGE_JXRA	String	image/jxrA	
+IMAGE_PNG	String	image/png	
+IMAGE_SVG_XML	String	image/svg+xml	
+IMAGE_T38	String	image/t38	
+IMAGE_TIFF	String	image/tiff	
+IMAGE_VND_MICROSOFT_ICON	String	image/vnd.microsoft.icon	
+IMAGE_WEBP	String	image/webp	
+# Source: legacy unregistered icon type from Apache HTTP Server mime.types and
+# Debian mime-support mime.types.
+# https://raw.githubusercontent.com/apache/httpd/trunk/docs/conf/mime.types
+IMAGE_X_ICON	String	image/x-icon	

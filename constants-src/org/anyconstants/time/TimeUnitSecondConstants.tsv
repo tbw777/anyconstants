@@ -1,0 +1,8 @@
+# Source: ISO 8601 time-unit relations (1 minute = 60 seconds, 1 hour = 60 minutes, 1 day = 24 hours, 1 week = 7 days; 365-day year):
+# https://www.iso.org/iso-8601-date-and-time-format.html
+name	type	value	strFormat
+SECONDS_PER_MINUTE	int	60	
+SECONDS_PER_HOUR	int	3600	
+SECONDS_PER_DAY	int	86400	
+SECONDS_PER_WEEK	int	604800	
+SECONDS_PER_YEAR_365	long	31536000	

@@ -1,0 +1,5 @@
+# Source: OData Version 3.0 Core Protocol, https://www.odata.org/documentation/odata-version-3-0/odata-version-3-0-core-protocol/ (DataServiceVersion and MaxDataServiceVersion headers).
+# Source: [MS-ODATA] Versioning and Capability Negotiation, https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-odata/31a103dd-acaa-4e3d-a637-2d5de28a20a1.
+name	type	value	strFormat
+DATA_SERVICE_VERSION	String	DataServiceVersion	
+MAX_DATA_SERVICE_VERSION	String	MaxDataServiceVersion	

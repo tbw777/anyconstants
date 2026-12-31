@@ -1,0 +1,35 @@
+# Source: W3C Permissions Policy, https://www.w3.org/TR/permissions-policy/.
+# Source: MDN Web Docs, Permissions-Policy directives (experimental directives), https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy#directives.
+# Source: Chromium feature registry, https://chromium.googlesource.com/chromium/src/+/main/third_party/blink/renderer/core/permissions_policy/permissions_policy_features.json5.
+name	type	value	strFormat
+ATTRIBUTION_REPORTING	String	attribution-reporting	
+BLUETOOTH	String	bluetooth	
+BROWSING_TOPICS	String	browsing-topics	
+CAPTURED_SURFACE_CONTROL	String	captured-surface-control	
+CH_UA_HIGH_ENTROPY_VALUES	String	ch-ua-high-entropy-values	
+COMPUTE_PRESSURE	String	compute-pressure	
+CROSS_ORIGIN_ISOLATED	String	cross-origin-isolated	
+DEFERRED_FETCH	String	deferred-fetch	
+DEFERRED_FETCH_MINIMAL	String	deferred-fetch-minimal	
+GAMEPAD	String	gamepad	
+HID	String	hid	
+IDENTITY_CREDENTIALS_GET	String	identity-credentials-get	
+IDLE_DETECTION	String	idle-detection	
+LANGUAGE_DETECTOR	String	language-detector	
+LANGUAGE_MODEL	String	language-model	
+LOCAL_FONTS	String	local-fonts	
+LOCAL_NETWORK	String	local-network	
+LOCAL_NETWORK_ACCESS	String	local-network-access	
+LOOPBACK_NETWORK	String	loopback-network	
+ON_DEVICE_SPEECH_RECOGNITION	String	on-device-speech-recognition	
+OTP_CREDENTIALS	String	otp-credentials	
+PRIVATE_STATE_TOKEN_ISSUANCE	String	private-state-token-issuance	
+PRIVATE_STATE_TOKEN_REDEMPTION	String	private-state-token-redemption	
+PUBLICKEY_CREDENTIALS_CREATE	String	publickey-credentials-create	
+SERIAL	String	serial	
+SPEAKER_SELECTION	String	speaker-selection	
+STORAGE_ACCESS	String	storage-access	
+SUMMARIZER	String	summarizer	
+TRANSLATOR	String	translator	
+UNLOAD	String	unload	
+WINDOW_MANAGEMENT	String	window-management	

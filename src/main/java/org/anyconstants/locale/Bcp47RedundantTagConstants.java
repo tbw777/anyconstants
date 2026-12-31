@@ -1,0 +1,74 @@
+// Generated from org/anyconstants/locale/Bcp47RedundantTagConstants.tsv by anyconstants generator. Do not edit.
+package org.anyconstants.locale;
+
+public final class Bcp47RedundantTagConstants {
+    private Bcp47RedundantTagConstants() {}
+
+    public static final String AZ_ARAB = "az-arab";
+    public static final String AZ_CYRL = "az-cyrl";
+    public static final String AZ_LATN = "az-latn";
+    public static final String BE_LATN = "be-latn";
+    public static final String BS_CYRL = "bs-cyrl";
+    public static final String BS_LATN = "bs-latn";
+    public static final String DE_1901 = "de-1901";
+    public static final String DE_1996 = "de-1996";
+    public static final String DE_AT_1901 = "de-at-1901";
+    public static final String DE_AT_1996 = "de-at-1996";
+    public static final String DE_CH_1901 = "de-ch-1901";
+    public static final String DE_CH_1996 = "de-ch-1996";
+    public static final String DE_DE_1901 = "de-de-1901";
+    public static final String DE_DE_1996 = "de-de-1996";
+    public static final String EN_BOONT = "en-boont";
+    public static final String EN_SCOUSE = "en-scouse";
+    public static final String ES_419 = "es-419";
+    public static final String IU_CANS = "iu-cans";
+    public static final String IU_LATN = "iu-latn";
+    public static final String MN_CYRL = "mn-cyrl";
+    public static final String MN_MONG = "mn-mong";
+    public static final String SGN_BR = "sgn-br";
+    public static final String SGN_CO = "sgn-co";
+    public static final String SGN_DE = "sgn-de";
+    public static final String SGN_DK = "sgn-dk";
+    public static final String SGN_ES = "sgn-es";
+    public static final String SGN_FR = "sgn-fr";
+    public static final String SGN_GB = "sgn-gb";
+    public static final String SGN_GR = "sgn-gr";
+    public static final String SGN_IE = "sgn-ie";
+    public static final String SGN_IT = "sgn-it";
+    public static final String SGN_JP = "sgn-jp";
+    public static final String SGN_MX = "sgn-mx";
+    public static final String SGN_NI = "sgn-ni";
+    public static final String SGN_NL = "sgn-nl";
+    public static final String SGN_NO = "sgn-no";
+    public static final String SGN_PT = "sgn-pt";
+    public static final String SGN_SE = "sgn-se";
+    public static final String SGN_US = "sgn-us";
+    public static final String SGN_ZA = "sgn-za";
+    public static final String SL_NEDIS = "sl-nedis";
+    public static final String SL_ROZAJ = "sl-rozaj";
+    public static final String SR_CYRL = "sr-cyrl";
+    public static final String SR_LATN = "sr-latn";
+    public static final String TG_ARAB = "tg-arab";
+    public static final String TG_CYRL = "tg-cyrl";
+    public static final String UZ_CYRL = "uz-cyrl";
+    public static final String UZ_LATN = "uz-latn";
+    public static final String YI_LATN = "yi-latn";
+    public static final String ZH_CMN = "zh-cmn";
+    public static final String ZH_CMN_HANS = "zh-cmn-hans";
+    public static final String ZH_CMN_HANT = "zh-cmn-hant";
+    public static final String ZH_GAN = "zh-gan";
+    public static final String ZH_HANS = "zh-hans";
+    public static final String ZH_HANS_CN = "zh-hans-cn";
+    public static final String ZH_HANS_HK = "zh-hans-hk";
+    public static final String ZH_HANS_MO = "zh-hans-mo";
+    public static final String ZH_HANS_SG = "zh-hans-sg";
+    public static final String ZH_HANS_TW = "zh-hans-tw";
+    public static final String ZH_HANT = "zh-hant";
+    public static final String ZH_HANT_CN = "zh-hant-cn";
+    public static final String ZH_HANT_HK = "zh-hant-hk";
+    public static final String ZH_HANT_MO = "zh-hant-mo";
+    public static final String ZH_HANT_SG = "zh-hant-sg";
+    public static final String ZH_HANT_TW = "zh-hant-tw";
+    public static final String ZH_WUU = "zh-wuu";
+    public static final String ZH_YUE = "zh-yue";
+}

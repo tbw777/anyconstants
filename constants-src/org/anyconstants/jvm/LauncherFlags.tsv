@@ -1,0 +1,49 @@
+# Source: Oracle Java launcher documentation (java tool reference), OpenJDK java launcher options.
+# https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# HELP_ALL is mapped to -XX:+PrintFlagsFinal by meaning; --help-extra is HELP_EXTRA_LONG.
+name	type	value	strFormat
+CLASSPATH	String	-classpath	
+CLASS_PATH	String	-cp	
+ENABLE_PREVIEW	String	--enable-preview	
+SOURCE	String	--source	
+VERSION	String	-version	
+SHOW_VERSION	String	-showversion	
+HELP	String	-help	
+HELP_EXTRA	String	-X	
+HELP_ALL	String	-XX:+PrintFlagsFinal	
+HELP_EXTRA_LONG	String	--help-extra	
+X_INT	String	-Xint	
+X_MIXED	String	-Xmixed	
+X_BATCH	String	-Xbatch	
+X_FUTURE	String	-Xfuture	
+X_RS	String	-Xrs	
+X_CHECK_JNI	String	-Xcheck:jni	
+X_NO_CLASS_GC	String	-Xnoclassgc	
+X_VERIFY	String	-Xverify:	
+X_SHOW_SETTINGS	String	-XshowSettings:	
+X_LOG_GC_LEGACY	String	-Xloggc:	
+XMX	String	-Xmx	
+XMS	String	-Xms	
+XSS	String	-Xss	
+XMN	String	-Xmn	
+X_BOOT_CLASS_PATH	String	-Xbootclasspath:	
+X_BOOT_CLASS_PATH_APPEND	String	-Xbootclasspath/a:	
+X_BOOT_CLASS_PATH_PREPEND	String	-Xbootclasspath/p:	
+X_DEBUG	String	-Xdebug	
+X_NO_AGENT	String	-Xnoagent	
+X_RUN_DEBUG	String	-Xrunjdwp:	
+X_USE_ALT_SIGS	String	-Xusealtsigs	
+# Source: Oracle Java launcher options (including legacy JDK 8 options); java tool reference.
+# URL: https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html
+# Note: -server, -client, -noverify, -verifyremote, -Xverify:none, --illegal-access
+# and -Xprof are legacy options and may be unavailable in newer JDKs.
+SERVER	String	-server	
+CLIENT	String	-client	
+VERBOSE_CLASS	String	-verbose:class	
+NO_VERIFY	String	-noverify	
+VERIFY_REMOTE	String	-verifyremote	
+VERIFY_NONE	String	-Xverify:none	
+ILLEGAL_ACCESS	String	--illegal-access=	
+PROF	String	-Xprof	
+# Alias of X_NO_CLASS_GC (same value).
+NO_CLASS_GC	String	-Xnoclassgc	

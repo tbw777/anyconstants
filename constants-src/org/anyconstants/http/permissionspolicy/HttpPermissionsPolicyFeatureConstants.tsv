@@ -1,0 +1,25 @@
+# Source: W3C Permissions Policy, https://www.w3.org/TR/permissions-policy/.
+# Source: MDN Web Docs, Permissions-Policy directives, https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy#directives.
+name	type	value	strFormat
+ACCELEROMETER	String	accelerometer	
+AMBIENT_LIGHT_SENSOR	String	ambient-light-sensor	
+AUTOPLAY	String	autoplay	
+BATTERY	String	battery	
+CAMERA	String	camera	
+DISPLAY_CAPTURE	String	display-capture	
+DOCUMENT_DOMAIN	String	document-domain	
+ENCRYPTED_MEDIA	String	encrypted-media	
+FULLSCREEN	String	fullscreen	
+GEOLOCATION	String	geolocation	
+GYROSCOPE	String	gyroscope	
+MAGNETOMETER	String	magnetometer	
+MICROPHONE	String	microphone	
+MIDI	String	midi	
+PAYMENT	String	payment	
+PICTURE_IN_PICTURE	String	picture-in-picture	
+PUBLICKEY_CREDENTIALS_GET	String	publickey-credentials-get	
+SCREEN_WAKE_LOCK	String	screen-wake-lock	
+SYNC_XHR	String	sync-xhr	
+USB	String	usb	
+WEB_SHARE	String	web-share	
+XR_SPATIAL_TRACKING	String	xr-spatial-tracking	

@@ -1,0 +1,39 @@
+# Source: IANA Well-Known URIs registry, "URI Suffix" column, https://www.iana.org/assignments/well-known-uris/well-known-uris.xhtml (retrieved 2026-12-30).
+# Source: RFC 8615, Section 3, https://www.rfc-editor.org/rfc/rfc8615#section-3 (well-known URI path prefix "/.well-known/").
+# Source: APIs.json specification, https://apisjson.org/ ("apis.json"; not yet in the IANA registry at the retrieval date).
+# Source: RFC 7929, Section 3, https://www.rfc-editor.org/rfc/rfc7929#section-3 ("openpgpkey").
+# Note: "nel" is the Network Error Logging identifier; the W3C Network Error Logging specification (https://www.w3.org/TR/network-error-logging/) defines a NEL response header, and no NEL suffix is registered in the IANA Well-Known URIs registry at the retrieval date.
+name	type	value	strFormat
+PREFIX	String	/.well-known/	
+ACME_CHALLENGE	String	acme-challenge	
+API_CATALOG	String	api-catalog	
+APIS_JSON	String	apis.json	
+APPLE_APP_SITE_ASSOCIATION	String	apple-app-site-association	
+APPLE_DEVELOPER_MERCHANTID_DOMAIN_ASSOCIATION	String	apple-developer-merchantid-domain-association	
+ASSETLINKS_JSON	String	assetlinks.json	
+CHANGE_PASSWORD	String	change-password	
+DNT_POLICY_TXT	String	dnt-policy.txt	
+HOST_META	String	host-meta	
+HOST_META_JSON	String	host-meta.json	
+HTTP_OPPORTUNISTIC	String	http-opportunistic	
+KEYBASE_TXT	String	keybase.txt	
+LOOKING_GLASS	String	looking-glass	
+MASQUE	String	masque	
+MATRIX	String	matrix	
+MERCURE	String	mercure	
+MTA_STS_TXT	String	mta-sts.txt	
+NEL	String	nel	
+NODEINFO	String	nodeinfo	
+NOSTR_JSON	String	nostr.json	
+OAUTH_AUTHORIZATION_SERVER	String	oauth-authorization-server	
+OAUTH_PROTECTED_RESOURCE	String	oauth-protected-resource	
+OHTTP_GATEWAY	String	ohttp-gateway	
+OPENID_CONFIGURATION	String	openid-configuration	
+OPENID_FEDERATION	String	openid-federation	
+OPENPGPKEY	String	openpgpkey	
+PKI_VALIDATION	String	pki-validation	
+RELOAD_CONFIG	String	reload-config	
+REPUTE_TEMPLATE	String	repute-template	
+SECURITY_TXT	String	security.txt	
+STUN_KEY	String	stun-key	
+UMA2_CONFIGURATION	String	uma2-configuration	

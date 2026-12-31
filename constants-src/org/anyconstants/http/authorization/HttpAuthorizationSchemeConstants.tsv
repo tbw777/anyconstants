@@ -1,0 +1,21 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+BASIC	String	Basic	
+DIGEST	String	Digest	
+BEARER	String	Bearer	
+NEGOTIATE	String	Negotiate	
+NTLM	String	NTLM	
+OAUTH	String	OAuth	
+AWS4_HMAC_SHA256	String	AWS4-HMAC-SHA256	
+CONCEALED	String	Concealed	
+DPOP	String	DPoP	
+GNAP	String	GNAP	
+HOBA	String	HOBA	
+MUTUAL	String	Mutual	
+PRIVATE_TOKEN	String	PrivateToken	
+SCRAM_SHA_1	String	SCRAM-SHA-1	
+SCRAM_SHA_256	String	SCRAM-SHA-256	
+VAPID	String	VAPID	

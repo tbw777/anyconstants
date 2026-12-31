@@ -1,0 +1,19 @@
+# Source: java.lang.Integer limits and sizes; Java Language Specification integer types.
+# https://docs.oracle.com/javase/8/docs/api/java/lang/Integer.html
+name	type	value	strFormat
+MAX_VALUE	int	2147483647	
+MIN_VALUE	int	-2147483648	
+SIZE	int	32	
+BYTES	int	4	
+ZERO	int	0	
+ONE	int	1	
+TWO	int	2	
+THREE	int	3	
+FOUR	int	4	
+FIVE	int	5	
+TEN	int	10	
+HUNDRED	int	100	
+THOUSAND	int	1000	
+MILLION	int	1000000	
+MAX_POWER_OF_TWO	int	1073741824	
+MIN_POWER_OF_TWO	int	-2147483648	

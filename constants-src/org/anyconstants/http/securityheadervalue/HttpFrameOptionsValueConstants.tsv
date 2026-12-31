@@ -1,0 +1,4 @@
+# Source: RFC 7034, Section 2.1, https://www.rfc-editor.org/rfc/rfc7034#section-2.1.
+name	type	value	strFormat
+DENY	String	DENY	
+SAMEORIGIN	String	SAMEORIGIN	

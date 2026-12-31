@@ -1,0 +1,9 @@
+# Source: ISO 8601 / SI time-unit relations (1 second = 1000 milliseconds; 1 minute = 60 s, 1 hour = 60 min, 1 day = 24 h, 1 week = 7 days; 365-day year):
+# https://www.iso.org/iso-8601-date-and-time-format.html
+name	type	value	strFormat
+MILLIS_PER_SECOND	int	1000	
+MILLIS_PER_MINUTE	int	60000	
+MILLIS_PER_HOUR	int	3600000	
+MILLIS_PER_DAY	int	86400000	
+MILLIS_PER_WEEK	long	604800000	
+MILLIS_PER_YEAR_365	long	31536000000	

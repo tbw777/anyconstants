@@ -1,0 +1,13 @@
+# Source: RFC 9110 §2.5 (HTTP versions); RFC 9112 §2.3 (HTTP/1.1); RFC 9113 §3.1 (HTTP/2);
+# RFC 9114 §3.1 (HTTP/3); historical HTTP/0.9 as described in RFC 9110 §2.5
+# URL: https://www.rfc-editor.org/rfc/rfc9110.html#section-2.5
+# URL: https://www.rfc-editor.org/rfc/rfc9112.html#section-2.3
+# URL: https://www.rfc-editor.org/rfc/rfc9113.html#section-3.1
+# URL: https://www.rfc-editor.org/rfc/rfc9114.html#section-3.1
+# Section/table: HTTP Semantics §2.5; protocol version identification sections
+name	type	value	strFormat
+VERSION_HTTP_0_9	String	HTTP/0.9	
+VERSION_HTTP_1_0	String	HTTP/1.0	
+VERSION_HTTP_1_1	String	HTTP/1.1	
+VERSION_HTTP_2	String	HTTP/2	
+VERSION_HTTP_3	String	HTTP/3	

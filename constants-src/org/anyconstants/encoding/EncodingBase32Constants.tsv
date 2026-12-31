@@ -1,0 +1,14 @@
+# Source: RFC 4648, section 6 (Base 32 Alphabet), https://www.rfc-editor.org/rfc/rfc4648#section-6 ; RFC 4648, section 7 (Base 32hex Alphabet), https://www.rfc-editor.org/rfc/rfc4648#section-7 ; Crockford Base32 specification, https://www.crockford.com/base32.html ; z-base-32 specification by Zooko Wilcox-O'Hearn, https://philzimmermann.com/docs/human-oriented-base-32-encoding.txt ; Google Authenticator Key URI Format, https://github.com/google/google-authenticator/wiki/Key-Uri-Format .
+# RFC 4648 alphabets are uppercase; Crockford excludes I, L, O, U and is uppercase; z-base-32 is lowercase by definition. A 5-byte group yields 8 characters of 5 bits each. TOTP/HOTP prefixes are the Key URI Format scheme prefixes.
+name	type	value	strFormat
+ALPHABET_RFC4648	String	ABCDEFGHIJKLMNOPQRSTUVWXYZ234567	
+ALPHABET_HEX	String	0123456789ABCDEFGHIJKLMNOPQRSTUV	
+ALPHABET_CROCKFORD	String	0123456789ABCDEFGHJKMNPQRSTVWXYZ	
+ALPHABET_ZBASE32	String	ybndrfg8ejkmcpqxot1uwisza345h769	
+PADDING	char	=	
+PADDING_STR	String	=	
+PREFIX_TOTP	String	otpauth://totp/	
+PREFIX_HOTP	String	otpauth://hotp/	
+BITS_PER_CHAR	int	5	
+CHARS_PER_GROUP	int	8	
+BYTES_PER_GROUP	int	5	

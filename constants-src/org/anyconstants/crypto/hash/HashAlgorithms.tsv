@@ -1,0 +1,16 @@
+# Source: Oracle JDK Standard Algorithm Names and NIST SHA-2/SHA-3 names.
+# https://docs.oracle.com/javase/8/docs/technotes/guides/security/StandardNames.html
+# BY_BITS is a runtime Map/descriptor index, not a compile-time constant, and is intentionally omitted.
+name	type	value	strFormat
+MD5	String	MD5	
+SHA_1	String	SHA-1	
+SHA_224	String	SHA-224	
+SHA_256	String	SHA-256	
+SHA_384	String	SHA-384	
+SHA_512	String	SHA-512	
+SHA_512_224	String	SHA-512/224	
+SHA_512_256	String	SHA-512/256	
+SHA3_224	String	SHA3-224	
+SHA3_256	String	SHA3-256	
+SHA3_384	String	SHA3-384	
+SHA3_512	String	SHA3-512	

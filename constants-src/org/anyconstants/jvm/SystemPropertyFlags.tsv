@@ -1,0 +1,33 @@
+# Source: Oracle JDK System Properties documentation and JSSE/JMX system property names; values are bare property names without the -D prefix.
+# https://docs.oracle.com/javase/8/docs/api/java/lang/System.html#getProperties--
+name	type	value	strFormat
+FILE_ENCODING	String	file.encoding	
+SUN_JNU_ENCODING	String	sun.jnu.encoding	
+USER_LANGUAGE	String	user.language	
+USER_COUNTRY	String	user.country	
+USER_TIMEZONE	String	user.timezone	
+USER_DIR	String	user.dir	
+USER_HOME	String	user.home	
+USER_NAME	String	user.name	
+JAVA_IO_TMPDIR	String	java.io.tmpdir	
+JAVA_AWT_HEADLESS	String	java.awt.headless	
+JAVA_NET_PREFER_IPV4_STACK	String	java.net.preferIPv4Stack	
+JAVA_NET_PREFER_IPV6_ADDRESSES	String	java.net.preferIPv6Addresses	
+JAVA_LIBRARY_PATH	String	java.library.path	
+JAVA_CLASS_PATH	String	java.class.path	
+HTTP_PROXY_HOST	String	http.proxyHost	
+HTTP_PROXY_PORT	String	http.proxyPort	
+HTTPS_PROXY_HOST	String	https.proxyHost	
+HTTPS_PROXY_PORT	String	https.proxyPort	
+HTTP_NON_PROXY_HOSTS	String	http.nonProxyHosts	
+SOCKS_PROXY_HOST	String	socksProxyHost	
+SOCKS_PROXY_PORT	String	socksProxyPort	
+SSL_TRUST_STORE	String	javax.net.ssl.trustStore	
+SSL_TRUST_STORE_PASSWORD	String	javax.net.ssl.trustStorePassword	
+SSL_KEY_STORE	String	javax.net.ssl.keyStore	
+SSL_KEY_STORE_PASSWORD	String	javax.net.ssl.keyStorePassword	
+JAVA_SECURITY_EGD	String	java.security.egd	
+JMXREMOTE	String	com.sun.management.jmxremote	
+JMXREMOTE_PORT	String	com.sun.management.jmxremote.port	
+JMXREMOTE_SSL	String	com.sun.management.jmxremote.ssl	
+JMXREMOTE_AUTHENTICATE	String	com.sun.management.jmxremote.authenticate	

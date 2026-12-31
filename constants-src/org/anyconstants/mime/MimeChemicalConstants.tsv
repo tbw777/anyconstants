@@ -1,0 +1,13 @@
+# Source: Apache HTTP Server mime.types (registered and common unregistered types).
+# https://raw.githubusercontent.com/apache/httpd/trunk/docs/conf/mime.types
+# The chemical/* media types are unregistered x- types maintained in the Apache
+# mime.types mapping and in Debian mime-support mime.types. chemical/x-pdb is
+# listed in Apache httpd 2.0.10 mime.types and later commented out in trunk.
+name	type	value	strFormat
+CHEMICAL_X_CDX	String	chemical/x-cdx	
+CHEMICAL_X_CIF	String	chemical/x-cif	
+CHEMICAL_X_CMDF	String	chemical/x-cmdf	
+CHEMICAL_X_CML	String	chemical/x-cml	
+CHEMICAL_X_CSML	String	chemical/x-csml	
+CHEMICAL_X_PDB	String	chemical/x-pdb	
+CHEMICAL_X_XYZ	String	chemical/x-xyz	

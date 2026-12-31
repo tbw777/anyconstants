@@ -1,0 +1,10 @@
+# Source: IANA Service Name and Transport Protocol Port Number Registry, port-number ranges
+# URL: https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
+# Section/table: Port Number Ranges (System 0-1023, User 1024-49151, Dynamic/Private 49152-65535)
+name	type	value	strFormat
+PORT_MIN	int	0	dec
+PORT_SYSTEM_MAX	int	1023	dec
+PORT_USER_MIN	int	1024	dec
+PORT_USER_MAX	int	49151	dec
+PORT_DYNAMIC_MIN	int	49152	dec
+PORT_MAX	int	65535	dec

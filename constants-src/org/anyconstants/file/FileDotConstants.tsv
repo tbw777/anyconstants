@@ -1,0 +1,10 @@
+# Source: POSIX pathname conventions (dot, dot-dot, hidden files) and common backup/temp/lock suffix conventions;
+# https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap03.html
+name	type	value	strFormat
+DOT	String	.	
+DOT_DOT	String	..	
+EXTENSION_SEPARATOR	String	.	
+HIDDEN_FILE_PREFIX	String	.	
+BACKUP_SUFFIX	String	~	
+TEMP_SUFFIX	String	.tmp	
+LOCK_SUFFIX	String	.lock	

@@ -1,0 +1,35 @@
+# Source: Unix/POSIX epoch (1970-01-01T00:00:00Z) and epoch conversions:
+# https://pubs.opengroup.org/onlinepubs/9699919799/basedefs/V1_chap04.html#tag_04_16
+# Source: Windows FILETIME epoch (1601-01-01T00:00:00Z; 100-nanosecond ticks):
+# https://learn.microsoft.com/en-us/windows/win32/sysinfo/file-times
+# Source: FAT/DOS date-time epoch (1980-01-01) and Microsoft FAT32 file system specification:
+# https://learn.microsoft.com/en-us/windows/win32/fileio/microsoft-fAT32-file-system-specification
+# Source: Classic Mac OS/HFS epoch (1904-01-01T00:00:00Z):
+# https://developer.apple.com/library/archive/technotes/tn/tn1150.html
+# Source: NTP era 0 epoch (1900-01-01T00:00:00Z), RFC 5905 section 6:
+# https://www.rfc-editor.org/rfc/rfc5905#section-6
+# Source: GPS time epoch (1980-01-06T00:00:00Z), IS-GPS-200:
+# https://www.gps.gov/technical/icwg/
+# Source: Julian Day Number, USNO Astronomical Applications Department:
+# https://aa.usno.navy.mil/faq/julian_date
+# Source: RFC 3339 / ISO 8601 UTC timestamps:
+# https://www.rfc-editor.org/rfc/rfc3339#section-5.6
+# Note: *_OFFSET_SECONDS are the positive epoch differences in seconds from the named epoch to the Unix epoch (Windows, FAT, Mac, NTP, GPS); *_EPOCH_MILLIS for Unix is zero. DATE values are RFC 3339/ISO 8601 UTC instants at the epoch origin.
+# Note: JULIAN_DAY_UNIX_EPOCH is the integer Julian Day Number 2440588 (the astronomical Julian Date at 1970-01-01T00:00:00Z is 2440587.5; the integer JDN is 2440588).
+# Note: FAT timestamps are local-time based in FAT itself; the epoch origin here is the UTC instant 1980-01-01T00:00:00Z.
+name	type	value	strFormat
+UNIX_EPOCH_SECONDS	long	0	
+UNIX_EPOCH_MILLIS	long	0	
+UNIX_EPOCH_DATE	String	1970-01-01T00:00:00Z	
+WINDOWS_EPOCH_OFFSET_SECONDS	long	11644473600	
+WINDOWS_EPOCH_OFFSET_MILLIS	long	11644473600000	
+WINDOWS_EPOCH_DATE	String	1601-01-01T00:00:00Z	
+FAT_EPOCH_OFFSET_SECONDS	long	315532800	
+FAT_EPOCH_DATE	String	1980-01-01T00:00:00Z	
+MAC_EPOCH_OFFSET_SECONDS	long	2082844800	
+MAC_EPOCH_DATE	String	1904-01-01T00:00:00Z	
+JULIAN_DAY_UNIX_EPOCH	long	2440588	
+NTP_EPOCH_OFFSET_SECONDS	long	2208988800	
+NTP_EPOCH_DATE	String	1900-01-01T00:00:00Z	
+GPS_EPOCH_OFFSET_SECONDS	long	315964800	
+GPS_EPOCH_DATE	String	1980-01-06T00:00:00Z	

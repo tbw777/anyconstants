@@ -1,0 +1,65 @@
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Advanced Garbage Collection Options
+# Also: OpenJDK 21 src/hotspot/share/gc/shared/gc_globals.hpp
+#       https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/gc/shared/gc_globals.hpp
+name	type	value	strFormat
+USE_SERIAL_GC	String	-XX:+UseSerialGC	
+USE_PARALLEL_GC	String	-XX:+UseParallelGC	
+USE_G1GC	String	-XX:+UseG1GC	
+USE_ZGC	String	-XX:+UseZGC	
+USE_SHENANDOAH_GC	String	-XX:+UseShenandoahGC	
+USE_EPSILON_GC	String	-XX:+UseEpsilonGC	
+USE_CONCURRENT_MARK_SWEEP_GC	String	-XX:+UseConcMarkSweepGC	
+USE_PAR_NEW_GC	String	-XX:+UseParNewGC	
+MAX_GC_PAUSE_MILLIS	String	-XX:MaxGCPauseMillis=	
+PARALLEL_GC_THREADS	String	-XX:ParallelGCThreads=	
+CONC_GC_THREADS	String	-XX:ConcGCThreads=	
+NEW_RATIO	String	-XX:NewRatio=	
+SURVIVOR_RATIO	String	-XX:SurvivorRatio=	
+TARGET_SURVIVOR_RATIO	String	-XX:TargetSurvivorRatio=	
+MAX_TENURING_THRESHOLD	String	-XX:MaxTenuringThreshold=	
+INITIAL_SURVIVOR_RATIO	String	-XX:InitialSurvivorRatio=	
+DISABLE_EXPLICIT_GC	String	-XX:+DisableExplicitGC	
+SCAVENGE_BEFORE_FULL_GC	String	-XX:+ScavengeBeforeFullGC	
+USE_ADAPTIVE_SIZE_POLICY	String	-XX:+UseAdaptiveSizePolicy	
+# Source: OpenJDK 21 src/hotspot/share/gc/g1/g1_globals.hpp
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/gc/g1/g1_globals.hpp
+G1_HEAP_REGION_SIZE	String	-XX:G1HeapRegionSize=	
+G1_NEW_SIZE_PERCENT	String	-XX:G1NewSizePercent=	
+G1_MAX_NEW_SIZE_PERCENT	String	-XX:G1MaxNewSizePercent=	
+G1_RESERVE_PERCENT	String	-XX:G1ReservePercent=	
+G1_HEAP_WASTE_PERCENT	String	-XX:G1HeapWastePercent=	
+G1_MIXED_GC_COUNT_TARGET	String	-XX:G1MixedGCCountTarget=	
+G1_MIXED_GC_LIVE_THRESHOLD_PERCENT	String	-XX:G1MixedGCLiveThresholdPercent=	
+G1_OLD_CSET_REGION_THRESHOLD_PERCENT	String	-XX:G1OldCSetRegionThresholdPercent=	
+G1_CONC_REFINEMENT_THREADS	String	-XX:G1ConcRefinementThreads=	
+# Source: OpenJDK JEP/JDK-8227106 (rename InitiatingHeapOccupancyPercent to G1IHOP) and g1_globals.hpp in JDK 23+
+# Note: G1IHOP exists in newer JDKs; the older alias is InitiatingHeapOccupancyPercent below.
+G1_IHOP	String	-XX:G1IHOP=	
+# Source: OpenJDK 21 src/hotspot/share/gc/shared/gc_globals.hpp and gc/g1/g1_globals.hpp
+INITIATING_HEAP_OCCUPANCY_PERCENT	String	-XX:InitiatingHeapOccupancyPercent=	
+G1_PERIODIC_GC_INTERVAL	String	-XX:G1PeriodicGCInterval=	
+G1_USE_ADAPTIVE_IHOP	String	-XX:+G1UseAdaptiveIHOP	
+# Source: OpenJDK 21 src/hotspot/share/gc/z/shared/z_shared_globals.hpp and gc/z/z_globals.hpp
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/gc/z/shared/z_shared_globals.hpp
+Z_COLLECTION_INTERVAL	String	-XX:ZCollectionInterval=	
+Z_UNCOMMIT_DELAY	String	-XX:ZUncommitDelay=	
+Z_FRAGMENTATION_LIMIT	String	-XX:ZFragmentationLimit=	
+Z_GENERATIONAL	String	-XX:+ZGenerational	
+# Source: OpenJDK 21 src/hotspot/share/gc/shenandoah/shenandoah_globals.hpp
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/gc/shenandoah/shenandoah_globals.hpp
+# Note: Shenandoah flags are experimental in many JDKs and may require -XX:+UnlockExperimentalVMOptions.
+SHENANDOAH_GC_MODE	String	-XX:ShenandoahGCMode=	
+SHENANDOAH_GC_HEURISTICS	String	-XX:ShenandoahGCHeuristics=	
+# Source: OpenJDK Shenandoah wiki, Heuristics (ShenandoahFreeThreshold)
+# URL: https://wiki.openjdk.org/display/shenandoah/Main
+SHENANDOAH_FREE_THRESHOLD	String	-XX:ShenandoahFreeThreshold=	
+# Source: Oracle/OpenJDK HotSpot GC options (GCTimeRatio, ExplicitGCInvokesConcurrent, UseStringDeduplication)
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/gc/shared/gc_globals.hpp
+GC_TIME_RATIO	String	-XX:GCTimeRatio=	
+EXPLICIT_GC_INVOKES_CONCURRENT	String	-XX:+ExplicitGCInvokesConcurrent	
+USE_STRING_DEDUPLICATION	String	-XX:+UseStringDeduplication	
+# Aliases of existing collector flag names.
+USE_G1_GC	String	-XX:+UseG1GC	
+USE_Z_GC	String	-XX:+UseZGC	
+USE_CONC_MARK_SWEEP_GC	String	-XX:+UseConcMarkSweepGC	

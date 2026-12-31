@@ -1,0 +1,18 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+FRAME_DATA	int	0	dec
+FRAME_HEADERS	int	1	dec
+FRAME_PRIORITY	int	2	dec
+FRAME_RST_STREAM	int	3	dec
+FRAME_SETTINGS	int	4	dec
+FRAME_PUSH_PROMISE	int	5	dec
+FRAME_PING	int	6	dec
+FRAME_GOAWAY	int	7	dec
+FRAME_WINDOW_UPDATE	int	8	dec
+FRAME_CONTINUATION	int	9	dec
+FRAME_ALTSVC	int	10	dec
+FRAME_ORIGIN	int	12	dec
+FRAME_PRIORITY_UPDATE	int	16	dec

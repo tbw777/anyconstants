@@ -1,0 +1,35 @@
+# Source: Unicode Character Database 18.0.0, UnicodeData.txt, https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt (Unicode 18.0.0) and NameAliases.txt, https://www.unicode.org/Public/UCD/latest/ucd/NameAliases.txt ; Unicode Standard chapter 23 (Special Areas and Format Characters), https://www.unicode.org/versions/Unicode18.0.0/ .
+# General Punctuation spaces U+2000..U+200A, U+202F, U+205F and U+3000 IDEOGRAPHIC SPACE; format/join controls U+200B..U+200F and U+2060..U+2064; BYTE_ORDER_MARK is the formal alias of U+FEFF ZERO WIDTH NO-BREAK SPACE. String fields are the corresponding one-character strings.
+name	type	value	strFormat
+SPACE	char	\u0020	
+NO_BREAK_SPACE	char	\u00A0	
+EN_QUAD	char	\u2000	
+EM_QUAD	char	\u2001	
+EN_SPACE	char	\u2002	
+EM_SPACE	char	\u2003	
+THREE_PER_EM_SPACE	char	\u2004	
+FOUR_PER_EM_SPACE	char	\u2005	
+SIX_PER_EM_SPACE	char	\u2006	
+FIGURE_SPACE	char	\u2007	
+PUNCTUATION_SPACE	char	\u2008	
+THIN_SPACE	char	\u2009	
+HAIR_SPACE	char	\u200A	
+NARROW_NO_BREAK_SPACE	char	\u202F	
+MEDIUM_MATHEMATICAL_SPACE	char	\u205F	
+IDEOGRAPHIC_SPACE	char	\u3000	
+ZERO_WIDTH_SPACE	char	\u200B	
+ZERO_WIDTH_NON_JOINER	char	\u200C	
+ZERO_WIDTH_JOINER	char	\u200D	
+LEFT_TO_RIGHT_MARK	char	\u200E	
+RIGHT_TO_LEFT_MARK	char	\u200F	
+WORD_JOINER	char	\u2060	
+FUNCTION_APPLICATION	char	\u2061	
+INVISIBLE_TIMES	char	\u2062	
+INVISIBLE_SEPARATOR	char	\u2063	
+INVISIBLE_PLUS	char	\u2064	
+BYTE_ORDER_MARK	char	\uFEFF	
+SPACE_STR	String	\u0020	
+NO_BREAK_SPACE_STR	String	\u00A0	
+THIN_SPACE_STR	String	\u2009	
+ZERO_WIDTH_SPACE_STR	String	\u200B	
+BYTE_ORDER_MARK_STR	String	\uFEFF	

@@ -1,0 +1,6 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+PREFER	String	Prefer	
+PREFERENCE_APPLIED	String	Preference-Applied	

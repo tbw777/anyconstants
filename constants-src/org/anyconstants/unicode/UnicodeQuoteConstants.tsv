@@ -1,0 +1,32 @@
+# Source: Unicode Character Database 18.0.0, UnicodeData.txt, https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt (Unicode 18.0.0), Basic Latin, Latin-1 Supplement, General Punctuation and CJK Symbols and Punctuation blocks.
+# Values follow the official Unicode character names; "BACKTICK" is the conventional name of U+0060 GRAVE ACCENT, and the two guillemet string fields are U+00AB/U+00BB. REVERSED_SINGLE_QUOTATION_MARK has no separate official character name with that exact wording: it is mapped to U+201B, whose Unicode 1.0 name is SINGLE REVERSED COMMA QUOTATION MARK and which is described as the reversed single quotation mark (the same code point as SINGLE_HIGH_REVERSED_9_QUOTATION_MARK).
+# String fields are the corresponding one-character strings.
+name	type	value	strFormat
+QUOTATION_MARK	char	\u0022	
+APOSTROPHE	char	\u0027	
+LEFT_SINGLE_QUOTATION_MARK	char	\u2018	
+RIGHT_SINGLE_QUOTATION_MARK	char	\u2019	
+SINGLE_LOW_9_QUOTATION_MARK	char	\u201A	
+SINGLE_HIGH_REVERSED_9_QUOTATION_MARK	char	\u201B	
+LEFT_DOUBLE_QUOTATION_MARK	char	\u201C	
+RIGHT_DOUBLE_QUOTATION_MARK	char	\u201D	
+DOUBLE_LOW_9_QUOTATION_MARK	char	\u201E	
+DOUBLE_HIGH_REVERSED_9_QUOTATION_MARK	char	\u201F	
+LEFT_POINTING_DOUBLE_ANGLE_QUOTATION_MARK	char	\u00AB	
+RIGHT_POINTING_DOUBLE_ANGLE_QUOTATION_MARK	char	\u00BB	
+LEFT_POINTING_SINGLE_ANGLE_QUOTATION_MARK	char	\u2039	
+RIGHT_POINTING_SINGLE_ANGLE_QUOTATION_MARK	char	\u203A	
+REVERSED_SINGLE_QUOTATION_MARK	char	\u201B	
+PRIME	char	\u2032	
+DOUBLE_PRIME	char	\u2033	
+REVERSED_PRIME	char	\u2035	
+REVERSED_DOUBLE_PRIME	char	\u2036	
+BACKTICK	char	\u0060	
+QUOTATION_MARK_STR	String	\u0022	
+APOSTROPHE_STR	String	\u0027	
+LEFT_DOUBLE_QUOTATION_MARK_STR	String	\u201C	
+RIGHT_DOUBLE_QUOTATION_MARK_STR	String	\u201D	
+LEFT_SINGLE_QUOTATION_MARK_STR	String	\u2018	
+RIGHT_SINGLE_QUOTATION_MARK_STR	String	\u2019	
+LEFT_GUILLEMET_STR	String	\u00AB	
+RIGHT_GUILLEMET_STR	String	\u00BB	

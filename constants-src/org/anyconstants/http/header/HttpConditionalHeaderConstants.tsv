@@ -1,0 +1,11 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+IF_MATCH	String	If-Match	
+IF_NONE_MATCH	String	If-None-Match	
+IF_MODIFIED_SINCE	String	If-Modified-Since	
+IF_UNMODIFIED_SINCE	String	If-Unmodified-Since	
+IF_RANGE	String	If-Range	
+ETAG	String	ETag	
+LAST_MODIFIED	String	Last-Modified	

@@ -1,0 +1,7 @@
+# Source: ISO 8601 time-unit relations (1 day = 24 hours, 1 week = 7 days; 365-day and 366-day years):
+# https://www.iso.org/iso-8601-date-and-time-format.html
+name	type	value	strFormat
+HOURS_PER_DAY	int	24	
+HOURS_PER_WEEK	int	168	
+HOURS_PER_YEAR_365	int	8760	
+HOURS_PER_YEAR_366	int	8784	

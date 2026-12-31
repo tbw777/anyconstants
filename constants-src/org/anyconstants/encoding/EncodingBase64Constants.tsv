@@ -1,0 +1,15 @@
+# Source: RFC 4648, section 4 (Base64 Alphabet) and section 5 (Base64url Alphabet), https://www.rfc-editor.org/rfc/rfc4648#section-4 ; RFC 2045, section 6.8 (MIME Base64 alphabet and padding), https://www.rfc-editor.org/rfc/rfc2045#section-6.8 ; RFC 2397 (data URI syntax), https://www.rfc-editor.org/rfc/rfc2397#section-2 ; RFC 7617, section 2 (Basic authentication scheme), https://www.rfc-editor.org/rfc/rfc7617#section-2 ; RFC 6750, section 2.1 (Bearer authentication scheme), https://www.rfc-editor.org/rfc/rfc6750#section-2.1 .
+# The standard, URL-safe and MIME alphabets occupy 6 bits per character; a 4-character quantum encodes 3 bytes. Prefixes include the syntax separator/space required by their RFCs.
+name	type	value	strFormat
+ALPHABET_STANDARD	String	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/	
+ALPHABET_URL_SAFE	String	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_	
+ALPHABET_MIME	String	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/	
+PADDING	char	=	
+PADDING_STR	String	=	
+PREFIX_DATA_URI	String	data:	
+PREFIX_DATA_URI_BASE64	String	data:;base64,	
+PREFIX_BASIC_AUTH	String	Basic 	
+PREFIX_BEARER	String	Bearer 	
+BITS_PER_CHAR	int	6	
+CHARS_PER_GROUP	int	4	
+BYTES_PER_GROUP	int	3	

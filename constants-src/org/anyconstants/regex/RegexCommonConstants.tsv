@@ -1,0 +1,25 @@
+# Source: Java Pattern syntax (java.util.regex.Pattern) and common regex building blocks.
+# https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html
+name	type	value	strFormat
+ANY_STRING	String	[\\s\\S]*	
+EMPTY	String	^$	
+NON_EMPTY	String	^[\\s\\S]+$	
+SINGLE_LINE	String	^[^\\r\\n]*$	
+MULTI_LINE	String	(?s)^.*$	
+START	String	^	
+END	String	$	
+WORD_BOUNDARY	String	\\b	
+NON_WORD_BOUNDARY	String	\\B	
+DIGIT	String	\\d	
+NON_DIGIT	String	\\D	
+WORD_CHAR	String	\\w	
+NON_WORD_CHAR	String	\\W	
+WHITESPACE_CHAR	String	\\s	
+NON_WHITESPACE_CHAR	String	\\S	
+ANY_CHAR	String	.	
+ESCAPE	String	\\\\	
+CASE_INSENSITIVE_FLAG	String	(?i)	
+MULTILINE_FLAG	String	(?m)	
+DOTALL_FLAG	String	(?s)	
+UNICODE_CASE_FLAG	String	(?u)	
+COMMENTS_FLAG	String	(?x)	

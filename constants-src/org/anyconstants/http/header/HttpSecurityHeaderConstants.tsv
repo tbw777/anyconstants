@@ -1,0 +1,23 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+STRICT_TRANSPORT_SECURITY	String	Strict-Transport-Security	
+CONTENT_SECURITY_POLICY	String	Content-Security-Policy	
+CONTENT_SECURITY_POLICY_REPORT_ONLY	String	Content-Security-Policy-Report-Only	
+X_CONTENT_TYPE_OPTIONS	String	X-Content-Type-Options	
+X_FRAME_OPTIONS	String	X-Frame-Options	
+X_XSS_PROTECTION	String	X-XSS-Protection	
+REFERRER_POLICY	String	Referrer-Policy	
+PERMISSIONS_POLICY	String	Permissions-Policy	
+CROSS_ORIGIN_EMBEDDER_POLICY	String	Cross-Origin-Embedder-Policy	
+CROSS_ORIGIN_OPENER_POLICY	String	Cross-Origin-Opener-Policy	
+CROSS_ORIGIN_RESOURCE_POLICY	String	Cross-Origin-Resource-Policy	
+ORIGIN_AGENT_CLUSTER	String	Origin-Agent-Cluster	
+INTEGRITY_POLICY	String	Integrity-Policy	
+INTEGRITY_POLICY_REPORT_ONLY	String	Integrity-Policy-Report-Only	
+X_PERMITTED_CROSS_DOMAIN_POLICIES	String	X-Permitted-Cross-Domain-Policies	
+X_DOWNLOAD_OPTIONS	String	X-Download-Options	
+X_DNS_PREFETCH_CONTROL	String	X-DNS-Prefetch-Control	
+X_CONTENT_SECURITY_POLICY	String	X-Content-Security-Policy	
+X_WEBKIT_CSP	String	X-WebKit-CSP	

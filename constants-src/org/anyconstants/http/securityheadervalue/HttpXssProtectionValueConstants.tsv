@@ -1,0 +1,5 @@
+# Source: MDN Web Docs, "X-XSS-Protection" header, https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-XSS-Protection (legacy, non-standard values 0, 1 and 1; mode=block).
+name	type	value	strFormat
+DISABLED	String	0	
+ENABLED	String	1	
+ENABLED_MODE_BLOCK	String	1; mode=block	

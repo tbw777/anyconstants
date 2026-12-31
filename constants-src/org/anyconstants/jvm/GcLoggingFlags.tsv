@@ -1,0 +1,43 @@
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Enable Logging with the JVM Unified Logging Framework (-Xlog tags and levels)
+# Note: -Xlog tags use '+' between tag names and '*' as a wildcard, e.g. -Xlog:gc*.
+name	type	value	strFormat
+XLOG	String	-Xlog:	
+XLOG_GC	String	-Xlog:gc	
+XLOG_GC_ALL	String	-Xlog:gc*	
+XLOG_GC_CAUSE	String	-Xlog:gc+cause	
+XLOG_GC_HEAP	String	-Xlog:gc+heap	
+XLOG_GC_ERGO	String	-Xlog:gc+ergo	
+XLOG_GC_REF	String	-Xlog:gc+ref	
+XLOG_GC_PHASES	String	-Xlog:gc+phases	
+XLOG_SAFEPOINT	String	-Xlog:safepoint	
+XLOG_CLASS_LOAD	String	-Xlog:class+load	
+XLOG_CLASS_UNLOAD	String	-Xlog:class+unload	
+XLOG_COMPILER	String	-Xlog:compiler	
+XLOG_OS_CONTAINER	String	-Xlog:os+container	
+# Source: JDK 21 java man page, -Xlog Output and Description (-Xlog syntax output-options)
+# Note: file=, filecount= and filesize= are -Xlog output fragments, not standalone options;
+#       they are appended after the tag selector/output, e.g.
+#       -Xlog:gc:file=gc.log:time:filecount=5,filesize=10m
+XLOG_FILE	String	file=	
+XLOG_FILECOUNT	String	filecount=	
+XLOG_FILESIZE	String	filesize=	
+# Source: JDK 21 java man page, Standard Options for Java (-verbose:gc)
+VERBOSE_GC	String	-verbose:gc	
+# Source: JDK 8 java man page, Advanced Garbage Collection Options; OpenJDK 8/21 hotspot GC globals
+# URL: https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html
+# Section: -XX:+PrintGC, -XX:+PrintGCDetails, -XX:+PrintGCTimeStamps, -XX:+PrintGCDateStamps,
+#          -XX:+PrintTenuringDistribution, -XX:+PrintAdaptiveSizePolicy,
+#          -XX:+PrintGCApplicationStoppedTime, -XX:+PrintGCApplicationConcurrentTime, -XX:+PrintReferenceGC
+# Note: legacy GC logging flags; deprecated in JDK 9+ and replaced by unified logging (-Xlog:gc*).
+PRINT_GC	String	-XX:+PrintGC	
+PRINT_GC_DETAILS	String	-XX:+PrintGCDetails	
+PRINT_GC_TIMESTAMPS	String	-XX:+PrintGCTimeStamps	
+PRINT_GC_DATE_STAMPS	String	-XX:+PrintGCDateStamps	
+PRINT_TENURING_DISTRIBUTION	String	-XX:+PrintTenuringDistribution	
+PRINT_ADAPTIVE_SIZE_POLICY	String	-XX:+PrintAdaptiveSizePolicy	
+PRINT_GC_APPLICATION_STOPPED_TIME	String	-XX:+PrintGCApplicationStoppedTime	
+PRINT_GC_APPLICATION_CONCURRENT_TIME	String	-XX:+PrintGCApplicationConcurrentTime	
+PRINT_REFERENCE_GC	String	-XX:+PrintReferenceGC	
+# Alias of XLOG (same value).
+LOG	String	-Xlog:	

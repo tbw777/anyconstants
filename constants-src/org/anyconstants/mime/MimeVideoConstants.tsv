@@ -1,0 +1,47 @@
+# Source: IANA Media Types registry, "video" tree (see each entry's RFC or
+# registration reference in the registry).
+# https://www.iana.org/assignments/media-types/video.csv
+# Section: IANA Media Types registry, video tree.
+name	type	value	strFormat
+VIDEO_3GPP	String	video/3gpp	
+VIDEO_3GPP2	String	video/3gpp2	
+VIDEO_H261	String	video/H261	
+VIDEO_H263	String	video/H263	
+VIDEO_H264	String	video/H264	
+VIDEO_H265	String	video/H265	
+VIDEO_JPEG	String	video/JPEG	
+VIDEO_MJ2	String	video/mj2	
+VIDEO_MP4	String	video/mp4	
+VIDEO_MP2T	String	video/MP2T	
+VIDEO_MPEG	String	video/mpeg	
+VIDEO_OGG	String	video/ogg	
+VIDEO_QUICKTIME	String	video/quicktime	
+VIDEO_VND_DVB_FILE	String	video/vnd.dvb.file	
+VIDEO_VND_FVT	String	video/vnd.fvt	
+VIDEO_VND_MPEGURL	String	video/vnd.mpegurl	
+VIDEO_VND_UVVU_MP4	String	video/vnd.uvvu.mp4	
+VIDEO_VND_VIVO	String	video/vnd.vivo	
+VIDEO_WEBM	String	video/webm	
+# Source: legacy/unregistered video types from Apache HTTP Server mime.types,
+# Debian mime-support mime.types and MDN Web Docs.
+# https://raw.githubusercontent.com/apache/httpd/trunk/docs/conf/mime.types
+# https://android.googlesource.com/platform/external/mime-support/+/refs/heads/master/mime.types
+# https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types/Common_types
+VIDEO_JPM	String	video/jpm	
+VIDEO_VND_MOTOROLA_MP4V_ES	String	video/vnd.motorola.mp4v-es	
+VIDEO_VND_MOTOROLA_MP4V_ES2	String	video/vnd.motorola.mp4v-es2	
+VIDEO_VND_MTS	String	video/vnd.mts	
+VIDEO_VND_RN_REALVIDEO	String	video/vnd.rn-realvideo	
+VIDEO_X_F4V	String	video/x-f4v	
+VIDEO_X_FLI	String	video/x-fli	
+VIDEO_X_FLV	String	video/x-flv	
+VIDEO_X_M4V	String	video/x-m4v	
+VIDEO_X_MNG	String	video/x-mng	
+VIDEO_X_MS_ASF	String	video/x-ms-asf	
+VIDEO_X_MS_VOB	String	video/x-ms-vob	
+VIDEO_X_MS_WM	String	video/x-ms-wm	
+VIDEO_X_MS_WMV	String	video/x-ms-wmv	
+VIDEO_X_MS_WMX	String	video/x-ms-wmx	
+VIDEO_X_MS_WVX	String	video/x-ms-wvx	
+VIDEO_X_MSVIDEO	String	video/x-msvideo	
+VIDEO_X_SGI_MOVIE	String	video/x-sgi-movie	

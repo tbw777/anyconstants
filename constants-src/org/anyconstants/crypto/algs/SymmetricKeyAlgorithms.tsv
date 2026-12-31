@@ -1,0 +1,12 @@
+# Source: Oracle Java SE 17 Security Developer's Guide, Java Security Standard Algorithm Names, Cipher and KeyGenerator Algorithms (AES, ARCFOUR, Blowfish, ChaCha20, DES, DESede, RC2): https://docs.oracle.com/en/java/javase/17/docs/specs/security/standard-names.html
+# RC4 is the widely used alias of ARCFOUR; RC5 is supplied by third-party providers such as Bouncy Castle: https://www.bouncycastle.org/documentation/documentation-java/
+name	type	value	strFormat
+AES	String	AES	
+ARCFOUR	String	ARCFOUR	
+BLOWFISH	String	Blowfish	
+CHACHA20	String	ChaCha20	
+DES	String	DES	
+DESEDE	String	DESede	
+RC2	String	RC2	
+RC4	String	RC4	
+RC5	String	RC5	

@@ -1,0 +1,35 @@
+# Source: Oracle Java SE 17 Security Developer's Guide, Java Security Standard Algorithm Names, Cipher (encryption/decryption) Algorithms, Cipher Modes, Cipher Paddings and PBE Algorithms: https://docs.oracle.com/en/java/javase/17/docs/specs/security/standard-names.html
+# AES_128/AES_192/AES_256 key-size-qualified transformations follow the provider convention accepted by Conscrypt (CAPABILITIES.md, Cipher): https://github.com/google/conscrypt/blob/master/CAPABILITIES.md
+name	type	value	strFormat
+AES_CBC_NO_PADDING	String	AES/CBC/NoPadding	
+AES_CBC_PKCS5	String	AES/CBC/PKCS5Padding	
+AES_CTR_NO_PADDING	String	AES/CTR/NoPadding	
+AES_ECB_NO_PADDING	String	AES/ECB/NoPadding	
+AES_ECB_PKCS5	String	AES/ECB/PKCS5Padding	
+AES_GCM_NO_PADDING	String	AES/GCM/NoPadding	
+AES_128_CBC_PKCS5	String	AES_128/CBC/PKCS5Padding	
+AES_192_CBC_PKCS5	String	AES_192/CBC/PKCS5Padding	
+AES_256_CBC_PKCS5	String	AES_256/CBC/PKCS5Padding	
+AES_WRAP	String	AESWrap	
+AES_WRAP_128	String	AESWrap_128	
+AES_WRAP_192	String	AESWrap_192	
+AES_WRAP_256	String	AESWrap_256	
+DES_CBC_NO_PADDING	String	DES/CBC/NoPadding	
+DES_CBC_PKCS5	String	DES/CBC/PKCS5Padding	
+DES_ECB_PKCS5	String	DES/ECB/PKCS5Padding	
+DESEDE_CBC_NO_PADDING	String	DESede/CBC/NoPadding	
+DESEDE_CBC_PKCS5	String	DESede/CBC/PKCS5Padding	
+DESEDE_ECB_PKCS5	String	DESede/ECB/PKCS5Padding	
+BLOWFISH_CBC_PKCS5	String	Blowfish/CBC/PKCS5Padding	
+RC2_CBC_PKCS5	String	RC2/CBC/PKCS5Padding	
+ARCFOUR	String	ARCFOUR	
+RSA_ECB_NO_PADDING	String	RSA/ECB/NoPadding	
+RSA_ECB_PKCS1	String	RSA/ECB/PKCS1Padding	
+RSA_ECB_OAEP_SHA1	String	RSA/ECB/OAEPWithSHA-1AndMGF1Padding	
+RSA_ECB_OAEP_SHA256	String	RSA/ECB/OAEPWithSHA-256AndMGF1Padding	
+RSA_ECB_OAEP_SHA384	String	RSA/ECB/OAEPWithSHA-384AndMGF1Padding	
+RSA_ECB_OAEP_SHA512	String	RSA/ECB/OAEPWithSHA-512AndMGF1Padding	
+PBE_WITH_MD5_AND_DES	String	PBEWithMD5AndDES	
+PBE_WITH_SHA1_AND_DESEDE	String	PBEWithSHA1AndDESede	
+PBE_WITH_HMAC_SHA256_AND_AES_128	String	PBEWithHmacSHA256AndAES_128	
+PBE_WITH_HMAC_SHA256_AND_AES_256	String	PBEWithHmacSHA256AndAES_256	

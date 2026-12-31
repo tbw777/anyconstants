@@ -1,0 +1,8 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+CACHE_STATUS	String	Cache-Status	
+CDN_CACHE_CONTROL	String	CDN-Cache-Control	
+CDN_LOOP	String	CDN-Loop	
+PROXY_STATUS	String	Proxy-Status	

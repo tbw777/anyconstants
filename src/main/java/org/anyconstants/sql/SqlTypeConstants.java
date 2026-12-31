@@ -1,0 +1,72 @@
+// Generated from org/anyconstants/sql/SqlTypeConstants.tsv by anyconstants generator. Do not edit.
+package org.anyconstants.sql;
+
+public final class SqlTypeConstants {
+    private SqlTypeConstants() {}
+
+    public static final String CHAR = "CHAR";
+    public static final String VARCHAR = "VARCHAR";
+    public static final String VARCHAR2 = "VARCHAR2";
+    public static final String NCHAR = "NCHAR";
+    public static final String NVARCHAR = "NVARCHAR";
+    public static final String NVARCHAR2 = "NVARCHAR2";
+    public static final String TEXT = "TEXT";
+    public static final String CLOB = "CLOB";
+    public static final String NCLOB = "NCLOB";
+    public static final String BOOLEAN = "BOOLEAN";
+    public static final String BIT = "BIT";
+    public static final String TINYINT = "TINYINT";
+    public static final String SMALLINT = "SMALLINT";
+    public static final String MEDIUMINT = "MEDIUMINT";
+    public static final String INTEGER = "INTEGER";
+    public static final String INT = "INT";
+    public static final String BIGINT = "BIGINT";
+    public static final String DECIMAL = "DECIMAL";
+    public static final String NUMERIC = "NUMERIC";
+    public static final String NUMBER = "NUMBER";
+    public static final String FLOAT = "FLOAT";
+    public static final String REAL = "REAL";
+    public static final String DOUBLE = "DOUBLE";
+    public static final String DOUBLE_PRECISION = "DOUBLE PRECISION";
+    public static final String MONEY = "MONEY";
+    public static final String DATE = "DATE";
+    public static final String TIME = "TIME";
+    public static final String TIME_WITH_TIME_ZONE = "TIME WITH TIME ZONE";
+    public static final String TIMESTAMP = "TIMESTAMP";
+    public static final String TIMESTAMP_WITH_TIME_ZONE = "TIMESTAMP WITH TIME ZONE";
+    public static final String TIMESTAMPTZ = "TIMESTAMPTZ";
+    public static final String INTERVAL = "INTERVAL";
+    public static final String YEAR = "YEAR";
+    public static final String BINARY = "BINARY";
+    public static final String VARBINARY = "VARBINARY";
+    public static final String BLOB = "BLOB";
+    public static final String BYTEA = "BYTEA";
+    public static final String RAW = "RAW";
+    public static final String LONG_RAW = "LONG RAW";
+    public static final String UUID = "UUID";
+    public static final String JSON = "JSON";
+    public static final String JSONB = "JSONB";
+    public static final String XML = "XML";
+    public static final String ARRAY = "ARRAY";
+    public static final String ENUM = "ENUM";
+    public static final String SET = "SET";
+    public static final String INET = "INET";
+    public static final String CIDR = "CIDR";
+    public static final String MACADDR = "MACADDR";
+    public static final String GEOMETRY = "GEOMETRY";
+    public static final String GEOGRAPHY = "GEOGRAPHY";
+    public static final String SERIAL = "SERIAL";
+    public static final String BIGSERIAL = "BIGSERIAL";
+    public static final String SMALLSERIAL = "SMALLSERIAL";
+    public static final String IDENTITY = "IDENTITY";
+    public static final String AUTO_INCREMENT = "AUTO_INCREMENT";
+    public static final int VARCHAR_DEFAULT_LENGTH = 255;
+    public static final int TEXT_MAX_LENGTH = 65535;
+    public static final int MEDIUMTEXT_MAX_LENGTH = 16777215;
+    public static final int LONGTEXT_MAX_LENGTH = 2147483647;
+    public static final int TINYINT_MAX = 127;
+    public static final int SMALLINT_MAX = 32767;
+    public static final int INTEGER_MAX = 2147483647;
+    public static final int DECIMAL_DEFAULT_PRECISION = 38;
+    public static final int DECIMAL_DEFAULT_SCALE = 0;
+}

@@ -1,0 +1,26 @@
+# Source: IANA Protocol Numbers registry (https://www.iana.org/assignments/protocol-numbers/) and Java networking protocol names.
+name	type	value	strFormat
+TCP	String	TCP	
+UDP	String	UDP	
+ICMP	String	ICMP	
+ICMPV6	String	ICMPv6	
+IGMP	String	IGMP	
+GRE	String	GRE	
+ESP	String	ESP	
+AH	String	AH	
+SCTP	String	SCTP	
+DCCP	String	DCCP	
+QUIC	String	QUIC	
+IPPROTO_IP	int	0	
+IPPROTO_ICMP	int	1	
+IPPROTO_IGMP	int	2	
+IPPROTO_TCP	int	6	
+IPPROTO_UDP	int	17	
+IPPROTO_GRE	int	47	
+IPPROTO_ESP	int	50	
+IPPROTO_AH	int	51	
+IPPROTO_ICMPV6	int	58	
+IPPROTO_SCTP	int	132	
+IPPROTO_DCCP	int	33	
+IPV4	String	IPv4	
+IPV6	String	IPv6	

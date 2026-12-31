@@ -1,0 +1,6 @@
+# Source: IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv), KOI8-R (RFC 1489) and KOI8-U (RFC 2319); RFC 2978.
+# KOI8-T is not registered in IANA and is not provided by the Oracle JDK table; its exact converter name is taken from the ICU/libiconv KOI8-T charset.
+name	type	value	strFormat
+KOI8_R	String	KOI8-R	
+KOI8_U	String	KOI8-U	
+KOI8_T	String	KOI8-T	

@@ -1,0 +1,29 @@
+# Source: ordinary decimal arithmetic values; numeric identity/unit meanings (zero, one, hundred, thousand, million, billion, half, minus one). Types are int, long or double according to each value.
+# Java Language Specification 25, sections 3.10.1 and 3.10.2 (decimal integer and floating-point literals), https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-3.10.1 ; decimal unit prefixes from SI/IEC 80000-1 naming (hundred=10^2, thousand=10^3, million=10^6, billion=10^9).
+name	type	value	strFormat
+ZERO	int	0	
+ONE	int	1	
+TWO	int	2	
+THREE	int	3	
+FOUR	int	4	
+FIVE	int	5	
+SIX	int	6	
+SEVEN	int	7	
+EIGHT	int	8	
+NINE	int	9	
+TEN	int	10	
+HUNDRED	int	100	
+THOUSAND	int	1000	
+MINUS_ONE	int	-1	
+ZERO_LONG	long	0	
+ONE_LONG	long	1	
+MINUS_ONE_LONG	long	-1	
+THOUSAND_LONG	long	1000	
+MILLION_LONG	long	1000000	
+BILLION_LONG	long	1000000000	
+ZERO_DOUBLE	double	0	
+ONE_DOUBLE	double	1	
+MINUS_ONE_DOUBLE	double	-1	
+HALF	double	0.5	
+TEN_DOUBLE	double	10	
+HUNDRED_DOUBLE	double	100	

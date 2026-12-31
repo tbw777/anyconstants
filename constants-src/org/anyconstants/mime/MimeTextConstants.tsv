@@ -1,0 +1,30 @@
+# Source: IANA Media Types registry, "text" tree (see each entry's RFC or
+# registration reference in the registry).
+# https://www.iana.org/assignments/media-types/text.csv
+# Section: IANA Media Types registry, text tree.
+name	type	value	strFormat
+TEXT_PLAIN	String	text/plain	
+TEXT_HTML	String	text/html	
+TEXT_CSS	String	text/css	
+TEXT_JAVASCRIPT	String	text/javascript	
+TEXT_CSV	String	text/csv	
+TEXT_MARKDOWN	String	text/markdown	
+TEXT_CALENDAR	String	text/calendar	
+TEXT_VCARD	String	text/vcard	
+TEXT_XML	String	text/xml	
+TEXT_RICHTEXT	String	text/richtext	
+TEXT_RFC822_HEADERS	String	text/rfc822-headers	
+TEXT_TAB_SEPARATED_VALUES	String	text/tab-separated-values	
+TEXT_T140	String	text/t140	
+TEXT_VTT	String	text/vtt	
+TEXT_CACHE_MANIFEST	String	text/cache-manifest	
+# Source: legacy/unregistered text source-code types from Apache HTTP Server
+# mime.types, Debian mime-support mime.types and MDN Web Docs.
+# https://raw.githubusercontent.com/apache/httpd/trunk/docs/conf/mime.types
+# https://android.googlesource.com/platform/external/mime-support/+/refs/heads/master/mime.types
+# https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types/Common_types
+TEXT_X_SHELLSCRIPT	String	text/x-shellscript	
+TEXT_X_PYTHON	String	text/x-python	
+TEXT_X_JAVA_SOURCE	String	text/x-java-source	
+TEXT_X_C	String	text/x-c	
+TEXT_X_MARKDOWN	String	text/x-markdown	

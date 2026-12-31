@@ -1,0 +1,18 @@
+# Source: IANA Media Types registry, "multipart" tree (see each entry's RFC or
+# registration reference in the registry).
+# https://www.iana.org/assignments/media-types/multipart.csv
+# Section: IANA Media Types registry, multipart tree.
+name	type	value	strFormat
+MULTIPART_ALTERNATIVE	String	multipart/alternative	
+MULTIPART_APPLEDOUBLE	String	multipart/appledouble	
+MULTIPART_BYTERANGES	String	multipart/byteranges	
+MULTIPART_DIGEST	String	multipart/digest	
+MULTIPART_ENCRYPTED	String	multipart/encrypted	
+MULTIPART_FORM_DATA	String	multipart/form-data	
+MULTIPART_HEADER_SET	String	multipart/header-set	
+MULTIPART_MIXED	String	multipart/mixed	
+MULTIPART_PARALLEL	String	multipart/parallel	
+MULTIPART_RELATED	String	multipart/related	
+MULTIPART_REPORT	String	multipart/report	
+MULTIPART_SIGNED	String	multipart/signed	
+MULTIPART_VOICE_MESSAGE	String	multipart/voice-message	

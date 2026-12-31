@@ -1,0 +1,16 @@
+# Source: IANA URI Schemes registry (registered entries ssh, telnet, git, svn,
+# ldap, ldaps, gopher, mms, rtsp); RFC 4516 (ldap), RFC 4266 (gopher), RFC 2326/7826 (rtsp)
+# URL: https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
+# Section/table: Uniform Resource Identifier (URI) Schemes
+# Опущено svn+ssh: такая URI-схема не зарегистрирована IANA.
+name	type	value	strFormat
+SCHEME_SSH	String	ssh	
+SCHEME_TELNET	String	telnet	
+SCHEME_GIT	String	git	
+SCHEME_SVN	String	svn	
+SCHEME_LDAP	String	ldap	
+SCHEME_LDAPS	String	ldaps	
+SCHEME_GOPHER	String	gopher	
+SCHEME_MMS	String	mms	
+SCHEME_RTSP	String	rtsp	
+SCHEME_SVN_SSH	String	svn+ssh	

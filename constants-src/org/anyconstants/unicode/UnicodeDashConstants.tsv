@@ -1,0 +1,18 @@
+# Source: Unicode Character Database 18.0.0, UnicodeData.txt, https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt (Unicode 18.0.0), General Punctuation (U+2010..U+2015), Mathematical Operators (U+2212), Small Form Variants (U+FE58, U+FE63) and Halfwidth and Fullwidth Forms (U+FF0D).
+# Values follow the official Unicode character names; String fields are the corresponding one-character strings.
+name	type	value	strFormat
+HYPHEN_MINUS	char	\u002D	
+HYPHEN	char	\u2010	
+NON_BREAKING_HYPHEN	char	\u2011	
+FIGURE_DASH	char	\u2012	
+EN_DASH	char	\u2013	
+EM_DASH	char	\u2014	
+HORIZONTAL_BAR	char	\u2015	
+MINUS_SIGN	char	\u2212	
+SMALL_HYPHEN_MINUS	char	\uFE63	
+SMALL_EM_DASH	char	\uFE58	
+FULLWIDTH_HYPHEN_MINUS	char	\uFF0D	
+HYPHEN_MINUS_STR	String	\u002D	
+EN_DASH_STR	String	\u2013	
+EM_DASH_STR	String	\u2014	
+MINUS_SIGN_STR	String	\u2212	

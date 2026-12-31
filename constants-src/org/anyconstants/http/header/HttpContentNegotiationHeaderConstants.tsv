@@ -1,0 +1,12 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+ACCEPT	String	Accept	
+ACCEPT_CHARSET	String	Accept-Charset	
+ACCEPT_ENCODING	String	Accept-Encoding	
+ACCEPT_LANGUAGE	String	Accept-Language	
+ACCEPT_RANGES	String	Accept-Ranges	
+ACCEPT_PATCH	String	Accept-Patch	
+ACCEPT_DATETIME	String	Accept-Datetime	
+TE	String	TE	

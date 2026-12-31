@@ -1,0 +1,10 @@
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Advanced Runtime Options (-XX:+UseContainerSupport, -XX:ActiveProcessorCount=x, -XX:MaxRAM=n)
+name	type	value	strFormat
+USE_CONTAINER_SUPPORT	String	-XX:+UseContainerSupport	
+ACTIVE_PROCESSOR_COUNT	String	-XX:ActiveProcessorCount=	
+MAX_RAM	String	-XX:MaxRAM=	
+# Source: OpenJDK hotspot globals.hpp (JDK 8u191/9/10 experimental flag UseCGroupMemoryLimitForHeap)
+# URL: https://github.com/openjdk/jdk8u/blob/master/hotspot/src/share/vm/runtime/globals.hpp
+# Note: experimental in JDK 8u191-10, requires -XX:+UnlockExperimentalVMOptions; superseded by UseContainerSupport.
+USE_CGROUP_MEMORY_LIMIT_FOR_HEAP	String	-XX:+UseCGroupMemoryLimitForHeap	

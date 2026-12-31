@@ -1,0 +1,22 @@
+# Source: java.time.format.DateTimeFormatter pattern letters (JAVA SE 8+), Pattern Letters and Symbols:
+# https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/time/format/DateTimeFormatter.html#patterns
+# Note: values are individual java.time DateTimeFormatter pattern elements intended for composing formatters; they are patterns, not sample values.
+name	type	value	strFormat
+YEAR	String	yyyy	
+YEAR_TWO_DIGITS	String	yy	
+MONTH	String	MM	
+MONTH_NAME_SHORT	String	MMM	
+MONTH_NAME_FULL	String	MMMM	
+DAY	String	dd	
+DAY_OF_YEAR	String	DDD	
+HOUR_24	String	HH	
+HOUR_12	String	hh	
+MINUTE	String	mm	
+SECOND	String	ss	
+MILLISECOND	String	SSS	
+AM_PM	String	a	
+TIMEZONE_OFFSET_COLON	String	XXX	
+TIMEZONE_OFFSET_NO_COLON	String	XX	
+TIMEZONE_NAME	String	zzz	
+ERA	String	G	
+WEEK_OF_YEAR	String	ww	

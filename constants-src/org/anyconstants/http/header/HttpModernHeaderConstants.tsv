@@ -1,0 +1,18 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+CAPSULE_PROTOCOL	String	Capsule-Protocol	
+CLIENT_CERT	String	Client-Cert	
+CLIENT_CERT_CHAIN	String	Client-Cert-Chain	
+LINK_TEMPLATE	String	Link-Template	
+NO_VARY_SEARCH	String	No-Vary-Search	
+PRIORITY	String	Priority	
+REPORTING_ENDPOINTS	String	Reporting-Endpoints	
+PING_FROM	String	Ping-From	
+PING_TO	String	Ping-To	
+LAST_EVENT_ID	String	Last-Event-ID	
+NEL	String	NEL	
+OPTIONAL_WWW_AUTHENTICATE	String	Optional-WWW-Authenticate	
+MEMENTO_DATETIME	String	Memento-Datetime	
+OSCORE	String	OSCORE	

@@ -1,0 +1,13 @@
+# Source: Oracle Java SE 17 Security Developer's Guide, Java Security Standard Algorithm Names, sections KeyPairGenerator, KeyFactory, KeyAgreement and Signature: https://docs.oracle.com/en/java/javase/17/docs/specs/security/standard-names.html
+# DH is the standard "DiffieHellman" algorithm name; Ed25519/Ed448 use the Java-standard capitalization.
+name	type	value	strFormat
+RSA	String	RSA	
+DSA	String	DSA	
+EC	String	EC	
+ECDSA	String	ECDSA	
+ECDH	String	ECDH	
+DH	String	DiffieHellman	
+X25519	String	X25519	
+X448	String	X448	
+ED25519	String	Ed25519	
+ED448	String	Ed448	

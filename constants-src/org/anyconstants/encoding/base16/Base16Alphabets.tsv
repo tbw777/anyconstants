@@ -1,0 +1,5 @@
+# Source: RFC 4648, section 8 (Base 16 Encoding), https://www.rfc-editor.org/rfc/rfc4648#section-8 ; ASCII lowercase/uppercase hexadecimal digits from ANSI X3.4-1986.
+# The structure metadata declares these fields as Constant<String>; they are represented here with the generator's supported String type (the only generator-supported compile-time type with the same value).
+name	type	value	strFormat
+LOWER	String	0123456789abcdef	
+UPPER	String	0123456789ABCDEF	

@@ -1,0 +1,7 @@
+# Source: RFC 5861, Sections 3-4, https://www.rfc-editor.org/rfc/rfc5861 (stale-while-revalidate, stale-if-error).
+# Source: RFC 8246, Section 2, https://www.rfc-editor.org/rfc/rfc8246#section-2 (immutable).
+# Cache-Control directives are case-insensitive; the canonical lowercase spellings are used.
+name	type	value	strFormat
+STALE_WHILE_REVALIDATE	String	stale-while-revalidate	
+STALE_IF_ERROR	String	stale-if-error	
+IMMUTABLE	String	immutable	

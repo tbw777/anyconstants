@@ -1,0 +1,45 @@
+# Source: IANA Media Types registry, "audio" tree (registered types; see each
+# entry's RFC reference in the registry).
+# https://www.iana.org/assignments/media-types/audio.csv
+# Section: IANA Media Types registry, audio tree.
+name	type	value	strFormat
+AUDIO_AAC	String	audio/aac	
+AUDIO_AC3	String	audio/ac3	
+AUDIO_AMR	String	audio/AMR	
+AUDIO_AMR_WB	String	audio/AMR-WB	
+AUDIO_BASIC	String	audio/basic	
+AUDIO_EAC3	String	audio/eac3	
+AUDIO_FLAC	String	audio/flac	
+AUDIO_MP4	String	audio/mp4	
+AUDIO_MPEG	String	audio/mpeg	
+AUDIO_OGG	String	audio/ogg	
+AUDIO_OPUS	String	audio/opus	
+AUDIO_SPEEX	String	audio/speex	
+AUDIO_TELEPHONE_EVENT	String	audio/telephone-event	
+AUDIO_TONE	String	audio/tone	
+AUDIO_VND_DOLBY_MLP	String	audio/vnd.dolby.mlp	
+AUDIO_VND_DTS	String	audio/vnd.dts	
+AUDIO_VND_DTS_HD	String	audio/vnd.dts.hd	
+AUDIO_VORBIS	String	audio/vorbis	
+AUDIO_VORBIS_CONFIG	String	audio/vorbis-config	
+AUDIO_WEBM	String	audio/webm	
+# Source: legacy/unregistered audio types from Apache HTTP Server mime.types,
+# Debian mime-support mime.types and MDN Web Docs (common MIME types).
+# https://raw.githubusercontent.com/apache/httpd/trunk/docs/conf/mime.types
+# https://android.googlesource.com/platform/external/mime-support/+/refs/heads/master/mime.types
+# https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types/Common_types
+AUDIO_MIDI	String	audio/midi	
+AUDIO_MPEGURL	String	audio/mpegurl	
+AUDIO_VND_RN_REALAUDIO	String	audio/vnd.rn-realaudio	
+AUDIO_WAV	String	audio/wav	
+AUDIO_X_AIFF	String	audio/x-aiff	
+AUDIO_X_GSM	String	audio/x-gsm	
+AUDIO_X_MIDI	String	audio/x-midi	
+AUDIO_X_MPEGURL	String	audio/x-mpegurl	
+AUDIO_X_MS_WMA	String	audio/x-ms-wma	
+AUDIO_X_MS_WAX	String	audio/x-ms-wax	
+AUDIO_X_PN_REALAUDIO	String	audio/x-pn-realaudio	
+AUDIO_X_PN_REALAUDIO_PLUGIN	String	audio/x-pn-realaudio-plugin	
+AUDIO_X_REALAUDIO	String	audio/x-realaudio	
+AUDIO_X_SCPLS	String	audio/x-scpls	
+AUDIO_X_WAV	String	audio/x-wav	

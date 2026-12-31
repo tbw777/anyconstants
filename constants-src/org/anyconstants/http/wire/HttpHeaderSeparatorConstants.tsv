@@ -1,0 +1,6 @@
+# Source: RFC 9112 §5.1 (field-line = field-name ":" OWS field-value OWS)
+# URL: https://www.rfc-editor.org/rfc/rfc9112.html#section-5.1
+# Section: Message Format / field-line
+name	type	value	strFormat
+HEADER_SEPARATOR	String	:\u0020	
+HEADER_SEPARATOR_NO_SPACE	String	:	

@@ -1,0 +1,9 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+PREFIXED_STRING_PRIORITY	String	PRIORITY	
+PREFIXED_STRING_EXECUTE	String	EXECUTE	
+PREFIXED_STRING_SELECT	String	SELECT	
+PREFIXED_STRING_OPERATE	String	OPERATE	

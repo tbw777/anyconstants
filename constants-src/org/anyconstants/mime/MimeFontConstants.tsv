@@ -1,0 +1,23 @@
+# Source: IANA Media Types registry, "font" tree (RFC 8081 registers font/*).
+# https://www.iana.org/assignments/media-types/font.csv
+# Section: IANA Media Types registry, font tree.
+name	type	value	strFormat
+FONT_COLLECTION	String	font/collection	
+FONT_OTF	String	font/otf	
+FONT_SFNT	String	font/sfnt	
+FONT_TTF	String	font/ttf	
+FONT_WOFF	String	font/woff	
+FONT_WOFF2	String	font/woff2	
+# Source: IANA Media Types registry, "application" tree (registered font types
+# historically used with the application/ prefix; application/font-woff is
+# marked deprecated in favor of font/woff).
+# https://www.iana.org/assignments/media-types/application.csv
+# Section: IANA Media Types registry, application tree.
+APPLICATION_VND_MS_FONTOBJECT	String	application/vnd.ms-fontobject	
+APPLICATION_FONT_WOFF	String	application/font-woff	
+# Source: legacy unregistered font aliases from Debian mime-support mime.types
+# and freedesktop.org shared-mime-info.
+# https://android.googlesource.com/platform/external/mime-support/+/refs/heads/master/mime.types
+APPLICATION_FONT_WOFF2	String	application/font-woff2	
+APPLICATION_X_FONT_TTF	String	application/x-font-ttf	
+APPLICATION_X_FONT_OTF	String	application/x-font-otf	

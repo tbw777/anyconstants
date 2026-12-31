@@ -1,0 +1,38 @@
+# Source: RFC 8259, section 7 (Strings: JSON escape sequences), https://www.rfc-editor.org/rfc/rfc8259#section-7 ; Java Language Specification 25, section 3.10.6 (Escape Sequences for Character and String Literals), https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-3.10.6 ; W3C XML 1.0 (Fifth Edition), section 4.6 (Predefined Entities), https://www.w3.org/TR/xml/#sec-predefined-ent ; WHATWG HTML Living Standard, section 13.5 (Named character references), https://html.spec.whatwg.org/multipage/named-characters.html .
+# JSON_* and JAVA_* values are the literal escape-sequence text (for example JSON_NEWLINE is backslash followed by n), as opposed to the control characters themselves. XML_* and HTML_* values are the literal entity-reference text. BACKSLASH_STR is the one-character String counterpart of the BACKSLASH char.
+name	type	value	strFormat
+BACKSLASH	char	\\	
+BACKSLASH_STR	String	\\	
+QUOTE	char	\"	
+SINGLE_QUOTE	char	\'	
+SLASH	char	/	
+JSON_QUOTE	String	\\\"	
+JSON_BACKSLASH	String	\\\\	
+JSON_SLASH	String	\\/	
+JSON_BACKSPACE	String	\\b	
+JSON_FORM_FEED	String	\\f	
+JSON_NEWLINE	String	\\n	
+JSON_CARRIAGE_RETURN	String	\\r	
+JSON_TAB	String	\\t	
+JAVA_NEWLINE	String	\\n	
+JAVA_CARRIAGE_RETURN	String	\\r	
+JAVA_TAB	String	\\t	
+JAVA_BACKSPACE	String	\\b	
+JAVA_FORM_FEED	String	\\f	
+JAVA_BACKSLASH	String	\\\\	
+JAVA_SINGLE_QUOTE	String	\\'	
+JAVA_DOUBLE_QUOTE	String	\\\"	
+XML_AMPERSAND	String	&amp;	
+XML_LESS_THAN	String	&lt;	
+XML_GREATER_THAN	String	&gt;	
+XML_QUOTE	String	&quot;	
+XML_APOSTROPHE	String	&apos;	
+HTML_NON_BREAKING_SPACE	String	&nbsp;	
+HTML_COPYRIGHT	String	&copy;	
+HTML_REGISTERED	String	&reg;	
+HTML_TRADEMARK	String	&trade;	
+HTML_AMPERSAND	String	&amp;	
+HTML_LESS_THAN	String	&lt;	
+HTML_GREATER_THAN	String	&gt;	
+HTML_QUOTE	String	&quot;	
+HTML_APOSTROPHE	String	&apos;	

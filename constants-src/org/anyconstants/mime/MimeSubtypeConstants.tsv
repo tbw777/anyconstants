@@ -1,0 +1,38 @@
+# Source: IANA Media Types registry subtype tokens, from the tree templates
+# (application, multipart, text, font, image, audio, model, etc.) and the
+# structured-syntax suffixes defined by the corresponding IANA registrations
+# and RFCs (e.g. +xml in RFC 7303, +json in RFC 6839, +yaml in RFC 9512).
+# https://www.iana.org/assignments/media-types/media-types.xhtml
+# These values are media subtype (or top-level type) tokens, not full types.
+name	type	value	strFormat
+ATOM_XML	String	atom+xml	
+CSS	String	css	
+CSV	String	csv	
+FORM_DATA	String	form-data	
+GEO_JSON	String	geo+json	
+GZIP	String	gzip	
+HTML	String	html	
+JAVASCRIPT	String	javascript	
+JSON	String	json	
+JSON_PATCH_JSON	String	json-patch+json	
+JSON_SEQ	String	json-seq	
+LD_JSON	String	ld+json	
+MARKDOWN	String	markdown	
+MIXED	String	mixed	
+MULTIPART	String	multipart	
+OCTET_STREAM	String	octet-stream	
+OGG	String	ogg	
+PDF	String	pdf	
+PLAIN	String	plain	
+PNG	String	png	
+PROBLEM_JSON	String	problem+json	
+PROBLEM_XML	String	problem+xml	
+RSS_XML	String	rss+xml	
+SVG_XML	String	svg+xml	
+TEXT	String	text	
+VND_API_JSON	String	vnd.api+json	
+WASM	String	wasm	
+XML	String	xml	
+YAML	String	yaml	
+ZIP	String	zip	
+ZSTD	String	zstd	

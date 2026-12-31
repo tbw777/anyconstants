@@ -1,0 +1,39 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+DNT	String	DNT	
+SAVE_DATA	String	Save-Data	
+SEC_CH_UA	String	Sec-CH-UA	
+SEC_CH_UA_ARCH	String	Sec-CH-UA-Arch	
+SEC_CH_UA_BITNESS	String	Sec-CH-UA-Bitness	
+SEC_CH_UA_FULL_VERSION	String	Sec-CH-UA-Full-Version	
+SEC_CH_UA_FULL_VERSION_LIST	String	Sec-CH-UA-Full-Version-List	
+SEC_CH_UA_MOBILE	String	Sec-CH-UA-Mobile	
+SEC_CH_UA_MODEL	String	Sec-CH-UA-Model	
+SEC_CH_UA_PLATFORM	String	Sec-CH-UA-Platform	
+SEC_CH_UA_PLATFORM_VERSION	String	Sec-CH-UA-Platform-Version	
+SEC_CH_UA_WOW64	String	Sec-CH-UA-WoW64	
+SEC_CH_UA_FORM_FACTORS	String	Sec-CH-UA-Form-Factors	
+SEC_CH_PREFERS_COLOR_SCHEME	String	Sec-CH-Prefers-Color-Scheme	
+SEC_CH_PREFERS_REDUCED_MOTION	String	Sec-CH-Prefers-Reduced-Motion	
+SEC_CH_PREFERS_REDUCED_TRANSPARENCY	String	Sec-CH-Prefers-Reduced-Transparency	
+SEC_CH_PREFERS_CONTRAST	String	Sec-CH-Prefers-Contrast	
+SEC_CH_PREFERS_REDUCED_DATA	String	Sec-CH-Prefers-Reduced-Data	
+SEC_CH_DEVICE_MEMORY	String	Sec-CH-Device-Memory	
+SEC_CH_DPR	String	Sec-CH-DPR	
+SEC_CH_WIDTH	String	Sec-CH-Width	
+SEC_CH_VIEWPORT_WIDTH	String	Sec-CH-Viewport-Width	
+SEC_CH_DOWNLINK	String	Sec-CH-Downlink	
+SEC_CH_ECT	String	Sec-CH-ECT	
+SEC_CH_RTT	String	Sec-CH-RTT	
+SEC_FETCH_DEST	String	Sec-Fetch-Dest	
+SEC_FETCH_MODE	String	Sec-Fetch-Mode	
+SEC_FETCH_SITE	String	Sec-Fetch-Site	
+SEC_FETCH_USER	String	Sec-Fetch-User	
+SEC_PURPOSE	String	Sec-Purpose	
+SEC_WEBSOCKET_KEY	String	Sec-WebSocket-Key	
+SEC_WEBSOCKET_VERSION	String	Sec-WebSocket-Version	
+SEC_WEBSOCKET_PROTOCOL	String	Sec-WebSocket-Protocol	
+SEC_WEBSOCKET_EXTENSIONS	String	Sec-WebSocket-Extensions	
+SEC_WEBSOCKET_ACCEPT	String	Sec-WebSocket-Accept	

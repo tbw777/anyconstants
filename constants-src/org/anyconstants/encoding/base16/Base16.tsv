@@ -1,0 +1,10 @@
+# Source: RFC 4648, section 8 (Base 16 Encoding), https://www.rfc-editor.org/rfc/rfc4648#section-8 ; C23/C17 hexadecimal-constant prefix 0x/0X (ISO/IEC 9899 and ISO/IEC 14882), https://www.iso.org/standard/82075.html ; CSS hexadecimal color notation uses '#', https://www.w3.org/TR/css-color-4/#hex-notation ; common colon/space byte separators for hexadecimal dumps.
+# Base16 uses four bits per hexadecimal digit and two digits per byte. The prefixes and separators are syntax conventions; the alphabets are in Base16Alphabets.
+name	type	value	strFormat
+PREFIX_0X	String	0x	
+PREFIX_0X_UPPER	String	0X	
+PREFIX_HASH	String	#	
+SEPARATOR_COLON	char	:	
+SEPARATOR_SPACE	char	\u0020	
+BITS_PER_CHAR	int	4	
+CHARS_PER_BYTE	int	2	

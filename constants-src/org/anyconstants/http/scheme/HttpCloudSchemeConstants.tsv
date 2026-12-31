@@ -1,0 +1,6 @@
+# ource: de facto cloud-storage URI scheme prefixes used by AWS S3, Google Cloud Storage and Azure; not registered in the IANA URI Schemes registry.
+name	type	value	strFormat
+SCHEME_AZ	String	az	
+SCHEME_AZURE	String	azure	
+SCHEME_GS	String	gs	
+SCHEME_S3	String	s3	

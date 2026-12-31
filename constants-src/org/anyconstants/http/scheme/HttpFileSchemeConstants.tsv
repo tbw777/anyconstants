@@ -1,0 +1,8 @@
+# Source: IANA URI Schemes registry; RFC 8089; W3C File API (blob URLs)
+# URL: https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
+# URL: https://www.rfc-editor.org/rfc/rfc8089.html
+# URL: https://www.w3.org/TR/FileAPI/#url
+# Section/table: URI Schemes entries "file" and "blob"; File API "Blob URL"
+name	type	value	strFormat
+SCHEME_FILE	String	file	
+SCHEME_BLOB	String	blob	

@@ -1,0 +1,9 @@
+# Source: Oracle Java SE 17 Security Developer's Guide, Java Security Standard Algorithm Names, sections Cipher (encryption/decryption) Algorithms, Cipher Modes and Cipher Paddings: https://docs.oracle.com/en/java/javase/17/docs/specs/security/standard-names.html
+# "RSA/ECB/OAEPPadding" is the standard OAEP transformation (default OAEP parameters); the other selections use the conventional JCA mode/padding for each named cipher.
+name	type	value	strFormat
+AES_GCM	String	AES/GCM/NoPadding	
+AES_CBC	String	AES/CBC/PKCS5Padding	
+AES_ECB	String	AES/ECB/PKCS5Padding	
+AES_CTR	String	AES/CTR/NoPadding	
+RSA_ECB	String	RSA/ECB/PKCS1Padding	
+RSA_OAEP	String	RSA/ECB/OAEPPadding	

@@ -1,0 +1,7 @@
+# Source: IANA URI Schemes registry; RFC 9110 "HTTP Semantics" §§4.2.1-4.2.2
+# URL: https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
+# URL: https://www.rfc-editor.org/rfc/rfc9110.html#section-4.2
+# Section/table: Uniform Resource Identifier (URI) Schemes, entries "http" and "https"
+name	type	value	strFormat
+SCHEME_HTTP	String	http	
+SCHEME_HTTPS	String	https	

@@ -1,0 +1,9 @@
+# Source: Unicode Standard, version 18.0.0, section 23.8 "Byte Order Mark (BOM)", https://www.unicode.org/versions/Unicode18.0.0/ ; Unicode Character Database code point U+FEFF, https://www.unicode.org/Public/UCD/latest/ucd/UnicodeData.txt ; WHATWG Encoding Standard BOM sniffing, https://encoding.spec.whatwg.org/#bom-sniff .
+# BOM byte sequences: UTF-8 EF BB BF (3 bytes), UTF-16 FF FE / FE FF (2 bytes), UTF-32 FF FE 00 00 / 00 00 FE FF (4 bytes). The String variants hold the decoded BOM character U+FEFF; the int constants are the encoded lengths in bytes. The original byte[] fields UTF_8, UTF_16_BE, UTF_16_LE, UTF_32_BE and UTF_32_LE are not compile-time constants and are intentionally omitted.
+name	type	value	strFormat
+UTF_8_STR	String	\uFEFF	
+UTF_16_BE_STR	String	\uFEFF	
+UTF_16_LE_STR	String	\uFEFF	
+UTF_8_LENGTH	int	3	
+UTF_16_LENGTH	int	2	
+UTF_32_LENGTH	int	4	

@@ -1,0 +1,21 @@
+# Source: W3C Content Security Policy Level 3, Section 2.3.1 "Source Lists", https://www.w3.org/TR/CSP3/#framework-directive-source-list; keywords and scheme-source grammar, https://www.w3.org/TR/CSP3/#grammar-kl and https://www.w3.org/TR/CSP3/#grammardef-scheme-source.
+# Source: W3C WebAssembly CSP ("wasm-unsafe-eval"), https://www.w3.org/TR/wasm-csp/.
+# Source: WICG Speculation Rules ("inline-speculation-rules"), https://wicg.github.io/speculation-rules/.
+name	type	value	strFormat
+NONE	String	'none'	
+SELF	String	'self'	
+UNSAFE_INLINE	String	'unsafe-inline'	
+UNSAFE_EVAL	String	'unsafe-eval'	
+UNSAFE_HASHES	String	'unsafe-hashes'	
+STRICT_DYNAMIC	String	'strict-dynamic'	
+REPORT_SAMPLE	String	'report-sample'	
+WASM_UNSAFE_EVAL	String	'wasm-unsafe-eval'	
+INLINE_SPECULATION_RULES	String	'inline-speculation-rules'	
+DATA	String	data:	
+BLOB	String	blob:	
+FILESYSTEM	String	filesystem:	
+MEDI_STREAM	String	mediastream:	
+HTTP	String	http:	
+HTTPS	String	https:	
+WS	String	ws:	
+WSS	String	wss:	

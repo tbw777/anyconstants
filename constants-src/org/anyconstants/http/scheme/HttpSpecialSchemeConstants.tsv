@@ -1,0 +1,12 @@
+# Source: IANA URI Schemes registry (urn, about); RFC 8141, RFC 6694
+# URL: https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
+# URL: https://www.rfc-editor.org/rfc/rfc8141.html
+# URL: https://www.rfc-editor.org/rfc/rfc6694.html
+# Section/table: URI Schemes entries "urn" and "about"
+# Source for javascript: WHATWG HTML Standard, Web application APIs — javascript: URLs
+# URL: https://html.spec.whatwg.org/multipage/webappapis.html#javascript-protocol
+# Section: Web application APIs ("javascript: URLs")
+name	type	value	strFormat
+SCHEME_URN	String	urn	
+SCHEME_ABOUT	String	about	
+SCHEME_JAVASCRIPT	String	javascript	

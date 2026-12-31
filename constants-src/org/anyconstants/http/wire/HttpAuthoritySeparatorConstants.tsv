@@ -1,0 +1,13 @@
+# Source: RFC 3986 §3.2 (authority, userinfo, host, port), §3.2.1, §3.2.2, §3.2.3
+# URL: https://www.rfc-editor.org/rfc/rfc3986.html#section-3.2
+# Section: Authority (§3.2); userinfo ends with "@", port is separated by ":"
+# Source for wildcard label: RFC 4592 §2.1 (wildcard domain names)
+# URL: https://www.rfc-editor.org/rfc/rfc4592.html#section-2.1
+name	type	value	strFormat
+USER_INFO_SEPARATOR	String	:	
+USER_INFO_END	String	@	
+PORT_SEPARATOR	String	:	
+IPV6_OPEN	String	[	
+IPV6_CLOSE	String	]	
+SUBDOMAIN_SEPARATOR	String	.	
+WILDCARD_SUBDOMAIN	String	*.	

@@ -1,0 +1,5 @@
+# ource: de facto container-engine URI schemes used by Docker, Kubernetes and Podman tooling; not registered in the IANA URI Schemes registry.
+name	type	value	strFormat
+SCHEME_DOCKER	String	docker	
+SCHEME_K8S	String	k8s	
+SCHEME_PODMAN	String	podman	

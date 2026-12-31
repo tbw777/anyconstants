@@ -1,0 +1,19 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+ERROR_NO_ERROR	int	0	dec
+ERROR_PROTOCOL_ERROR	int	1	dec
+ERROR_INTERNAL_ERROR	int	2	dec
+ERROR_FLOW_CONTROL_ERROR	int	3	dec
+ERROR_SETTINGS_TIMEOUT	int	4	dec
+ERROR_STREAM_CLOSED	int	5	dec
+ERROR_FRAME_SIZE_ERROR	int	6	dec
+ERROR_REFUSED_STREAM	int	7	dec
+ERROR_CANCEL	int	8	dec
+ERROR_COMPRESSION_ERROR	int	9	dec
+ERROR_CONNECT_ERROR	int	10	dec
+ERROR_ENHANCE_YOUR_CALM	int	11	dec
+ERROR_INADEQUATE_SECURITY	int	12	dec
+ERROR_HTTP_1_1_REQUIRED	int	13	dec

@@ -1,0 +1,12 @@
+# Source: RFC 3986 §3.3 (path, path segments, ";", ".", "..")
+# URL: https://www.rfc-editor.org/rfc/rfc3986.html#section-3.3
+# Section: Path
+# Source for WINDOWS_PATH_SEPARATOR: Microsoft Learn, Naming Files, Paths, and Namespaces
+# URL: https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file#paths
+# Section: Paths (Windows path separator "\")
+name	type	value	strFormat
+PATH_SEPARATOR	String	/	
+WINDOWS_PATH_SEPARATOR	String	\\	
+DOT	String	.	
+DOT_DOT	String	..	
+PATH_PARAM_SEPARATOR	String	;	

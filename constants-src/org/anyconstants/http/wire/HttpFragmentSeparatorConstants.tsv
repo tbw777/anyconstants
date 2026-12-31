@@ -1,0 +1,5 @@
+# Source: RFC 3986 §3.5 (fragment)
+# URL: https://www.rfc-editor.org/rfc/rfc3986.html#section-3.5
+# Section: Fragment
+name	type	value	strFormat
+FRAGMENT_SEPARATOR	String	#	

@@ -1,0 +1,24 @@
+# Source: IANA URI Schemes registry (https://www.iana.org/assignments/uri-schemes/) and WHATWG URL Standard.
+name	type	value	strFormat
+HTTP	String	http	
+HTTPS	String	https	
+FTP	String	ftp	
+FTPS	String	ftps	
+SFTP	String	sftp	
+FILE	String	file	
+MAILTO	String	mailto	
+WS	String	ws	
+WSS	String	wss	
+SSH	String	ssh	
+TELNET	String	telnet	
+GIT	String	git	
+SVN	String	svn	
+LDAP	String	ldap	
+LDAPS	String	ldaps	
+RTSP	String	rtsp	
+GOPHER	String	gopher	
+DATA	String	data	
+BLOB	String	blob	
+URN	String	urn	
+ABOUT	String	about	
+JAVASCRIPT	String	javascript	

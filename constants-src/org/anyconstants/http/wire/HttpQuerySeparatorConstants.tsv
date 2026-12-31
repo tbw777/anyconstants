@@ -1,0 +1,14 @@
+# Source: RFC 3986 §3.4 (query), §3.4 query/query-part and RFC 3986 §2.1 (percent-encoding)
+# URL: https://www.rfc-editor.org/rfc/rfc3986.html#section-3.4
+# URL: https://www.rfc-editor.org/rfc/rfc3986.html#section-2.1
+# Section: Query
+# Source for "+" form encoding: WHATWG URL Standard §5.1 application/x-www-form-urlencoded
+# URL: https://url.spec.whatwg.org/#application/x-www-form-urlencoded
+# Section: application/x-www-form-urlencoded
+name	type	value	strFormat
+QUERY_START	String	?	
+PARAM_SEPARATOR	String	&	
+PARAM_VALUE_SEPARATOR	String	=	
+SPACE_ENCODED	String	+	
+PERCENT	String	%	
+PERCENT_ENCODED_SPACE	String	%20	

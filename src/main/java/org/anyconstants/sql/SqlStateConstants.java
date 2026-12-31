@@ -1,0 +1,71 @@
+// Generated from org/anyconstants/sql/SqlStateConstants.tsv by anyconstants generator. Do not edit.
+package org.anyconstants.sql;
+
+public final class SqlStateConstants {
+    private SqlStateConstants() {}
+
+    public static final String SUCCESS = "00000";
+    public static final String SUCCESS_WITH_WARNING = "01000";
+    public static final String CONNECTION_EXCEPTION = "08000";
+    public static final String CONNECTION_DOES_NOT_EXIST = "08003";
+    public static final String CONNECTION_FAILURE = "08006";
+    public static final String SQLCLIENT_UNABLE_TO_ESTABLISH_SQLCONNECTION = "08001";
+    public static final String SQLSERVER_REJECTED_ESTABLISHMENT_OF_SQLCONNECTION = "08004";
+    public static final String FEATURE_NOT_SUPPORTED = "0A000";
+    public static final String CARDINALITY_VIOLATION = "21000";
+    public static final String DATA_EXCEPTION = "22000";
+    public static final String STRING_DATA_RIGHT_TRUNCATION = "22001";
+    public static final String NUMERIC_VALUE_OUT_OF_RANGE = "22003";
+    public static final String NULL_VALUE_NOT_ALLOWED = "22004";
+    public static final String DIVISION_BY_ZERO = "22012";
+    public static final String INVALID_DATETIME_FORMAT = "22007";
+    public static final String INVALID_TEXT_REPRESENTATION = "22P02";
+    public static final String INVALID_REGULAR_EXPRESSION = "2201B";
+    public static final String INTEGRITY_CONSTRAINT_VIOLATION = "23000";
+    public static final String RESTRICT_VIOLATION = "23001";
+    public static final String NOT_NULL_VIOLATION = "23502";
+    public static final String FOREIGN_KEY_VIOLATION = "23503";
+    public static final String UNIQUE_VIOLATION = "23505";
+    public static final String CHECK_VIOLATION = "23514";
+    public static final String EXCLUSION_VIOLATION = "23P01";
+    public static final String INVALID_CURSOR_STATE = "24000";
+    public static final String INVALID_TRANSACTION_STATE = "25000";
+    public static final String ACTIVE_SQL_TRANSACTION = "25001";
+    public static final String IN_FAILED_SQL_TRANSACTION = "25P02";
+    public static final String READ_ONLY_SQL_TRANSACTION = "25006";
+    public static final String INVALID_SQL_STATEMENT_NAME = "26000";
+    public static final String INVALID_CURSOR_NAME = "34000";
+    public static final String SYNTAX_ERROR_OR_ACCESS_RULE_VIOLATION = "42000";
+    public static final String SYNTAX_ERROR = "42601";
+    public static final String UNDEFINED_COLUMN = "42703";
+    public static final String UNDEFINED_TABLE = "42P01";
+    public static final String UNDEFINED_FUNCTION = "42883";
+    public static final String DUPLICATE_COLUMN = "42701";
+    public static final String DUPLICATE_TABLE = "42P07";
+    public static final String DUPLICATE_OBJECT = "42710";
+    public static final String INSUFFICIENT_PRIVILEGE = "42501";
+    public static final String WITH_CHECK_OPTION_VIOLATION = "44000";
+    public static final String INVALID_CATALOG_NAME = "3D000";
+    public static final String INVALID_SCHEMA_NAME = "3F000";
+    public static final String TRANSACTION_ROLLBACK = "40000";
+    public static final String SERIALIZATION_FAILURE = "40001";
+    public static final String DEADLOCK_DETECTED = "40P01";
+    public static final String STATEMENT_COMPLETION_UNKNOWN = "HY008";
+    public static final String SAVEPOINT_EXCEPTION = "3B001";
+    public static final String SYSTEM_ERROR = "58000";
+    public static final String IO_ERROR = "58030";
+    public static final String UNDEFINED_FILE = "58P01";
+    public static final String DUPLICATE_FILE = "58P02";
+    public static final String OUT_OF_MEMORY = "53200";
+    public static final String TOO_MANY_CONNECTIONS = "53300";
+    public static final String CONFIGURATION_LIMIT_EXCEEDED = "53400";
+    public static final String DISK_FULL = "53100";
+    public static final String QUERY_CANCELED = "57014";
+    public static final String ADMIN_SHUTDOWN = "57P01";
+    public static final String CRASH_SHUTDOWN = "57P02";
+    public static final String CANNOT_CONNECT_NOW = "57P03";
+    public static final String DATABASE_DROPPED = "57P04";
+    public static final String LOCK_NOT_AVAILABLE = "55P03";
+    public static final String OBJECT_IN_USE = "55006";
+    public static final String OBJECT_NOT_IN_PREREQUISITE_STATE = "55000";
+}

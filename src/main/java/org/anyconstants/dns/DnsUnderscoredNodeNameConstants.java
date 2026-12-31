@@ -1,0 +1,74 @@
+// Generated from org/anyconstants/dns/DnsUnderscoredNodeNameConstants.tsv by anyconstants generator. Do not edit.
+package org.anyconstants.dns;
+
+public final class DnsUnderscoredNodeNameConstants {
+    private DnsUnderscoredNodeNameConstants() {}
+
+    public static final String EXAMPLE = "_example";
+    public static final String SIGNAL = "_signal";
+    public static final String DSYNC = "_dsync";
+    public static final String HTTPS = "_https";
+    public static final String TA = "_ta-*";
+    public static final String OPENPGPKEY = "_openpgpkey";
+    public static final String SMIMECERT = "_smimecert";
+    public static final String DCCP = "_dccp";
+    public static final String HTTP = "_http";
+    public static final String IPV6 = "_ipv6";
+    public static final String LDAP = "_ldap";
+    public static final String OCSP = "_ocsp";
+    public static final String SCTP = "_sctp";
+    public static final String SIP = "_sip";
+    public static final String STUN = "_stun";
+    public static final String STUNS = "_stuns";
+    public static final String TCP = "_tcp";
+    public static final String TURN = "_turn";
+    public static final String TURNS = "_turns";
+    public static final String UDP = "_udp";
+    public static final String XMPP = "_xmpp";
+    public static final String DNS = "_dns";
+    public static final String VTX = "_vtx";
+    public static final String DANE = "_dane";
+    public static final String X402 = "_x402";
+    public static final String ABIZ = "_abiz";
+    public static final String ACME_CHALLENGE = "_acme-challenge";
+    public static final String DMARC = "_dmarc";
+    public static final String DOMAINKEY = "_domainkey";
+    public static final String ER = "_er";
+    public static final String FIMI_VERIFICATION = "_fimi-verification";
+    public static final String FOR_SALE = "_for-sale";
+    public static final String MTA_STS = "_mta-sts";
+    public static final String NNU_VERIFICATION = "_nnu-verification";
+    public static final String PUBSIGN = "_pubsign";
+    public static final String SPF = "_spf";
+    public static final String SPLITDNS_CHALLENGE = "_splitdns-challenge";
+    public static final String SZTP = "_sztp";
+    public static final String TLS = "_tls";
+    public static final String TROOTH_KEY = "_trooth-key";
+    public static final String VALIDATION_CONTACTEMAIL = "_validation-contactemail";
+    public static final String VALIDATION_CONTACTPHONE = "_validation-contactphone";
+    public static final String VOUCH = "_vouch";
+    public static final String ACCT = "_acct";
+    public static final String EMAIL = "_email";
+    public static final String EMS = "_ems";
+    public static final String FAX = "_fax";
+    public static final String FT = "_ft";
+    public static final String H323 = "_h323";
+    public static final String IAX = "_iax";
+    public static final String ICAL_ACCESS = "_ical-access";
+    public static final String ICAL_SCHED = "_ical-sched";
+    public static final String IFAX = "_ifax";
+    public static final String IM = "_im";
+    public static final String MMS = "_mms";
+    public static final String PRES = "_pres";
+    public static final String PSTN = "_pstn";
+    public static final String SMS = "_sms";
+    public static final String UNIFMSG = "_unifmsg";
+    public static final String VCARD = "_vcard";
+    public static final String VIDEOMSG = "_videomsg";
+    public static final String VOICE = "_voice";
+    public static final String VOICEMSG = "_voicemsg";
+    public static final String VPIM = "_vpim";
+    public static final String WEB = "_web";
+    public static final String CLIENT = "_client";
+    public static final String DEVICE = "_device";
+}

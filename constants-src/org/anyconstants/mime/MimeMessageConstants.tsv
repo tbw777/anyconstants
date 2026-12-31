@@ -1,0 +1,30 @@
+# Source: IANA Media Types registry, "message" tree (see each entry's RFC or
+# registration reference in the registry).
+# https://www.iana.org/assignments/media-types/message.csv
+# Section: IANA Media Types registry, message tree.
+name	type	value	strFormat
+MESSAGE_BHTTP	String	message/bhttp	
+MESSAGE_CPIM	String	message/CPIM	
+MESSAGE_DELIVERY_STATUS	String	message/delivery-status	
+MESSAGE_DISPOSITION_NOTIFICATION	String	message/disposition-notification	
+MESSAGE_EXTERNAL_BODY	String	message/external-body	
+MESSAGE_GLOBAL	String	message/global	
+MESSAGE_GLOBAL_DELIVERY_STATUS	String	message/global-delivery-status	
+MESSAGE_GLOBAL_DISPOSITION_NOTIFICATION	String	message/global-disposition-notification	
+MESSAGE_GLOBAL_HEADERS	String	message/global-headers	
+MESSAGE_HTTP	String	message/http	
+MESSAGE_IMDN_XML	String	message/imdn+xml	
+MESSAGE_MLS	String	message/mls	
+MESSAGE_NEWS	String	message/news	
+MESSAGE_OHTTP_CHUNKED_REQ	String	message/ohttp-chunked-req	
+MESSAGE_OHTTP_CHUNKED_RES	String	message/ohttp-chunked-res	
+MESSAGE_OHTTP_REQ	String	message/ohttp-req	
+MESSAGE_OHTTP_RES	String	message/ohttp-res	
+MESSAGE_PARTIAL	String	message/partial	
+MESSAGE_RFC822	String	message/rfc822	
+MESSAGE_S_HTTP	String	message/s-http	
+MESSAGE_SIP	String	message/sip	
+MESSAGE_SIPFRAG	String	message/sipfrag	
+MESSAGE_TRACKING_STATUS	String	message/tracking-status	
+MESSAGE_VND_SI_SIMP	String	message/vnd.si.simp	
+MESSAGE_VND_WFA_WSC	String	message/vnd.wfa.wsc	

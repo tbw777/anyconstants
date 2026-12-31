@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="anyconstants" version="32.6.10" type="device">
+  <diagram id="anyconstants-architecture" name="Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1580" pageHeight="850" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="source_panel" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;dashed=1;dashPattern=5 4;" vertex="1" parent="1">
+          <mxGeometry x="35" y="112" width="810" height="252" as="geometry" />
+        </mxCell>
+        <mxCell id="glance_panel" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="870" y="112" width="660" height="252" as="geometry" />
+        </mxCell>
+        <mxCell id="rules_panel" value="" style="rounded=1;arcSize=6;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="35" y="600" width="750" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="anyconstants — architecture" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=30;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="40" y="22" width="980" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="From stable official registries and curated TSV to a dependency-free compile-time constants jar" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontSize=14;fontColor=#475569;" vertex="1" parent="1">
+          <mxGeometry x="40" y="64" width="1120" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="badge" value="Java 8 &amp;nbsp;·&amp;nbsp; compile-time constants" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EEF2F7;strokeColor=#CBD5E1;strokeWidth=1;fontSize=13;fontStyle=1;fontColor=#334155;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="28" width="300" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="source_label" value="PINNED SOURCES &amp; PROVENANCE" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#64748B;fontSize=11;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="55" y="120" width="420" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="glance_label" value="LIBRARY AT A GLANCE" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#64748B;fontSize=11;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="890" y="120" width="420" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="pipeline_label" value="OFFLINE BUILD PIPELINE · LOCAL FILES ONLY" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#64748B;fontSize=11;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="50" y="372" width="390" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="output_label" value="OUTPUTS &amp; CONSUMERS" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#64748B;fontSize=11;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="372" width="300" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="glance_text" value="&lt;div style=&#x27;line-height:1.65&#x27;&gt;&lt;b&gt;Public API&lt;/b&gt;&amp;nbsp;&amp;nbsp;grouped final holder classes with public static final primitives and Strings, plus aggregate alias classes.&lt;br&gt;&lt;b&gt;Compile-time model&lt;/b&gt;&amp;nbsp;&amp;nbsp;javac embeds values at use sites; generated holders contain no initialization logic.&lt;br&gt;&lt;b&gt;Domains&lt;/b&gt;&amp;nbsp;&amp;nbsp;charsets, countries, crypto, currencies, encoding, files, HTTP, JVM, locales, math, MIME, network, regex, SQL, system, time, Unicode, TLS, DNS, QUIC, DHCP and SSH.&lt;br&gt;&lt;b&gt;Footprint&lt;/b&gt;&amp;nbsp;&amp;nbsp;a single jar of generated constant classes; values are inlined by javac.&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;fontFamily=Helvetica;fontColor=#334155;fontSize=13;whiteSpace=wrap;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="890" y="154" width="620" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="download_plan_to_task" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.8;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="download_plan" target="downloader">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="downloader_to_sources" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.8;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="downloader" target="external_sources">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="downloader_to_provenance" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=1.8;dashed=1;dashPattern=6 4;endArrow=block;endFill=1;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="downloader" target="provenance">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="sources_to_importer" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=0;exitY=0.2;exitDx=0;exitDy=0;entryX=0.72;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="external_sources" target="importer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="555" y="170" />
+              <mxPoint x="555" y="390" />
+              <mxPoint x="481" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="profiles_to_importer" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="profiles" target="importer">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="importer_to_tsv" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="importer" target="normalized_tsv">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tsv_to_generator" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="normalized_tsv" target="generator">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="manual_to_generator" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="manual_tsv" target="generator">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="generator_to_java" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="generator" target="generated_java">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="java_to_jar" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="generated_java" target="jar">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jar_to_consumer" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="jar" target="consumer">
+          <mxGeometry relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="download_plan" value="&lt;b&gt;sources.tsv&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;download plan: URL, file,&lt;br&gt;content contract, license, notes&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#DBEAFE;strokeColor=#3B82F6;fontColor=#1E3A8A;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="155" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="downloader" value="&lt;b&gt;downloadSources&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;manual task · network access&lt;br&gt;not part of the build&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#FEE2E2;strokeColor=#EF4444;fontColor=#7F1D1D;fontSize=14;align=center;verticalAlign=middle;spacing=10;dashed=1;dashPattern=6 4;" vertex="1" parent="1">
+          <mxGeometry x="320" y="155" width="200" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="external_sources" value="&lt;b&gt;External source snapshots&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;XML · JSON · text · CSV&lt;br&gt;committed local copies&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#DBEAFE;strokeColor=#3B82F6;fontColor=#1E3A8A;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="590" y="155" width="235" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="profiles" value="&lt;b&gt;Source profiles&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;format adapters · schemas&lt;br&gt;transforms · contracts&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#E0E7FF;strokeColor=#6366F1;fontColor=#312E81;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="335" y="260" width="200" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="provenance" value="&lt;b&gt;Provenance record&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;sources.lock.tsv + SOURCES.md&lt;br&gt;URL → file · SHA-256 · size · license&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#FEE2E2;strokeColor=#EF4444;fontColor=#7F1D1D;fontSize=14;align=center;verticalAlign=middle;spacing=10;dashed=1;dashPattern=6 4;" vertex="1" parent="1">
+          <mxGeometry x="590" y="260" width="235" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="importer" value="&lt;b&gt;Source importer&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;reads local files only&lt;br&gt;validates schema, names, types&lt;br&gt;and duplicate names&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#EDE9FE;strokeColor=#8B5CF6;fontColor=#4C1D95;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="330" y="405" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="normalized_tsv" value="&lt;b&gt;Generated TSV&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;build/generated/constants-sources-tsv/&lt;br&gt;name · type · value · strFormat&lt;br&gt;intermediate · not committed&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#DBEAFE;strokeColor=#3B82F6;fontColor=#1E3A8A;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="590" y="405" width="210" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="generator" value="&lt;b&gt;TSV → Java generator&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;merges manual and source-derived roots&lt;br&gt;resolves aggregators · validates output&lt;br&gt;deterministic generation&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#DCFCE7;strokeColor=#22C55E;fontColor=#166534;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="860" y="405" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="generated_java" value="&lt;b&gt;Generated Java&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;src/main/java/&lt;br&gt;final holders + aggregators&lt;br&gt;committed&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#FFEDD5;strokeColor=#F97316;fontColor=#7C2D12;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="405" width="190" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="jar" value="&lt;b&gt;JAR&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;compiled constant classes&lt;br&gt;Java 8 bytecode&lt;br&gt;values inlined by javac&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#FFEDD5;strokeColor=#F97316;fontColor=#7C2D12;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="405" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="consumer" value="&lt;b&gt;Consumer code&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;javac inlines&lt;br&gt;compile-time values&lt;br&gt;recompile on value change&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#FEF3C7;strokeColor=#F59E0B;fontColor=#78350F;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="570" width="160" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="manual_tsv" value="&lt;b&gt;Manual TSV tables&lt;/b&gt;&lt;br&gt;&lt;font style=&#x27;font-size:11px;color:#475569;&#x27;&gt;constants-src/ + aggregators.tsv&lt;br&gt;canonical for hand-curated classes&lt;br&gt;not imported from a profile&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;strokeWidth=1.5;fillColor=#DBEAFE;strokeColor=#3B82F6;fontColor=#1E3A8A;fontSize=14;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="860" y="650" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rules_title" value="DESIGN RULES" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#64748B;fontSize=11;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="55" y="610" width="260" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="rules_text" value="&lt;div style=&#x27;line-height:1.65&#x27;&gt;• Each constant class has exactly one canonical source: manual TSV or a source profile.&lt;br&gt;• External downloads are explicit provenance operations, outside the build.&lt;br&gt;• Generated TSV is an intermediate build artifact and is not committed.&lt;br&gt;• Generated Java is committed and must not be edited by hand.&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=top;fontFamily=Helvetica;fontColor=#334155;fontSize=13;whiteSpace=wrap;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="55" y="640" width="710" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Dashed arrows show the manual source acquisition and provenance path; all other arrows belong to the offline Gradle build." style="text;html=1;align=left;verticalAlign=middle;fontFamily=Helvetica;fontColor=#64748B;fontSize=11;fontStyle=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="35" y="812" width="1100" height="18" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

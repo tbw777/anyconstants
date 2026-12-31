@@ -1,0 +1,7 @@
+# Source: NIST SP 800-57 Part 1 Rev. 5 (RSA key sizes 1024/2048/3072/4096) and Oracle JDK 17 Security Developer's Guide "SunRsaSign Provider" KeyPairGenerator default keysize (RSA default 2048 bits): https://docs.oracle.com/en/java/javase/17/security/oracle-providers.html
+name	type	value	strFormat
+RSA_1024	int	1024	
+RSA_2048	int	2048	
+RSA_3072	int	3072	
+RSA_4096	int	4096	
+DEFAULT	int	2048	

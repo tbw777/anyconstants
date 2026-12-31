@@ -1,0 +1,17 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+REALM	String	realm	
+DOMAIN	String	domain	
+NONCE	String	nonce	
+OPAQUE	String	opaque	
+STALE	String	stale	
+ALGORITHM	String	algorithm	
+QOP	String	qop	
+NC	String	nc	
+CNONCE	String	cnonce	
+USERNAME	String	username	
+RESPONSE	String	response	
+URI	String	uri	

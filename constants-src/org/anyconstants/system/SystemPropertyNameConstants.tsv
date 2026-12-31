@@ -1,0 +1,107 @@
+# System property names (keys used with System.getProperty / System.getProperties).
+# Source: Oracle "System Properties" (Java SE 21 & JDK 21)
+#   https://docs.oracle.com/en/java/javase/21/docs/api/system-properties.html
+# Source: JEP 400 "UTF-8 by Default" for file.encoding, native.encoding, stdout.encoding,
+#   stderr.encoding, sun.stdout.encoding, sun.stderr.encoding and sun.jnu.encoding
+#   https://openjdk.org/jeps/400
+# Source: java.net "Networking Properties" for http.nonProxyHosts, socksProxyVersion and proxy properties
+#   https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/net/doc-files/net-properties.html
+# Source: JSSE Reference Guide for javax.net.ssl.* and jdk.tls.* properties
+#   https://docs.oracle.com/en/java/javase/21/security/java-secure-socket-extension-jsse-reference-guide.html
+# Source: Apache Commons Lang SystemUtils for java.awt.fonts, java.awt.graphicsenv and awt.toolkit
+#   https://commons.apache.org/proper/commons-lang/apidocs/org/apache/commons/lang3/SystemUtils.html
+# Notes:
+# - Legacy sun.*, java.ext.dirs and java.vendor.url.bug keys are retained as literal property names;
+#   some are unspecified or removed in modern JDKs, but the names are unchanged.
+# - SUN_JNU_ENCODING_PROP is the second constant for the same key "sun.jnu.encoding"
+#   (SUN_JNU_ENCODING earlier in this file is the first).
+# - CONSOLE_ENCODING names the "console.encoding" property documented by IBM Semeru Runtime
+#   (https://www.ibm.com/docs/en/semeru-runtimes); it is a vendor-recognized console property.
+# - JAVAX_NET_SSL_PROTOCOL is name-derived ("javax.net.ssl.protocol"); it is not in Oracle's standard
+#   JSSE property table, which documents jdk.tls.client.protocols / jdk.tls.server.protocols.
+name	type	value	strFormat
+FILE_SEPARATOR	String	file.separator	
+PATH_SEPARATOR	String	path.separator	
+LINE_SEPARATOR	String	line.separator	
+OS_NAME	String	os.name	
+OS_ARCH	String	os.arch	
+OS_VERSION	String	os.version	
+USER_NAME	String	user.name	
+USER_HOME	String	user.home	
+USER_DIR	String	user.dir	
+USER_LANGUAGE	String	user.language	
+USER_COUNTRY	String	user.country	
+USER_VARIANT	String	user.variant	
+USER_TIMEZONE	String	user.timezone	
+USER_SCRIPT	String	user.script	
+FILE_ENCODING	String	file.encoding	
+FILE_ENCODING_PKG	String	file.encoding.pkg	
+SUN_JNU_ENCODING	String	sun.jnu.encoding	
+NATIVE_ENCODING	String	native.encoding	
+STDOUT_ENCODING	String	stdout.encoding	
+STDERR_ENCODING	String	stderr.encoding	
+JAVA_VERSION	String	java.version	
+JAVA_VERSION_DATE	String	java.version.date	
+JAVA_VENDOR	String	java.vendor	
+JAVA_VENDOR_VERSION	String	java.vendor.version	
+JAVA_VENDOR_URL	String	java.vendor.url	
+JAVA_VENDOR_URL_BUG	String	java.vendor.url.bug	
+JAVA_HOME	String	java.home	
+JAVA_CLASS_VERSION	String	java.class.version	
+JAVA_CLASS_PATH	String	java.class.path	
+JAVA_LIBRARY_PATH	String	java.library.path	
+JAVA_COMPILER	String	java.compiler	
+JAVA_IO_TMPDIR	String	java.io.tmpdir	
+JAVA_EXT_DIRS	String	java.ext.dirs	
+JAVA_SPECIFICATION_NAME	String	java.specification.name	
+JAVA_SPECIFICATION_VENDOR	String	java.specification.vendor	
+JAVA_SPECIFICATION_VERSION	String	java.specification.version	
+JAVA_VM_NAME	String	java.vm.name	
+JAVA_VM_VENDOR	String	java.vm.vendor	
+JAVA_VM_VERSION	String	java.vm.version	
+JAVA_VM_INFO	String	java.vm.info	
+JAVA_VM_SPECIFICATION_NAME	String	java.vm.specification.name	
+JAVA_VM_SPECIFICATION_VENDOR	String	java.vm.specification.vendor	
+JAVA_VM_SPECIFICATION_VERSION	String	java.vm.specification.version	
+JAVA_RUNTIME_NAME	String	java.runtime.name	
+JAVA_RUNTIME_VERSION	String	java.runtime.version	
+SUN_ARCH_DATA_MODEL	String	sun.arch.data.model	
+SUN_BOOT_CLASS_PATH	String	sun.boot.class.path	
+SUN_BOOT_LIBRARY_PATH	String	sun.boot.library.path	
+SUN_CPU_ENDIAN	String	sun.cpu.endian	
+SUN_CPU_ISALIST	String	sun.cpu.isalist	
+SUN_IO_UNICODE_ENCODING	String	sun.io.unicode.encoding	
+SUN_JAVA_COMMAND	String	sun.java.command	
+SUN_JAVA_LAUNCHER	String	sun.java.launcher	
+SUN_JNU_ENCODING_PROP	String	sun.jnu.encoding	
+SUN_MANAGEMENT_COMPILER	String	sun.management.compiler	
+SUN_OS_PATCH_LEVEL	String	sun.os.patch.level	
+SUN_STDOUT_ENCODING	String	sun.stdout.encoding	
+SUN_STDERR_ENCODING	String	sun.stderr.encoding	
+AWT_TOOLKIT	String	awt.toolkit	
+AWT_HEADLESS	String	java.awt.headless	
+AWT_GRAPHICSENV	String	java.awt.graphicsenv	
+AWT_PRINTERJOB	String	java.awt.printerjob	
+AWT_FONTS	String	java.awt.fonts	
+MAIL_SMTP_HOST	String	mail.smtp.host	
+HTTP_PROXY_HOST	String	http.proxyHost	
+HTTP_PROXY_PORT	String	http.proxyPort	
+HTTPS_PROXY_HOST	String	https.proxyHost	
+HTTPS_PROXY_PORT	String	https.proxyPort	
+HTTP_NON_PROXY_HOSTS	String	http.nonProxyHosts	
+FTP_PROXY_HOST	String	ftp.proxyHost	
+FTP_PROXY_PORT	String	ftp.proxyPort	
+SOCKS_PROXY_HOST	String	socksProxyHost	
+SOCKS_PROXY_PORT	String	socksProxyPort	
+SOCKS_PROXY_VERSION	String	socksProxyVersion	
+JAVAX_NET_SSL_TRUSTSTORE	String	javax.net.ssl.trustStore	
+JAVAX_NET_SSL_TRUSTSTORE_PASSWORD	String	javax.net.ssl.trustStorePassword	
+JAVAX_NET_SSL_TRUSTSTORE_TYPE	String	javax.net.ssl.trustStoreType	
+JAVAX_NET_SSL_KEYSTORE	String	javax.net.ssl.keyStore	
+JAVAX_NET_SSL_KEYSTORE_PASSWORD	String	javax.net.ssl.keyStorePassword	
+JAVAX_NET_SSL_KEYSTORE_TYPE	String	javax.net.ssl.keyStoreType	
+JAVAX_NET_SSL_PROTOCOL	String	javax.net.ssl.protocol	
+JDK_TLS_CLIENT_PROTOCOLS	String	jdk.tls.client.protocols	
+JDK_TLS_SERVER_PROTOCOLS	String	jdk.tls.server.protocols	
+JDK_TLS_DISABLED_ALGORITHMS	String	jdk.tls.disabledAlgorithms	
+CONSOLE_ENCODING	String	console.encoding	

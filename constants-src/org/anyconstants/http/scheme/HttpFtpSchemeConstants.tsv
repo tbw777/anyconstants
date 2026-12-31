@@ -1,0 +1,8 @@
+# Source: IANA URI Schemes registry (entries ftp, ftps, sftp); RFC 1738
+# URL: https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml
+# URL: https://www.rfc-editor.org/rfc/rfc1738.html
+# Section/table: Uniform Resource Identifier (URI) Schemes
+name	type	value	strFormat
+SCHEME_FTP	String	ftp	
+SCHEME_FTPS	String	ftps	
+SCHEME_SFTP	String	sftp	

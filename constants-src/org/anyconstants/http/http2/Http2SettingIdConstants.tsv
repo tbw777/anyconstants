@@ -1,0 +1,15 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+SETTINGS_HEADER_TABLE_SIZE	int	1	dec
+SETTINGS_ENABLE_PUSH	int	2	dec
+SETTINGS_MAX_CONCURRENT_STREAMS	int	3	dec
+SETTINGS_INITIAL_WINDOW_SIZE	int	4	dec
+SETTINGS_MAX_FRAME_SIZE	int	5	dec
+SETTINGS_MAX_HEADER_LIST_SIZE	int	6	dec
+SETTINGS_ENABLE_CONNECT_PROTOCOL	int	8	dec
+SETTINGS_NO_RFC7540_PRIORITIES	int	9	dec
+SETTINGS_TLS_RENEG_PERMITTED	int	16	dec
+SETTINGS_ENABLE_METADATA	int	19780	dec

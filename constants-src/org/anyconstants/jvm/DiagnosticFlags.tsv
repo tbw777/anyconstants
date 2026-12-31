@@ -1,0 +1,42 @@
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Advanced Runtime Options (-XX:+HeapDumpOnOutOfMemoryError, -XX:HeapDumpPath=path,
+#          -XX:+ExitOnOutOfMemoryError, -XX:+CrashOnOutOfMemoryError, -XX:OnOutOfMemoryError=string, -XX:ErrorFile=path)
+name	type	value	strFormat
+HEAP_DUMP_ON_OOM	String	-XX:+HeapDumpOnOutOfMemoryError	
+HEAP_DUMP_PATH	String	-XX:HeapDumpPath=	
+EXIT_ON_OOM	String	-XX:+ExitOnOutOfMemoryError	
+CRASH_ON_OOM	String	-XX:+CrashOnOutOfMemoryError	
+ON_OOM_ERROR	String	-XX:OnOutOfMemoryError=	
+ERROR_FILE	String	-XX:ErrorFile=	
+# Source: OpenJDK 21 src/hotspot/share/runtime/globals.hpp (diagnostic flags LogFile and LogVMOutput)
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/runtime/globals.hpp
+LOG_FILE	String	-XX:LogFile=	
+ON_ERROR	String	-XX:OnError=	
+PRINT_FLAGS_FINAL	String	-XX:+PrintFlagsFinal	
+PRINT_FLAGS_INITIAL	String	-XX:+PrintFlagsInitial	
+PRINT_COMMAND_LINE_FLAGS	String	-XX:+PrintCommandLineFlags	
+UNLOCK_DIAGNOSTIC_VM_OPTIONS	String	-XX:+UnlockDiagnosticVMOptions	
+UNLOCK_EXPERIMENTAL_VM_OPTIONS	String	-XX:+UnlockExperimentalVMOptions	
+NATIVE_MEMORY_TRACKING	String	-XX:NativeMemoryTracking=	
+# Source: JDK 8 java man page, Advanced Runtime Options (JFR options)
+# URL: https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html
+# Section: -XX:+FlightRecorder, -XX:FlightRecorderOptions=..., -XX:StartFlightRecording=...
+JFR_START	String	-XX:StartFlightRecording=	
+JFR_OPTIONS	String	-XX:FlightRecorderOptions=	
+# Source: JDK 21 java man page, Advanced Runtime/JIT Compiler Options
+# Section: -XX:+PrintConcurrentLocks, -XX:+PrintCompilation, -XX:+PrintInlining
+PRINT_CONCURRENT_LOCKS	String	-XX:+PrintConcurrentLocks	
+PRINT_COMPILATION	String	-XX:+PrintCompilation	
+PRINT_INLINING	String	-XX:+PrintInlining	
+# Source: OpenJDK 21 src/hotspot/share/runtime/globals.hpp (diagnostic flag LogVMOutput)
+LOG_VM	String	-XX:+LogVMOutput	
+# Source: JDK 8 java man page, Advanced Runtime Options (legacy JFR enable flag)
+# URL: https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html
+# START_FLIGHT_RECORDING is kept as an alias of JFR_START.
+START_FLIGHT_RECORDING	String	-XX:StartFlightRecording=	
+FLIGHT_RECORDER	String	-XX:+FlightRecorder	
+# Source: Oracle/OpenJDK HotSpot advanced runtime options (long OOM handling names).
+EXIT_ON_OUT_OF_MEMORY_ERROR	String	-XX:+ExitOnOutOfMemoryError	
+CRASH_ON_OUT_OF_MEMORY_ERROR	String	-XX:+CrashOnOutOfMemoryError	
+HEAP_DUMP_ON_OUT_OF_MEMORY_ERROR	String	-XX:+HeapDumpOnOutOfMemoryError	
+ON_OUT_OF_MEMORY_ERROR	String	-XX:OnOutOfMemoryError=	

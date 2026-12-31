@@ -1,0 +1,30 @@
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Advanced JIT Compiler Options; OpenJDK 21 src/hotspot/share/runtime/globals.hpp, compiler/compiler_globals.hpp
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/compiler/compiler_globals.hpp
+name	type	value	strFormat
+TIERED_COMPILATION	String	-XX:+TieredCompilation	
+TIERED_STOP_AT_LEVEL	String	-XX:TieredStopAtLevel=	
+COMPILE_THRESHOLD	String	-XX:CompileThreshold=	
+BACKGROUND_COMPILATION	String	-XX:+BackgroundCompilation	
+COMPILE_COMMAND	String	-XX:CompileCommand=	
+COMPILE_ONLY	String	-XX:CompileOnly=	
+DONT_INLINE	String	-XX:-Inline	
+INLINE	String	-XX:+Inline	
+# Source: OpenJDK 21 src/hotspot/share/opto/c2_globals.hpp (MaxInlineSize, FreqInlineSize)
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/opto/c2_globals.hpp
+MAX_INLINE_SIZE	String	-XX:MaxInlineSize=	
+FREQ_INLINE_SIZE	String	-XX:FreqInlineSize=	
+# Source: OpenJDK 21 src/hotspot/share/runtime/globals.hpp (UseCodeCacheFlushing, ReservedCodeCacheSize,
+#          InitialCodeCacheSize, CICompilerCount) and JDK 21 java man page Advanced JIT Compiler Options
+USE_CODE_CACHE_FLUSHING	String	-XX:+UseCodeCacheFlushing	
+RESERVED_CODE_CACHE_SIZE	String	-XX:ReservedCodeCacheSize=	
+INITIAL_CODE_CACHE_SIZE	String	-XX:InitialCodeCacheSize=	
+CI_COMPILER_COUNT	String	-XX:CICompilerCount=	
+# Source: OpenJDK 21 src/hotspot/share/jvmci/jvmci_globals.hpp (UseJVMCICompiler)
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/jvmci/jvmci_globals.hpp
+# Note: UseJVMCICompiler is experimental in JDK 21 and requires -XX:+UnlockExperimentalVMOptions.
+USE_JVMCI_COMPILER	String	-XX:+UseJVMCICompiler	
+# Source: Oracle/OpenJDK HotSpot JIT compiler options (UseCompiler, DoEscapeAnalysis)
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/compiler/compiler_globals.hpp
+USE_COMPILER	String	-XX:+UseCompiler	
+DO_ESCAPE_ANALYSIS	String	-XX:+DoEscapeAnalysis	

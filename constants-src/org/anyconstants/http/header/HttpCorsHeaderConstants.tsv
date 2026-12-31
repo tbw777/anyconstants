@@ -1,0 +1,17 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+ORIGIN	String	Origin	
+ACCESS_CONTROL_ALLOW_ORIGIN	String	Access-Control-Allow-Origin	
+ACCESS_CONTROL_ALLOW_METHODS	String	Access-Control-Allow-Methods	
+ACCESS_CONTROL_ALLOW_HEADERS	String	Access-Control-Allow-Headers	
+ACCESS_CONTROL_ALLOW_CREDENTIALS	String	Access-Control-Allow-Credentials	
+ACCESS_CONTROL_EXPOSE_HEADERS	String	Access-Control-Expose-Headers	
+ACCESS_CONTROL_MAX_AGE	String	Access-Control-Max-Age	
+ACCESS_CONTROL_REQUEST_METHOD	String	Access-Control-Request-Method	
+ACCESS_CONTROL_REQUEST_HEADERS	String	Access-Control-Request-Headers	
+ACCESS_CONTROL_REQUEST_PRIVATE_NETWORK	String	Access-Control-Request-Private-Network	
+ACCESS_CONTROL_ALLOW_PRIVATE_NETWORK	String	Access-Control-Allow-Private-Network	
+TIMING_ALLOW_ORIGIN	String	Timing-Allow-Origin	
+VARY	String	Vary	

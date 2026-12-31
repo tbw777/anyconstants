@@ -1,0 +1,10 @@
+# Source: IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv), UTF-8/UTF-16/UTF-32 entries; RFC 3629; RFC 2781; RFC 2978; Oracle JDK Standard Charset Names (https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html).
+# Values are the canonical IANA/Oracle UTF names.
+name	type	value	strFormat
+UTF_8	String	UTF-8	
+UTF_16	String	UTF-16	
+UTF_16LE	String	UTF-16LE	
+UTF_16BE	String	UTF-16BE	
+UTF_32	String	UTF-32	
+UTF_32LE	String	UTF-32LE	
+UTF_32BE	String	UTF-32BE	

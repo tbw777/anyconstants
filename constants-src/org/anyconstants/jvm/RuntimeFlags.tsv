@@ -1,0 +1,4 @@
+# Source: Oracle/OpenJDK HotSpot runtime options; java tool reference and OpenJDK globals.
+# Note: UseBiasedLocking is a legacy option; its availability depends on the target JDK.
+name	type	value	strFormat
+USE_BIASED_LOCKING	String	-XX:+UseBiasedLocking	

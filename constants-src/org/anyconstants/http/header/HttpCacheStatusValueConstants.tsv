@@ -1,0 +1,19 @@
+# Source: RFC 9211 "HTTP Cache-Status Header Field" (registered cache-status values and parameters).
+# https://www.rfc-editor.org/rfc/rfc9211
+# Section: Cache-Status values and parameters.
+name	type	value	strFormat
+HIT	String	hit	
+MISS	String	miss	
+FWD	String	fwd	
+STORED	String	stored	
+COLLAPSED	String	collapsed	
+URGENT	String	urgent	
+STALE	String	stale	
+REVALIDATED	String	revalidated	
+REVALIDATION_FAILED	String	revalidation_failed	
+PARAM_FORWARDED	String	forwarded	
+PARAM_TTL	String	ttl	
+PARAM_STORED	String	stored	
+PARAM_COLLAPSED	String	collapsed	
+PARAM_KEY	String	key	
+PARAM_DETAIL	String	detail	

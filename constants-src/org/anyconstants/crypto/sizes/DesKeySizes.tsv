@@ -1,0 +1,5 @@
+# Source: NIST FIPS 46-3 (DES, 56-bit effective key) and Oracle JDK 17 Security Developer's Guide "SunJCE Provider" KeyGenerator key-size restrictions (DES 56; DESede 112/168): https://docs.oracle.com/en/java/javase/17/security/oracle-providers.html
+name	type	value	strFormat
+DES_56	int	56	
+DESEDE_112	int	112	
+DESEDE_168	int	168	

@@ -1,0 +1,39 @@
+# Source: W3C Content Security Policy Level 3, Sections 6.1-6.5, https://www.w3.org/TR/CSP3/#csp-directives.
+# Source: CSP Level 2 (plugin-types), https://www.w3.org/TR/CSP2/#directive-plugin-types.
+# Source: Mixed Content (block-all-mixed-content), https://www.w3.org/TR/mixed-content/#block-all-mixed-content.
+# Source: Trusted Types (require-trusted-types-for, trusted-types), https://www.w3.org/TR/trusted-types/.
+# Source: Subresource Integrity (require-sri-for), https://www.w3.org/TR/SRI/.
+# Source: WICG Fenced Frame (fenced-frame-src), https://github.com/WICG/fenced-frame.
+# Source: MDN CSP directives reference (prefetch-src, navigate-to), https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy.
+name	type	value	strFormat
+DEFAULT_SRC	String	default-src	
+SCRIPT_SRC	String	script-src	
+SCRIPT_SRC_ELEM	String	script-src-elem	
+SCRIPT_SRC_ATTR	String	script-src-attr	
+STYLE_SRC	String	style-src	
+STYLE_SRC_ELEM	String	style-src-elem	
+STYLE_SRC_ATTR	String	style-src-attr	
+IMG_SRC	String	img-src	
+FONT_SRC	String	font-src	
+CONNECT_SRC	String	connect-src	
+MEDIA_SRC	String	media-src	
+OBJECT_SRC	String	object-src	
+FRAME_SRC	String	frame-src	
+CHILD_SRC	String	child-src	
+WORKER_SRC	String	worker-src	
+MANIFEST_SRC	String	manifest-src	
+PREFETCH_SRC	String	prefetch-src	
+FENCED_FRAME_SRC	String	fenced-frame-src	
+BASE_URI	String	base-uri	
+FORM_ACTION	String	form-action	
+FRAME_ANCESTORS	String	frame-ancestors	
+PLUGIN_TYPES	String	plugin-types	
+REPORT_URI	String	report-uri	
+REPORT_TO	String	report-to	
+SANDBOX	String	sandbox	
+UPGRADE_INSECURE_REQUESTS	String	upgrade-insecure-requests	
+BLOCK_ALL_MIXED_CONTENT	String	block-all-mixed-content	
+REQUIRE_SRI_FOR	String	require-sri-for	
+REQUIRE_TRUSTED_TYPES_FOR	String	require-trusted-types-for	
+TRUSTED_TYPES	String	trusted-types	
+NAVIGATE_TO	String	navigate-to	

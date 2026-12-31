@@ -1,0 +1,10 @@
+# Source: W3C Referrer Policy, Section 3.1 "Referrer Policy Tokens", https://www.w3.org/TR/referrer-policy/#referrer-policy-token.
+name	type	value	strFormat
+NO_REFERRER	String	no-referrer	
+NO_REFERRER_WHEN_DOWNGRADE	String	no-referrer-when-downgrade	
+ORIGIN	String	origin	
+ORIGIN_WHEN_CROSS_ORIGIN	String	origin-when-cross-origin	
+SAME_ORIGIN	String	same-origin	
+STRICT_ORIGIN	String	strict-origin	
+STRICT_ORIGIN_WHEN_CROSS_ORIGIN	String	strict-origin-when-cross-origin	
+UNSAFE_URL	String	unsafe-url	

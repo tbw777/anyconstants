@@ -1,0 +1,3 @@
+# ource: de facto local-development URI scheme name; localhost is a reserved DNS name (RFC 6761) and this entry is a conventional scheme token, not an IANA-registered scheme.
+name	type	value	strFormat
+SCHEME_LOCALHOST	String	localhost	

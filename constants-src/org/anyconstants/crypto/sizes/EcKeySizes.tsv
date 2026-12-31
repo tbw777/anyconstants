@@ -1,0 +1,6 @@
+# Source: NIST SP 800-186 (recommended elliptic curves P-256/P-384/P-521) and Oracle JDK 17 Security Developer's Guide "SunEC Provider" KeyPairGenerator default keysize (EC default 256 bits): https://docs.oracle.com/en/java/javase/17/security/oracle-providers.html
+name	type	value	strFormat
+EC_256	int	256	
+EC_384	int	384	
+EC_521	int	521	
+DEFAULT	int	256	

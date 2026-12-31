@@ -1,0 +1,10 @@
+# Source: RFC 9111, Section 5.2.1, https://www.rfc-editor.org/rfc/rfc9111#section-5.2.1.
+# Cache-Control directives are case-insensitive; the canonical lowercase spellings are used.
+name	type	value	strFormat
+MAX_AGE	String	max-age	
+MAX_STALE	String	max-stale	
+MIN_FRESH	String	min-fresh	
+NO_CACHE	String	no-cache	
+NO_STORE	String	no-store	
+NO_TRANSFORM	String	no-transform	
+ONLY_IF_CACHED	String	only-if-cached	

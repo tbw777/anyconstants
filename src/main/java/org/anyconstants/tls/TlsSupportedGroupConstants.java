@@ -1,0 +1,71 @@
+// Generated from org/anyconstants/tls/TlsSupportedGroupConstants.tsv by anyconstants generator. Do not edit.
+package org.anyconstants.tls;
+
+public final class TlsSupportedGroupConstants {
+    private TlsSupportedGroupConstants() {}
+
+    public static final int SECT163K1 = 1;
+    public static final int SECT163R1 = 2;
+    public static final int SECT163R2 = 3;
+    public static final int SECT193R1 = 4;
+    public static final int SECT193R2 = 5;
+    public static final int SECT233K1 = 6;
+    public static final int SECT233R1 = 7;
+    public static final int SECT239K1 = 8;
+    public static final int SECT283K1 = 9;
+    public static final int SECT283R1 = 10;
+    public static final int SECT409K1 = 11;
+    public static final int SECT409R1 = 12;
+    public static final int SECT571K1 = 13;
+    public static final int SECT571R1 = 14;
+    public static final int SECP160K1 = 15;
+    public static final int SECP160R1 = 16;
+    public static final int SECP160R2 = 17;
+    public static final int SECP192K1 = 18;
+    public static final int SECP192R1 = 19;
+    public static final int SECP224K1 = 20;
+    public static final int SECP224R1 = 21;
+    public static final int SECP256K1 = 22;
+    public static final int SECP256R1 = 23;
+    public static final int SECP384R1 = 24;
+    public static final int SECP521R1 = 25;
+    public static final int BRAINPOOLP256R1 = 26;
+    public static final int BRAINPOOLP384R1 = 27;
+    public static final int BRAINPOOLP512R1 = 28;
+    public static final int X25519 = 29;
+    public static final int X448 = 30;
+    public static final int BRAINPOOLP256R1TLS13 = 31;
+    public static final int BRAINPOOLP384R1TLS13 = 32;
+    public static final int BRAINPOOLP512R1TLS13 = 33;
+    public static final int GC256A = 34;
+    public static final int GC256B = 35;
+    public static final int GC256C = 36;
+    public static final int GC256D = 37;
+    public static final int GC512A = 38;
+    public static final int GC512B = 39;
+    public static final int GC512C = 40;
+    public static final int CURVESM2 = 41;
+    public static final int BIGN_CURVE256V1 = 42;
+    public static final int BIGN_CURVE384V1 = 43;
+    public static final int BIGN_CURVE512V1 = 44;
+    public static final int FFDHE2048 = 256;
+    public static final int FFDHE3072 = 257;
+    public static final int FFDHE4096 = 258;
+    public static final int FFDHE6144 = 259;
+    public static final int FFDHE8192 = 260;
+    public static final int MLKEM512 = 512;
+    public static final int MLKEM768 = 513;
+    public static final int MLKEM1024 = 514;
+    public static final int SECP256R1MLKEM512 = 4585;
+    public static final int MLKEM512X25519 = 4586;
+    public static final int SECP256R1MLKEM768 = 4587;
+    public static final int X25519MLKEM768 = 4588;
+    public static final int SECP384R1MLKEM1024 = 4589;
+    public static final int CURVESM2MLKEM768 = 4590;
+    public static final int MLKEM1024X448 = 4591;
+    public static final int SECP384R1MLKEM768 = 4592;
+    public static final int X25519KYBER768DRAFT00_OBSOLETE = 25497;
+    public static final int SECP256R1KYBER768DRAFT00_OBSOLETE = 25498;
+    public static final int ARBITRARY_EXPLICIT_PRIME_CURVES = 65281;
+    public static final int ARBITRARY_EXPLICIT_CHAR2_CURVES = 65282;
+}

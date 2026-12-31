@@ -1,0 +1,28 @@
+# Source: Java Pattern character classes and common ASCII/Base64 string conventions (RFC 4648).
+# https://docs.oracle.com/javase/8/docs/api/java/util/regex/Pattern.html ; https://www.rfc-editor.org/rfc/rfc4648
+name	type	value	strFormat
+WHITESPACE	String	^\\s*$	
+NON_WHITESPACE	String	\\S	
+NOT_BLANK	String	^(?=.*\\S)[\\s\\S]*$	
+TRIMMED	String	^\\S(?:[\\s\\S]*\\S)?$	
+WORD	String	^\\w+$	
+WORD_WITH_SPACES	String	^\\w+(?:\\s+\\w+)*$	
+ALPHANUMERIC	String	^[A-Za-z0-9]+$	
+ALPHA	String	^[A-Za-z]+$	
+DIGITS	String	^[0-9]+$	
+LETTERS	String	^[A-Za-z]+$	
+LETTERS_DIGITS	String	^(?=.*[A-Za-z])(?=.*\\d)[A-Za-z\\d]+$	
+LOWERCASE	String	^[a-z]+$	
+UPPERCASE	String	^[A-Z]+$	
+MIXED_CASE	String	^(?=.*[a-z])(?=.*[A-Z]).+$	
+ASCII	String	^[\\x00-\\x7F]*$	
+PRINTABLE_ASCII	String	^[\\x20-\\x7E]*$	
+NON_ASCII	String	^[^\\x00-\\x7F]+$	
+CONTROL_CHARS	String	^[\\x00-\\x1F\\x7F]*$	
+NON_PRINTABLE	String	^[\\x00-\\x1F\\x7F-\\x9F]*$	
+HEX_STRING	String	^[0-9a-fA-F]+$	
+BASE64_STRING	String	^[A-Za-z0-9+/]*={0,2}$	
+BASE64_URL_SAFE_STRING	String	^[A-Za-z0-9_-]*={0,2}$	
+LINE	String	^[^\\r\\n]*$	
+MULTILINE	String	(?s)^.*$	
+ANY	String	^[\\s\\S]*$	

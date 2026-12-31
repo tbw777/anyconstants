@@ -1,0 +1,30 @@
+# Source: Oracle/OpenJDK HotSpot Java Virtual Machine options; -XX:+PrintFlagsFinal and OpenJDK source.
+# https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+name	type	value	strFormat
+INITIAL_HEAP_SIZE	String	-XX:InitialHeapSize=	
+MAX_HEAP_SIZE	String	-XX:MaxHeapSize=	
+MIN_HEAP_SIZE	String	-XX:MinHeapSize=	
+NEW_SIZE	String	-XX:NewSize=	
+MAX_NEW_SIZE	String	-XX:MaxNewSize=	
+THREAD_STACK_SIZE	String	-XX:ThreadStackSize=	
+METASPACE_SIZE	String	-XX:MetaspaceSize=	
+MAX_METASPACE_SIZE	String	-XX:MaxMetaspaceSize=	
+COMPRESSED_CLASS_SPACE_SIZE	String	-XX:CompressedClassSpaceSize=	
+MAX_DIRECT_MEMORY_SIZE	String	-XX:MaxDirectMemorySize=	
+MAX_HEAP_FREE_RATIO	String	-XX:MaxHeapFreeRatio=	
+MIN_HEAP_FREE_RATIO	String	-XX:MinHeapFreeRatio=	
+MAX_VIRTUAL_MEMORY_SIZE	String	-XX:MaxRAM=	
+LARGE_PAGE_SIZE_IN_BYTES	String	-XX:LargePageSizeInBytes=	
+USE_LARGE_PAGES	String	-XX:+UseLargePages	
+USE_TRANSPARENT_HUGE_PAGES	String	-XX:+UseTransparentHugePages	
+ALWAYS_PRE_TOUCH	String	-XX:+AlwaysPreTouch	
+ALLOCATE_HEAP_AT	String	-XX:AllocateHeapAt=	
+USE_COMPRESSED_OOPS	String	-XX:+UseCompressedOops	
+USE_COMPRESSED_CLASS_POINTERS	String	-XX:+UseCompressedClassPointers	
+USE_TLAB	String	-XX:+UseTLAB	
+RESIZE_TLAB	String	-XX:+ResizeTLAB	
+TLAB_SIZE	String	-XX:TLABSize=	
+# Source: Oracle/OpenJDK HotSpot memory options; java tool reference and OpenJDK globals.
+INITIAL_RAM_PERCENTAGE	String	-XX:InitialRAMPercentage=	
+MAX_RAM_PERCENTAGE	String	-XX:MaxRAMPercentage=	
+MIN_RAM_PERCENTAGE	String	-XX:MinRAMPercentage=	

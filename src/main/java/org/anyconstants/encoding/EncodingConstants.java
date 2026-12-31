@@ -1,0 +1,74 @@
+// Generated from aggregators.tsv by anyconstants generator. Do not edit.
+package org.anyconstants.encoding;
+
+public final class EncodingConstants {
+    private EncodingConstants() {}
+
+    public static final String ALPHABET_STANDARD = org.anyconstants.encoding.EncodingBase64Constants.ALPHABET_STANDARD;
+    public static final String ALPHABET_URL_SAFE = org.anyconstants.encoding.EncodingBase64Constants.ALPHABET_URL_SAFE;
+    public static final String ALPHABET_MIME = org.anyconstants.encoding.EncodingBase64Constants.ALPHABET_MIME;
+    public static final String PREFIX_DATA_URI = org.anyconstants.encoding.EncodingBase64Constants.PREFIX_DATA_URI;
+    public static final String PREFIX_DATA_URI_BASE64 = org.anyconstants.encoding.EncodingBase64Constants.PREFIX_DATA_URI_BASE64;
+    public static final String PREFIX_BASIC_AUTH = org.anyconstants.encoding.EncodingBase64Constants.PREFIX_BASIC_AUTH;
+    public static final String PREFIX_BEARER = org.anyconstants.encoding.EncodingBase64Constants.PREFIX_BEARER;
+    public static final String ALPHABET_RFC4648 = org.anyconstants.encoding.EncodingBase32Constants.ALPHABET_RFC4648;
+    public static final String ALPHABET_HEX = org.anyconstants.encoding.EncodingBase32Constants.ALPHABET_HEX;
+    public static final String ALPHABET_CROCKFORD = org.anyconstants.encoding.EncodingBase32Constants.ALPHABET_CROCKFORD;
+    public static final String ALPHABET_ZBASE32 = org.anyconstants.encoding.EncodingBase32Constants.ALPHABET_ZBASE32;
+    public static final String PREFIX_TOTP = org.anyconstants.encoding.EncodingBase32Constants.PREFIX_TOTP;
+    public static final String PREFIX_HOTP = org.anyconstants.encoding.EncodingBase32Constants.PREFIX_HOTP;
+    public static final String UTF_8_STR = org.anyconstants.encoding.EncodingBomConstants.UTF_8_STR;
+    public static final String UTF_16_BE_STR = org.anyconstants.encoding.EncodingBomConstants.UTF_16_BE_STR;
+    public static final String UTF_16_LE_STR = org.anyconstants.encoding.EncodingBomConstants.UTF_16_LE_STR;
+    public static final int UTF_8_LENGTH = org.anyconstants.encoding.EncodingBomConstants.UTF_8_LENGTH;
+    public static final int UTF_16_LENGTH = org.anyconstants.encoding.EncodingBomConstants.UTF_16_LENGTH;
+    public static final int UTF_32_LENGTH = org.anyconstants.encoding.EncodingBomConstants.UTF_32_LENGTH;
+    public static final char PERCENT = org.anyconstants.encoding.EncodingUrlConstants.PERCENT;
+    public static final String PERCENT_STR = org.anyconstants.encoding.EncodingUrlConstants.PERCENT_STR;
+    public static final String ENCODED_SPACE = org.anyconstants.encoding.EncodingUrlConstants.ENCODED_SPACE;
+    public static final String PLUS = org.anyconstants.encoding.EncodingUrlConstants.PLUS;
+    public static final String SPACE = org.anyconstants.encoding.EncodingUrlConstants.SPACE;
+    public static final String UNRESERVED_ALPHA = org.anyconstants.encoding.EncodingUrlConstants.UNRESERVED_ALPHA;
+    public static final String UNRESERVED_DIGITS = org.anyconstants.encoding.EncodingUrlConstants.UNRESERVED_DIGITS;
+    public static final String UNRESERVED_MARKS = org.anyconstants.encoding.EncodingUrlConstants.UNRESERVED_MARKS;
+    public static final String UNRESERVED = org.anyconstants.encoding.EncodingUrlConstants.UNRESERVED;
+    public static final String GEN_DELIMS = org.anyconstants.encoding.EncodingUrlConstants.GEN_DELIMS;
+    public static final String SUB_DELIMS = org.anyconstants.encoding.EncodingUrlConstants.SUB_DELIMS;
+    public static final String RESERVED = org.anyconstants.encoding.EncodingUrlConstants.RESERVED;
+    public static final String FORM_URLENCODED_CONTENT_TYPE = org.anyconstants.encoding.EncodingUrlConstants.FORM_URLENCODED_CONTENT_TYPE;
+    public static final char BACKSLASH = org.anyconstants.encoding.EncodingEscapeConstants.BACKSLASH;
+    public static final String BACKSLASH_STR = org.anyconstants.encoding.EncodingEscapeConstants.BACKSLASH_STR;
+    public static final char QUOTE = org.anyconstants.encoding.EncodingEscapeConstants.QUOTE;
+    public static final char SINGLE_QUOTE = org.anyconstants.encoding.EncodingEscapeConstants.SINGLE_QUOTE;
+    public static final char SLASH = org.anyconstants.encoding.EncodingEscapeConstants.SLASH;
+    public static final String JSON_QUOTE = org.anyconstants.encoding.EncodingEscapeConstants.JSON_QUOTE;
+    public static final String JSON_BACKSLASH = org.anyconstants.encoding.EncodingEscapeConstants.JSON_BACKSLASH;
+    public static final String JSON_SLASH = org.anyconstants.encoding.EncodingEscapeConstants.JSON_SLASH;
+    public static final String JSON_BACKSPACE = org.anyconstants.encoding.EncodingEscapeConstants.JSON_BACKSPACE;
+    public static final String JSON_FORM_FEED = org.anyconstants.encoding.EncodingEscapeConstants.JSON_FORM_FEED;
+    public static final String JSON_NEWLINE = org.anyconstants.encoding.EncodingEscapeConstants.JSON_NEWLINE;
+    public static final String JSON_CARRIAGE_RETURN = org.anyconstants.encoding.EncodingEscapeConstants.JSON_CARRIAGE_RETURN;
+    public static final String JSON_TAB = org.anyconstants.encoding.EncodingEscapeConstants.JSON_TAB;
+    public static final String JAVA_NEWLINE = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_NEWLINE;
+    public static final String JAVA_CARRIAGE_RETURN = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_CARRIAGE_RETURN;
+    public static final String JAVA_TAB = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_TAB;
+    public static final String JAVA_BACKSPACE = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_BACKSPACE;
+    public static final String JAVA_FORM_FEED = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_FORM_FEED;
+    public static final String JAVA_BACKSLASH = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_BACKSLASH;
+    public static final String JAVA_SINGLE_QUOTE = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_SINGLE_QUOTE;
+    public static final String JAVA_DOUBLE_QUOTE = org.anyconstants.encoding.EncodingEscapeConstants.JAVA_DOUBLE_QUOTE;
+    public static final String XML_AMPERSAND = org.anyconstants.encoding.EncodingEscapeConstants.XML_AMPERSAND;
+    public static final String XML_LESS_THAN = org.anyconstants.encoding.EncodingEscapeConstants.XML_LESS_THAN;
+    public static final String XML_GREATER_THAN = org.anyconstants.encoding.EncodingEscapeConstants.XML_GREATER_THAN;
+    public static final String XML_QUOTE = org.anyconstants.encoding.EncodingEscapeConstants.XML_QUOTE;
+    public static final String XML_APOSTROPHE = org.anyconstants.encoding.EncodingEscapeConstants.XML_APOSTROPHE;
+    public static final String HTML_NON_BREAKING_SPACE = org.anyconstants.encoding.EncodingEscapeConstants.HTML_NON_BREAKING_SPACE;
+    public static final String HTML_COPYRIGHT = org.anyconstants.encoding.EncodingEscapeConstants.HTML_COPYRIGHT;
+    public static final String HTML_REGISTERED = org.anyconstants.encoding.EncodingEscapeConstants.HTML_REGISTERED;
+    public static final String HTML_TRADEMARK = org.anyconstants.encoding.EncodingEscapeConstants.HTML_TRADEMARK;
+    public static final String HTML_AMPERSAND = org.anyconstants.encoding.EncodingEscapeConstants.HTML_AMPERSAND;
+    public static final String HTML_LESS_THAN = org.anyconstants.encoding.EncodingEscapeConstants.HTML_LESS_THAN;
+    public static final String HTML_GREATER_THAN = org.anyconstants.encoding.EncodingEscapeConstants.HTML_GREATER_THAN;
+    public static final String HTML_QUOTE = org.anyconstants.encoding.EncodingEscapeConstants.HTML_QUOTE;
+    public static final String HTML_APOSTROPHE = org.anyconstants.encoding.EncodingEscapeConstants.HTML_APOSTROPHE;
+}

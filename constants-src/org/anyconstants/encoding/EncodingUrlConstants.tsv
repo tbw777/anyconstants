@@ -1,0 +1,16 @@
+# Source: RFC 3986, section 2.2 (Reserved Characters: gen-delims and sub-delims), https://www.rfc-editor.org/rfc/rfc3986#section-2.2 ; RFC 3986, section 2.3 (Unreserved Characters), https://www.rfc-editor.org/rfc/rfc3986#section-2.3 ; WHATWG URL Standard, section 5.1 (application/x-www-form-urlencoded parsing) and 5.2 (serializing), https://url.spec.whatwg.org/#application/x-www-form-urlencoded ; WHATWG HTML form submission, https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#form-submission-algorithm .
+# UNRESERVED and RESERVED are the concatenations of their RFC 3986 component sets. ENCODED_SPACE is the percent-encoding of U+0020; PLUS is the form-urlencoded representation of a space; SPACE is the literal U+0020 string.
+name	type	value	strFormat
+PERCENT	char	%	
+PERCENT_STR	String	%	
+ENCODED_SPACE	String	%20	
+PLUS	String	+	
+SPACE	String	\u0020	
+UNRESERVED_ALPHA	String	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz	
+UNRESERVED_DIGITS	String	0123456789	
+UNRESERVED_MARKS	String	-._~	
+UNRESERVED	String	ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~	
+GEN_DELIMS	String	:/?#[]@	
+SUB_DELIMS	String	!$&'()*+,;=	
+RESERVED	String	:/?#[]@!$&'()*+,;=	
+FORM_URLENCODED_CONTENT_TYPE	String	application/x-www-form-urlencoded	

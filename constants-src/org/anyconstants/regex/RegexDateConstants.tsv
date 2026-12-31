@@ -1,0 +1,18 @@
+# Source: ISO 8601, RFC 1123/5322, RFC 850 and asctime date/time formats; calendar range checks are intentionally not encoded in these lexical patterns.
+# https://www.rfc-editor.org/rfc/rfc5322#section-3.3
+name	type	value	strFormat
+ISO_DATE	String	^(?:\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01]))$	
+ISO_TIME	String	^(?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?$	
+ISO_DATETIME	String	^\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])[T ](?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?$	
+ISO_DATETIME_OFFSET	String	^\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])[T ](?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?(?:Z|[+-](?:[01]\\d|2[0-3]):[0-5]\\d)$	
+ISO_DATETIME_UTC	String	^\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])[T ](?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d(?:\\.\\d+)?)?Z$	
+RFC_1123	String	^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun), \\d{1,2} (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) \\d{4} \\d{2}:\\d{2}:\\d{2} GMT$	
+RFC_850	String	^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), \\d{2}-(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-\\d{2} \\d{2}:\\d{2}:\\d{2} GMT$	
+ASCTIME	String	^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) (?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) [ 0-3]?\\d \\d{2}:\\d{2}:\\d{2} \\d{4}$	
+TIME_24H	String	^(?:[01]\\d|2[0-3]):[0-5]\\d(?::[0-5]\\d)?$	
+TIME_12H	String	^(?:0?[1-9]|1[0-2]):[0-5]\\d(?::[0-5]\\d)?\\s*(?:[AaPp][Mm])$	
+DATE_US	String	^(?:0?[1-9]|1[0-2])/(?:0?[1-9]|[12]\\d|3[01])/\\d{4}$	
+DATE_EU	String	^(?:0?[1-9]|[12]\\d|3[01])/(?:0?[1-9]|1[0-2])/\\d{4}$	
+YEAR	String	^\\d{4}$	
+MONTH	String	^(?:0?[1-9]|1[0-2])$	
+DAY	String	^(?:0?[1-9]|[12]\\d|3[01])$	

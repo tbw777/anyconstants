@@ -1,0 +1,18 @@
+# Source: IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv); RFC 2978; Oracle JDK Standard Charset Names (https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html).
+# Canonical/preferred MIME names for the ISO/IEC 8859 series. ISO-8859-12 was never standardized and is intentionally absent.
+name	type	value	strFormat
+ISO_8859_1	String	ISO-8859-1	
+ISO_8859_2	String	ISO-8859-2	
+ISO_8859_3	String	ISO-8859-3	
+ISO_8859_4	String	ISO-8859-4	
+ISO_8859_5	String	ISO-8859-5	
+ISO_8859_6	String	ISO-8859-6	
+ISO_8859_7	String	ISO-8859-7	
+ISO_8859_8	String	ISO-8859-8	
+ISO_8859_9	String	ISO-8859-9	
+ISO_8859_10	String	ISO-8859-10	
+ISO_8859_11	String	ISO-8859-11	
+ISO_8859_13	String	ISO-8859-13	
+ISO_8859_14	String	ISO-8859-14	
+ISO_8859_15	String	ISO-8859-15	
+ISO_8859_16	String	ISO-8859-16	

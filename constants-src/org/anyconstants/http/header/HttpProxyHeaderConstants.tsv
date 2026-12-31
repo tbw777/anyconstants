@@ -1,0 +1,14 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+FORWARDED	String	Forwarded	
+VIA	String	Via	
+X_FORWARDED_FOR	String	X-Forwarded-For	
+X_FORWARDED_HOST	String	X-Forwarded-Host	
+X_FORWARDED_PROTO	String	X-Forwarded-Proto	
+X_FORWARDED_PORT	String	X-Forwarded-Port	
+X_REAL_IP	String	X-Real-IP	
+X_ORIGINAL_URL	String	X-Original-URL	
+X_REWRITE_URL	String	X-Rewrite-URL	
+X_PROXY_ID	String	X-Proxy-ID	

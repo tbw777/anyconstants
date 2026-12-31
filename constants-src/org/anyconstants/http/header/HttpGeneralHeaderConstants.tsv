@@ -1,0 +1,13 @@
+# Source: IANA HTTP Field Name Registry and the HTTP specifications referenced by that registry.
+# https://www.iana.org/assignments/http-fields/http-fields.xhtml
+# Additional non-IANA headers: RFC 7239 (Forwarded), RFC 9211 (Cache-Status/CDN), WHATWG Client Hints/WebSockets/Fetch metadata, W3C/Core specs.
+name	type	value	strFormat
+CACHE_CONTROL	String	Cache-Control	
+CONNECTION	String	Connection	
+DATE	String	Date	
+PRAGMA	String	Pragma	
+TRAILER	String	Trailer	
+TRANSFER_ENCODING	String	Transfer-Encoding	
+UPGRADE	String	Upgrade	
+VIA	String	Via	
+WARNING	String	Warning	

@@ -1,0 +1,12 @@
+# Source: Oracle Java SE 17 Security Developer's Guide, Java Security Standard Algorithm Names, section Mac Algorithms: https://docs.oracle.com/en/java/javase/17/docs/specs/security/standard-names.html#mac-algorithms
+name	type	value	strFormat
+HMAC_MD5	String	HmacMD5	
+HMAC_SHA_1	String	HmacSHA1	
+HMAC_SHA_224	String	HmacSHA224	
+HMAC_SHA_256	String	HmacSHA256	
+HMAC_SHA_384	String	HmacSHA384	
+HMAC_SHA_512	String	HmacSHA512	
+HMAC_SHA3_224	String	HmacSHA3-224	
+HMAC_SHA3_256	String	HmacSHA3-256	
+HMAC_SHA3_384	String	HmacSHA3-384	
+HMAC_SHA3_512	String	HmacSHA3-512	

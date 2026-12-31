@@ -1,0 +1,101 @@
+# Source: IANA Time Zone Database (tzdb 2026f), zone identifiers:
+# https://data.iana.org/time-zones/tzdb/
+# https://www.iana.org/time-zones
+# Source: tzdb backward links (legacy/renamed identifiers):
+# https://data.iana.org/time-zones/tzdb/backward
+# Source: tzdb etcetera and zonenow.tab (Etc/UTC, GMT and current zones):
+# https://data.iana.org/time-zones/tzdb/etcetera
+# https://data.iana.org/time-zones/tzdb/zonenow.tab
+# Source: ISO 8601 / RFC 3339 for the Z UTC designator:
+# https://www.rfc-editor.org/rfc/rfc3339#section-5.6
+# Note: ASIA_RANGOON uses the canonical current IANA identifier Asia/Yangon (Asia/Rangoon is only a backward link).
+# Note: EUROPE_KIEV uses the canonical current IANA identifier Europe/Kyiv (Europe/Kiev is only a backward link).
+# Note: UTC and GMT are official IANA backward-link identifiers (their zone targets are Etc/UTC and Etc/GMT); the conventional identifiers UTC and GMT are retained.
+# Note: UT = "UT" is the conventional Universal Time abbreviation, not a tzdb zone identifier, and Z = "Z" is the RFC 3339/ISO 8601 UTC designator, not a tzdb identifier; both are included as String constants for those meanings.
+# Note: SYSTEM_DEFAULT is omitted: it denotes the runtime JVM default time-zone ID (TimeZone.getDefault().getID()), not a fixed compile-time IANA identifier, and README excludes runtime-computed values.
+# Note: the following rows use valid IANA identifiers that are still present as backward links; their current canonical zone is noted here: ASIA_KUALA_LUMPUR (Asia/Kuala_Lumpur -> Asia/Singapore), ATLANTIC_REYKJAVIK (Atlantic/Reykjavik -> Africa/Abidjan), EUROPE_AMSTERDAM (Europe/Amsterdam -> Europe/Brussels), EUROPE_COPENHAGEN (Europe/Copenhagen -> Europe/Berlin), EUROPE_MONACO (Europe/Monaco -> Europe/Paris), EUROPE_OSLO (Europe/Oslo -> Europe/Berlin), EUROPE_STOCKHOLM (Europe/Stockholm -> Europe/Berlin).
+name	type	value	strFormat
+UTC	String	UTC	
+GMT	String	GMT	
+UT	String	UT	
+Z	String	Z	
+AFRICA_CAIRO	String	Africa/Cairo	
+AFRICA_JOHANNESBURG	String	Africa/Johannesburg	
+AFRICA_LAGOS	String	Africa/Lagos	
+AFRICA_NAIROBI	String	Africa/Nairobi	
+AMERICA_ANCHORAGE	String	America/Anchorage	
+AMERICA_ARGENTINA_BUENOS_AIRES	String	America/Argentina/Buenos_Aires	
+AMERICA_BOGOTA	String	America/Bogota	
+AMERICA_CHICAGO	String	America/Chicago	
+AMERICA_DENVER	String	America/Denver	
+AMERICA_LIMA	String	America/Lima	
+AMERICA_LOS_ANGELES	String	America/Los_Angeles	
+AMERICA_MEXICO_CITY	String	America/Mexico_City	
+AMERICA_NEW_YORK	String	America/New_York	
+AMERICA_PHOENIX	String	America/Phoenix	
+AMERICA_SAO_PAULO	String	America/Sao_Paulo	
+AMERICA_ST_JOHNS	String	America/St_Johns	
+AMERICA_TORONTO	String	America/Toronto	
+AMERICA_VANCOUVER	String	America/Vancouver	
+ASIA_DHAKA	String	Asia/Dhaka	
+ASIA_DUBAI	String	Asia/Dubai	
+ASIA_HO_CHI_MINH	String	Asia/Ho_Chi_Minh	
+ASIA_HONG_KONG	String	Asia/Hong_Kong	
+ASIA_JAKARTA	String	Asia/Jakarta	
+ASIA_JERUSALEM	String	Asia/Jerusalem	
+ASIA_KARACHI	String	Asia/Karachi	
+ASIA_KATHMANDU	String	Asia/Kathmandu	
+ASIA_KOLKATA	String	Asia/Kolkata	
+ASIA_KUALA_LUMPUR	String	Asia/Kuala_Lumpur	
+ASIA_MANILA	String	Asia/Manila	
+ASIA_RANGOON	String	Asia/Yangon	
+ASIA_SEOUL	String	Asia/Seoul	
+ASIA_SHANGHAI	String	Asia/Shanghai	
+ASIA_SINGAPORE	String	Asia/Singapore	
+ASIA_TEHRAN	String	Asia/Tehran	
+ASIA_TOKYO	String	Asia/Tokyo	
+ASIA_YEKATERINBURG	String	Asia/Yekaterinburg	
+ATLANTIC_AZORES	String	Atlantic/Azores	
+ATLANTIC_REYKJAVIK	String	Atlantic/Reykjavik	
+AUSTRALIA_ADELAIDE	String	Australia/Adelaide	
+AUSTRALIA_BRISBANE	String	Australia/Brisbane	
+AUSTRALIA_DARWIN	String	Australia/Darwin	
+AUSTRALIA_MELBOURNE	String	Australia/Melbourne	
+AUSTRALIA_PERTH	String	Australia/Perth	
+AUSTRALIA_SYDNEY	String	Australia/Sydney	
+EUROPE_AMSTERDAM	String	Europe/Amsterdam	
+EUROPE_ATHENS	String	Europe/Athens	
+EUROPE_BERLIN	String	Europe/Berlin	
+EUROPE_BRUSSELS	String	Europe/Brussels	
+EUROPE_BUCHAREST	String	Europe/Bucharest	
+EUROPE_BUDAPEST	String	Europe/Budapest	
+EUROPE_COPENHAGEN	String	Europe/Copenhagen	
+EUROPE_DUBLIN	String	Europe/Dublin	
+EUROPE_HELSINKI	String	Europe/Helsinki	
+EUROPE_ISTANBUL	String	Europe/Istanbul	
+EUROPE_KIEV	String	Europe/Kyiv	
+EUROPE_LISBON	String	Europe/Lisbon	
+EUROPE_LONDON	String	Europe/London	
+EUROPE_MADRID	String	Europe/Madrid	
+EUROPE_MINSK	String	Europe/Minsk	
+EUROPE_MONACO	String	Europe/Monaco	
+EUROPE_MOSCOW	String	Europe/Moscow	
+EUROPE_OSLO	String	Europe/Oslo	
+EUROPE_PARIS	String	Europe/Paris	
+EUROPE_PRAGUE	String	Europe/Prague	
+EUROPE_ROME	String	Europe/Rome	
+EUROPE_SOFIA	String	Europe/Sofia	
+EUROPE_STOCKHOLM	String	Europe/Stockholm	
+EUROPE_VIENNA	String	Europe/Vienna	
+EUROPE_WARSAW	String	Europe/Warsaw	
+EUROPE_ZURICH	String	Europe/Zurich	
+PACIFIC_AUCKLAND	String	Pacific/Auckland	
+PACIFIC_CHATHAM	String	Pacific/Chatham	
+PACIFIC_FIJI	String	Pacific/Fiji	
+PACIFIC_GUAM	String	Pacific/Guam	
+PACIFIC_HONOLULU	String	Pacific/Honolulu	
+PACIFIC_MARQUESAS	String	Pacific/Marquesas	
+PACIFIC_NORFOLK	String	Pacific/Norfolk	
+PACIFIC_PAGO_PAGO	String	Pacific/Pago_Pago	
+PACIFIC_PORT_MORESBY	String	Pacific/Port_Moresby	
+PACIFIC_TAHITI	String	Pacific/Tahiti	

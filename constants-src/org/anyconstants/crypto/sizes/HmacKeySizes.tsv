@@ -1,0 +1,5 @@
+# Source: NIST FIPS 198-1 (The Keyed-Hash Message Authentication Code, key length >= output block/hash size) and RFC 2104 (HMAC) Section 2: https://www.rfc-editor.org/rfc/rfc2104#section-2
+name	type	value	strFormat
+HMAC_128	int	128	
+HMAC_256	int	256	
+HMAC_512	int	512	

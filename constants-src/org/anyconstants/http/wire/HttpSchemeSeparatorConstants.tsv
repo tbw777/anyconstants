@@ -1,0 +1,5 @@
+# Source: RFC 3986 §3.1 (scheme = ALPHA *( ALPHA / DIGIT / "+" / "-" / "." ), followed by ":")
+# URL: https://www.rfc-editor.org/rfc/rfc3986.html#section-3.1
+# Section: Scheme
+name	type	value	strFormat
+SCHEME_SEPARATOR	String	:	

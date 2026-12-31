@@ -1,0 +1,24 @@
+# Source: RFC 9110/9111/9113/9114/7541/8441/8446/9209, IANA HTTP registries and WebDAV RFC 4918/5842/3253/3744/5995/8144.
+# https://www.iana.org/assignments/http-authschemes/
+# https://www.iana.org/assignments/http2-parameters/
+# https://www.rfc-editor.org/rfc/rfc9110
+name	type	value	strFormat
+METHOD_M_SEARCH	String	M-SEARCH	
+METHOD_NOTIFY	String	NOTIFY	
+METHOD_SUBSCRIBE	String	SUBSCRIBE	
+METHOD_UNSUBSCRIBE	String	UNSUBSCRIBE	
+METHOD_PURGE	String	PURGE	
+METHOD_LINK	String	LINK	
+METHOD_UNLINK	String	UNLINK	
+METHOD_VIEW	String	VIEW	
+METHOD_PRI	String	PRI	
+METHOD_DESCRIBE	String	DESCRIBE	
+METHOD_ANNOUNCE	String	ANNOUNCE	
+METHOD_SETUP	String	SETUP	
+METHOD_PLAY	String	PLAY	
+METHOD_PAUSE	String	PAUSE	
+METHOD_TEARDOWN	String	TEARDOWN	
+METHOD_RECORD	String	RECORD	
+METHOD_FLUSH	String	FLUSH	
+PRI	String	PRI	
+QUERY	String	QUERY	

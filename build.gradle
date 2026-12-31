@@ -1,0 +1,276 @@
+plugins {
+  id 'java-library'
+  id 'maven-publish'
+  id 'signing'
+}
+
+group = 'io.github.tbw777'
+version = findProperty('releaseVersion') ?: '1.0'
+
+tasks.withType(JavaCompile).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+tasks.withType(Javadoc).configureEach {
+  options.encoding = 'UTF-8'
+}
+
+java {
+  sourceCompatibility = JavaVersion.VERSION_1_8
+  targetCompatibility = JavaVersion.VERSION_1_8
+  withSourcesJar()
+  withJavadocJar()
+}
+
+sourceSets {
+  generator {
+    java {
+      srcDirs = ['tools/generator/src/main/java']
+    }
+  }
+  docs {
+    java {
+      srcDirs = ['tools/docs/src/main/java']
+    }
+  }
+  test {
+    compileClasspath += sourceSets.generator.output
+    runtimeClasspath += sourceSets.generator.output
+  }
+}
+
+repositories {
+  mavenCentral()
+}
+
+dependencies {
+  testImplementation 'junit:junit:4.13.2'
+  testImplementation sourceSets.generator.output
+}
+
+def generatedSourcesTsvDir = "$buildDir/generated/constants-sources-tsv"
+def projectUrl = 'https://github.com/tbw777/anyconstants'
+def projectDescription = 'Java 8 library of grouped compile-time constants from IANA, Unicode/CLDR, tzdb, ISO datasets and curated tables.'
+
+def includeLegalFiles = { archiveTask ->
+  archiveTask.from('LICENSE.txt') {
+    into 'META-INF'
+    rename { 'LICENSE' }
+  }
+  archiveTask.from('NOTICE.md') {
+    into 'META-INF'
+    rename { 'NOTICE' }
+  }
+  archiveTask.from('constants-sources/external/brandonhimpfen-countries/LICENSE.txt') {
+    into 'META-INF/licenses'
+    rename { 'countries-dataset-LICENSE.txt' }
+  }
+  archiveTask.from('constants-sources/external/unicode/LICENSE.txt') {
+    into 'META-INF/licenses'
+    rename { 'unicode-LICENSE.txt' }
+  }
+  archiveTask.from('constants-sources/external/cldr/LICENSE.txt') {
+    into 'META-INF/licenses'
+    rename { 'cldr-LICENSE.txt' }
+  }
+  archiveTask.from('constants-sources/external/iana/time-zones/LICENSE.txt') {
+    into 'META-INF/licenses'
+    rename { 'tzdb-LICENSE.txt' }
+  }
+}
+
+jar {
+  manifest {
+    attributes(
+      'Automatic-Module-Name': 'org.anyconstants',
+      'Implementation-Title': 'anyconstants',
+      'Implementation-Version': project.version
+    )
+  }
+  includeLegalFiles(delegate)
+  from('constants-sources/SOURCES.md') {
+    into 'META-INF/anyconstants'
+  }
+  from('constants-sources/sources.lock.tsv') {
+    into 'META-INF/anyconstants'
+  }
+}
+
+tasks.named('sourcesJar') {
+  includeLegalFiles(delegate)
+}
+
+tasks.named('javadocJar') {
+  includeLegalFiles(delegate)
+}
+
+publishing {
+  publications {
+    mavenJava(MavenPublication) {
+      from components.java
+      artifactId = 'anyconstants'
+      pom {
+        name = 'anyconstants'
+        description = projectDescription
+        url = projectUrl
+        licenses {
+          license {
+            name = 'MIT License'
+            url = 'https://github.com/tbw777/anyconstants/blob/master/LICENSE.txt'
+          }
+        }
+        developers {
+          developer {
+            id = 'tbw777'
+            name = 'Andrei Briukhov'
+            url = 'https://github.com/tbw777'
+          }
+        }
+        scm {
+          connection = 'scm:git:git://github.com/tbw777/anyconstants.git'
+          developerConnection = 'scm:git:ssh://git@github.com/tbw777/anyconstants.git'
+          url = projectUrl
+        }
+      }
+    }
+  }
+  repositories {
+    def githubRepository = System.getenv('GITHUB_REPOSITORY')
+    def githubActor = System.getenv('GITHUB_ACTOR')
+    def githubToken = System.getenv('GITHUB_TOKEN')
+    if (githubRepository && githubActor && githubToken) {
+      maven {
+        name = 'GitHubPackages'
+        url = uri("https://maven.pkg.github.com/${githubRepository.toLowerCase()}")
+        credentials {
+          username = githubActor
+          password = githubToken
+        }
+      }
+    }
+    def releaseUrl = System.getenv('MAVEN_REPO_URL')
+    def releaseUser = System.getenv('MAVEN_REPO_USERNAME')
+    def releasePassword = System.getenv('MAVEN_REPO_PASSWORD')
+    if (releaseUrl && releaseUser && releasePassword) {
+      maven {
+        name = 'ExternalRelease'
+        url = uri(releaseUrl)
+        credentials {
+          username = releaseUser
+          password = releasePassword
+        }
+      }
+    }
+  }
+}
+
+def signingKey = System.getenv('SIGNING_KEY')
+def signingPassword = System.getenv('SIGNING_PASSWORD')
+if (signingKey) {
+  signing {
+    useInMemoryPgpKeys(signingKey, signingPassword == null ? '' : signingPassword)
+    sign publishing.publications.mavenJava
+  }
+}
+
+tasks.register('downloadSources', JavaExec) {
+  group = 'build'
+  description = 'Downloads external sources listed in constants-sources/sources.tsv and updates provenance manifests.'
+  dependsOn tasks.named('generatorClasses')
+  classpath = sourceSets.generator.runtimeClasspath
+  mainClass = 'org.anyconstants.generator.SourceDownloader'
+  args '--sources', 'constants-sources/sources.tsv'
+  outputs.upToDateWhen { false }
+}
+
+tasks.register('checkSources', JavaExec) {
+  group = 'verification'
+  description = 'Checks remote sources against sources.lock.tsv without modifying local files or manifests.'
+  dependsOn tasks.named('generatorClasses')
+  classpath = sourceSets.generator.runtimeClasspath
+  mainClass = 'org.anyconstants.generator.SourceDownloader'
+  args '--sources', 'constants-sources/sources.tsv', '--check'
+  outputs.upToDateWhen { false }
+}
+
+tasks.register('importSourceProfiles', JavaExec) {
+  group = 'build'
+  description = 'Imports source profiles (CSV, XML, JSON and text formats) into generated TSV tables.'
+  dependsOn tasks.named('generatorClasses')
+  classpath = sourceSets.generator.runtimeClasspath
+  mainClass = 'org.anyconstants.generator.SourceConstantsImporter'
+  args '--input', 'constants-sources', '--output', generatedSourcesTsvDir, '--clean'
+  outputs.upToDateWhen { false }
+}
+
+tasks.register('generateConstants', JavaExec) {
+  group = 'build'
+  description = 'Generates constant Java sources from manual and source-derived TSV descriptions.'
+  dependsOn tasks.named('generatorClasses')
+  dependsOn tasks.named('importSourceProfiles')
+  classpath = sourceSets.generator.runtimeClasspath
+  mainClass = 'org.anyconstants.generator.ConstantsGenerator'
+  args '--input', 'constants-src', '--input', generatedSourcesTsvDir, '--output', 'src/main/java'
+}
+
+tasks.register('verifyConstants', JavaExec) {
+  group = 'verification'
+  description = 'Verifies that generated constant sources match manual and source-derived TSV descriptions.'
+  dependsOn tasks.named('generatorClasses')
+  dependsOn tasks.named('importSourceProfiles')
+  classpath = sourceSets.generator.runtimeClasspath
+  mainClass = 'org.anyconstants.generator.ConstantsGenerator'
+  args '--input', 'constants-src', '--input', generatedSourcesTsvDir, '--output', 'src/main/java', '--verify'
+}
+
+def drawioCli = {
+  def configured = System.getenv('DRAWIO_CLI') ?: findProperty('drawioCli')
+  if (configured) {
+    return configured.toString()
+  }
+  def programFiles = System.getenv('ProgramFiles') ?: System.getenv('PROGRAMFILES')
+  if (programFiles) {
+    def candidate = new File(programFiles, 'draw.io/draw.io.exe')
+    if (candidate.isFile()) {
+      return candidate.absolutePath
+    }
+  }
+  def macCandidate = new File('/Applications/draw.io.app/Contents/MacOS/draw.io')
+  if (macCandidate.isFile()) {
+    return macCandidate.absolutePath
+  }
+  return 'drawio'
+}
+
+tasks.register('exportArchitectureDiagram', Exec) {
+  group = 'documentation'
+  description = 'Exports docs/architecture.drawio to docs/architecture.png using the draw.io desktop CLI.'
+  inputs.file('docs/architecture.drawio')
+  outputs.file('docs/architecture.png')
+  commandLine drawioCli(), '--export', '--format', 'png', '--scale', '2',
+      '--border', '24', '--output', 'docs/architecture.png', 'docs/architecture.drawio'
+}
+
+tasks.register('generateReadmeIllustrations', JavaExec) {
+  group = 'documentation'
+  description = 'Regenerates the coverage map and static-analysis illustrations from current project statistics.'
+  dependsOn tasks.named('docsClasses')
+  dependsOn tasks.named('verifyConstants')
+  classpath = sourceSets.docs.runtimeClasspath
+  mainClass = 'org.anyconstants.docs.ReadmeImageGenerator'
+  systemProperty 'java.awt.headless', 'true'
+  workingDir projectDir
+  args projectDir.absolutePath
+  inputs.dir('src/main/java')
+  inputs.dir('tools/docs/src/main/java')
+  inputs.files(fileTree('constants-sources/profiles') { include '*.properties' })
+  inputs.files 'constants-sources/sources.tsv', 'constants-sources/sources.lock.tsv'
+  outputs.files 'docs/coverage-map.png', 'docs/static-analysis.png'
+}
+
+tasks.register('generateReadmeImages') {
+  group = 'documentation'
+  description = 'Regenerates every image embedded in README: architecture diagram and data illustrations.'
+  dependsOn tasks.named('generateReadmeIllustrations')
+  dependsOn tasks.named('exportArchitectureDiagram')
+}

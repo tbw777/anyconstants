@@ -1,0 +1,31 @@
+# Source: Oracle JDK Security providers documentation and provider names registered by the listed projects.
+# https://docs.oracle.com/javase/8/docs/technotes/guides/security/SunProviders.html
+name	type	value	strFormat
+SUN	String	SUN	
+SUN_RSA_SIGN	String	SunRsaSign	
+SUN_EC	String	SunEC	
+SUN_JSSE	String	SunJSSE	
+SUN_JCE	String	SunJCE	
+SUN_JGSS	String	SunJGSS	
+SUN_SASL	String	SunSASL	
+SUN_PCSC	String	SunPCSC	
+SUN_MSCAPI	String	SunMSCAPI	
+XML_DSIG	String	XMLDSig	
+JCP_XML_DSIG	String	SunXMLDSig	
+BOUNCY_CASTLE	String	BC	
+BOUNCY_CASTLE_FIPS	String	BCFIPS	
+BOUNCY_CASTLE_PQC	String	BCPQC	
+CONSCRYPT	String	Conscrypt	
+AMAZON_CORRETTO	String	AmazonCorrettoCryptoProvider	
+OPENSSL	String	OpenSSL	
+WOLFSSL	String	WolfSSL	
+PROVIDER_SUN	String	SUN	
+PROVIDER_SUN_RSA_SIGN	String	SunRsaSign	
+PROVIDER_SUN_EC	String	SunEC	
+PROVIDER_SUN_JSSE	String	SunJSSE	
+PROVIDER_SUN_JCE	String	SunJCE	
+PROVIDER_SUN_JGSS	String	SunJGSS	
+PROVIDER_SUN_SASL	String	SunSASL	
+PROVIDER_SUN_PCSC	String	SunPCSC	
+PROVIDER_BOUNCY_CASTLE	String	BC	
+PROVIDER_CONSCRYPT	String	Conscrypt	

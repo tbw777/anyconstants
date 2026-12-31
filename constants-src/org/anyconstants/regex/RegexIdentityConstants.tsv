@@ -1,0 +1,18 @@
+# Source: RFC 4122 (UUID), RFC 5321/5322 (email), ITU-T E.164 (telephone numbers), ISO 2108 (ISBN) and common identifier conventions.
+name	type	value	strFormat
+UUID	String	^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$	
+UUID_V1	String	^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-1[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$	
+UUID_V4	String	^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-4[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$	
+UUID_COMPACT	String	^[0-9a-fA-F]{32}$	
+EMAIL	String	^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)+$	
+EMAIL_SIMPLE	String	^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$	
+PHONE_E164	String	^\\+[1-9]\\d{1,14}$	
+PHONE_INTERNATIONAL	String	^\\+?[0-9 .\\-()]{7,20}$	
+USERNAME	String	^[A-Za-z0-9._-]{3,32}$	
+USERNAME_STRICT	String	^[A-Za-z][A-Za-z0-9_]{2,31}$	
+SLUG	String	^[a-z0-9]+(?:-[a-z0-9]+)*$	
+PASSWORD	String	^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[^A-Za-z0-9]).{8,}$	
+PASSWORD_SIMPLE	String	^[A-Za-z0-9]{6,}$	
+IMEI	String	^\\d{15}$	
+ISBN_10	String	^(?:\\d{9}[\\dXx])$	
+ISBN_13	String	^(?:97[89]\\d{10})$	

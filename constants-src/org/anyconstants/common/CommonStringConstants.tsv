@@ -1,0 +1,63 @@
+# Source: Java Language Specification 25, sections 3.10.3 (Boolean Literals), 3.10.6 (Escape Sequences) and 3.10.7 (Null Literals), https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html ; ASCII/ISO/IEC 646 punctuation from ANSI X3.4-1986; encoding names from IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv).
+# The keyword strings (true/false/null), yes/no/on/off, unknown/undefined/default and the conventional ASCII tokens WILDCARD, ELLIPSIS and N_A follow common Java/ASCII usage; they are descriptive spellings rather than values mandated by JLS.
+# All rows are String constants. The NULL_UUID is the RFC 9562/4122 nil UUID in canonical 8-4-4-4-12 notation.
+name	type	value	strFormat
+EMPTY	String		
+SPACE	String	\u0020	
+TAB	String	\t	
+NEWLINE	String	\n	
+CARRIAGE_RETURN	String	\r	
+CRLF	String	\r\n	
+COMMA	String	,	
+DOT	String	.	
+COLON	String	:	
+SEMICOLON	String	;	
+SLASH	String	/	
+BACKSLASH	String	\\	
+PIPE	String	|	
+DASH	String	-	
+UNDERSCORE	String	_	
+PLUS	String	+	
+EQUALS	String	=	
+QUESTION	String	?	
+AMPERSAND	String	&	
+HASH	String	#	
+PERCENT	String	%	
+AT	String	@	
+ASTERISK	String	*	
+TILDE	String	~	
+EXCLAMATION	String	!	
+DOLLAR	String	$	
+CARET	String	^	
+LPAREN	String	(	
+RPAREN	String	)	
+LBRACKET	String	[	
+RBRACKET	String	]	
+LBRACE	String	{	
+RBRACE	String	}	
+LT	String	<	
+GT	String	>	
+QUOTE	String	\"	
+SINGLE_QUOTE	String	\'	
+BACKTICK	String	`	
+TRUE	String	true	
+FALSE	String	false	
+YES	String	yes	
+NO	String	no	
+ON	String	on	
+OFF	String	off	
+NULL	String	null	
+NONE	String	none	
+UNKNOWN	String	unknown	
+UNDEFINED	String	undefined	
+DEFAULT	String	default	
+EMPTY_STRING	String		
+UTF_8	String	UTF-8	
+ASCII	String	ASCII	
+ZERO_STR	String	0	
+ONE_STR	String	1	
+MINUS_ONE_STR	String	-1	
+NULL_UUID	String	00000000-0000-0000-0000-000000000000	
+WILDCARD	String	*	
+ELLIPSIS	String	...	
+N_A	String	N/A	

@@ -1,0 +1,15 @@
+# Source: Oracle Java SE 17 Security Developer's Guide, Java Security Standard Algorithm Names, section MessageDigest Algorithms: https://docs.oracle.com/en/java/javase/17/docs/specs/security/standard-names.html#messagedigest-algorithms
+name	type	value	strFormat
+MD2	String	MD2	
+MD5	String	MD5	
+SHA_1	String	SHA-1	
+SHA_224	String	SHA-224	
+SHA_256	String	SHA-256	
+SHA_384	String	SHA-384	
+SHA_512	String	SHA-512	
+SHA_512_224	String	SHA-512/224	
+SHA_512_256	String	SHA-512/256	
+SHA3_224	String	SHA3-224	
+SHA3_256	String	SHA3-256	
+SHA3_384	String	SHA3-384	
+SHA3_512	String	SHA3-512	

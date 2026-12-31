@@ -1,0 +1,35 @@
+# Source: RFC 9110, Section 15.5, https://www.rfc-editor.org/rfc/rfc9110#section-15.5 (400-417, 421, 422, 426).
+# Source: RFC 4918 (423, 424); RFC 8470 (425); RFC 6585 (428, 429, 431); RFC 7725 (451).
+# Source: IANA HTTP Status Code Registry, https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml.
+# Note: 418 is in the 4xx range but is marked unused in RFC 9110, Section 15.5.19; the IM_A_TEAPOT field keeps value 418.
+# Reason phrases and descriptions are intentionally omitted.
+name	type	value	strFormat
+BAD_REQUEST	int	400	dec
+UNAUTHORIZED	int	401	dec
+PAYMENT_REQUIRED	int	402	dec
+FORBIDDEN	int	403	dec
+NOT_FOUND	int	404	dec
+METHOD_NOT_ALLOWED	int	405	dec
+NOT_ACCEPTABLE	int	406	dec
+PROXY_AUTHENTICATION_REQUIRED	int	407	dec
+REQUEST_TIMEOUT	int	408	dec
+CONFLICT	int	409	dec
+GONE	int	410	dec
+LENGTH_REQUIRED	int	411	dec
+PRECONDITION_FAILED	int	412	dec
+PAYLOAD_TOO_LARGE	int	413	dec
+URI_TOO_LONG	int	414	dec
+UNSUPPORTED_MEDIA_TYPE	int	415	dec
+RANGE_NOT_SATISFIABLE	int	416	dec
+EXPECTATION_FAILED	int	417	dec
+IM_A_TEAPOT	int	418	dec
+MISDIRECTED_REQUEST	int	421	dec
+UNPROCESSABLE_ENTITY	int	422	dec
+LOCKED	int	423	dec
+FAILED_DEPENDENCY	int	424	dec
+TOO_EARLY	int	425	dec
+UPGRADE_REQUIRED	int	426	dec
+PRECONDITION_REQUIRED	int	428	dec
+TOO_MANY_REQUESTS	int	429	dec
+REQUEST_HEADER_FIELDS_TOO_LARGE	int	431	dec
+UNAVAILABLE_FOR_LEGAL_REASONS	int	451	dec

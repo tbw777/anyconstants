@@ -1,0 +1,11 @@
+* text=auto
+
+*.bat text eol=crlf
+gradlew text eol=lf
+*.sh text eol=lf
+
+*.jar binary
+
+*.png binary
+*.drawio text eol=lf
+constants-sources/external/** -text

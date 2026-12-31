@@ -1,0 +1,9 @@
+# Source: Gregorian calendar and ISO 8601 calendar arithmetic (7-day week, 365-day common year, 366-day leap year, 4-year leap cycle of 1461 days):
+# https://www.iso.org/iso-8601-date-and-time-format.html
+# Note: DAYS_PER_MONTH_AVG is the integer approximation 30 used for month arithmetic (the exact Gregorian mean is 365.2425/12, not an integer).
+name	type	value	strFormat
+DAYS_PER_WEEK	int	7	
+DAYS_PER_MONTH_AVG	int	30	
+DAYS_PER_YEAR_365	int	365	
+DAYS_PER_YEAR_366	int	366	
+DAYS_PER_LEAP_CYCLE	int	1461	

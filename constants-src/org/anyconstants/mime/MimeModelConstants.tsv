@@ -1,0 +1,43 @@
+# Source: IANA Media Types registry, "model" tree (see each entry's RFC or
+# registration reference in the registry).
+# https://www.iana.org/assignments/media-types/model.csv
+# Section: IANA Media Types registry, model tree.
+name	type	value	strFormat
+MODEL_3MF	String	model/3mf	
+MODEL_E57	String	model/e57	
+MODEL_GLTF_BINARY	String	model/gltf-binary	
+MODEL_GLTF_JSON	String	model/gltf+json	
+MODEL_IGES	String	model/iges	
+MODEL_JT	String	model/JT	
+MODEL_MESH	String	model/mesh	
+MODEL_MTL	String	model/mtl	
+MODEL_OBJ	String	model/obj	
+MODEL_PRC	String	model/prc	
+MODEL_STEP	String	model/step	
+MODEL_STEP_XML	String	model/step+xml	
+MODEL_STEP_ZIP	String	model/step+zip	
+MODEL_STEP_XML_ZIP	String	model/step-xml+zip	
+MODEL_STL	String	model/stl	
+MODEL_U3D	String	model/u3d	
+MODEL_VND_COLLADA_XML	String	model/vnd.collada+xml	
+MODEL_VND_DWF	String	model/vnd.dwf	
+MODEL_VND_FLATLAND_3DML	String	model/vnd.flatland.3dml	
+MODEL_VND_GDL	String	model/vnd.gdl	
+MODEL_VND_GS_GDL	String	model/vnd.gs-gdl	
+MODEL_VND_GTW	String	model/vnd.gtw	
+MODEL_VND_MOML_XML	String	model/vnd.moml+xml	
+MODEL_VND_MTS	String	model/vnd.mts	
+MODEL_VND_PARASOLID_TRANSMIT_BINARY	String	model/vnd.parasolid.transmit.binary	
+MODEL_VND_PARASOLID_TRANSMIT_TEXT	String	model/vnd.parasolid.transmit.text	
+MODEL_VND_USDZ_ZIP	String	model/vnd.usdz+zip	
+MODEL_VND_VTU	String	model/vnd.vtu	
+MODEL_VRML	String	model/vrml	
+MODEL_X3D_FASTINFOSET	String	model/x3d+fastinfoset	
+MODEL_X3D_VRML	String	model/x3d-vrml	
+MODEL_X3D_XML	String	model/x3d+xml	
+# Source: legacy X3D binary media type from Apache HTTP Server mime.types
+# (model/x3d+binary, previously registered with IANA).
+# https://raw.githubusercontent.com/apache/httpd/trunk/docs/conf/mime.types
+MODEL_X3D_BINARY	String	model/x3d+binary	
+# Source: legacy registered name for OpenDD race model; value follows the registered model/vnd namespace.
+MODEL_VND_OPENDDRACE	String	model/vnd.openddrace	

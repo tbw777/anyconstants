@@ -1,0 +1,11 @@
+# Source: IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv), US-ASCII entry; RFC 2978; Oracle JDK Standard Charset Names (https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html).
+# Canonical name: US-ASCII. Values below are canonical/alias spellings listed in IANA or Oracle JDK.
+name	type	value	strFormat
+US_ASCII	String	US-ASCII	
+ASCII	String	ASCII	
+ANSI_X3_4_1968	String	ANSI_X3.4-1968	
+ISO646_US	String	ISO646-US	
+IBM367	String	IBM367	
+CP367	String	cp367	
+CSASCII	String	csASCII	
+ISO_IR_6	String	iso-ir-6	

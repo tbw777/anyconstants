@@ -1,0 +1,12 @@
+# Source: RFC 9111, Section 5.2.2, https://www.rfc-editor.org/rfc/rfc9111#section-5.2.2.
+# Cache-Control directives are case-insensitive; the canonical lowercase spellings are used.
+name	type	value	strFormat
+MAX_AGE	String	max-age	
+MUST_REVALIDATE	String	must-revalidate	
+NO_CACHE	String	no-cache	
+NO_STORE	String	no-store	
+NO_TRANSFORM	String	no-transform	
+PRIVATE	String	private	
+PROXY_REVALIDATE	String	proxy-revalidate	
+PUBLIC	String	public	
+S_MAXAGE	String	s-maxage	

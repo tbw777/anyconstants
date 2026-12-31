@@ -1,0 +1,26 @@
+# Source: IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv); WHATWG Encoding Standard (https://encoding.spec.whatwg.org/#names-and-labels); Oracle JDK Standard Charset Names (https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html); RFC 2978.
+# Each value is an exact alias listed for the corresponding charset family. Oracle JDK aliases are matched case-insensitively by Charset.forName; the spellings here follow IANA/WHATWG/JDK tables.
+name	type	value	strFormat
+UTF8	String	UTF8	
+UNICODE	String	unicode	
+LATIN1	String	latin1	
+L1	String	l1	
+ISO_IR_100	String	iso-ir-100	
+CP1250	String	cp1250	
+CP1251	String	cp1251	
+CP1252	String	cp1252	
+CP1253	String	cp1253	
+CP1254	String	cp1254	
+CP1255	String	cp1255	
+CP1256	String	cp1256	
+CP1257	String	cp1257	
+CP1258	String	cp1258	
+CP866	String	cp866	
+CP437	String	cp437	
+CP850	String	cp850	
+CP852	String	cp852	
+SJIS	String	sjis	
+MS_KANJI	String	MS_Kanji	
+MS932	String	MS932	
+EUCJP	String	eucjp	
+EUCKR	String	euckr	

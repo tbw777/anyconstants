@@ -1,0 +1,23 @@
+# Source: JDK 8 java man page, Non-Standard Options (-Xshare:mode)
+# URL: https://docs.oracle.com/javase/8/docs/technotes/tools/windows/java.html
+name	type	value	strFormat
+X_SHARE_OFF	String	-Xshare:off	
+X_SHARE_AUTO	String	-Xshare:auto	
+X_SHARE_ON	String	-Xshare:on	
+X_SHARE_DUMP	String	-Xshare:dump	
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Application Class Data Sharing, Advanced Runtime Options; OpenJDK 21 src/hotspot/share/cds/cds_globals.hpp
+SHARED_ARCHIVE_FILE	String	-XX:SharedArchiveFile=	
+ARCHIVE_CLASSES_AT_EXIT	String	-XX:ArchiveClassesAtExit=	
+DUMP_LOADED_CLASS_LIST	String	-XX:DumpLoadedClassList=	
+# Source: OpenJDK 21 src/hotspot/share/runtime/globals.hpp (Shared spaces section)
+# URL: https://github.com/openjdk/jdk21u/blob/master/src/hotspot/share/runtime/globals.hpp
+# Note: the HotSpot product flag for using a shared CDS archive is UseSharedSpaces; there is no UseSharedArchive flag.
+USE_SHARED_ARCHIVE	String	-XX:+UseSharedSpaces	
+# Source: OpenJDK 21 src/hotspot/share/runtime/globals.hpp (Class unloading flags)
+CLASS_UNLOAD	String	-XX:+ClassUnloading	
+CLASS_UNLOAD_CONCURRENT	String	-XX:+ClassUnloadingWithConcurrentMark	
+# Source: JDK 8 java man page, Non-Standard Options (-Xshare:mode); generic prefix form.
+SHARE_CLASSES	String	-Xshare:	
+# Alias of CLASS_UNLOAD (same value).
+CLASS_UNLOADING	String	-XX:+ClassUnloading	

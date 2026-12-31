@@ -1,0 +1,42 @@
+# Source: IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv), IBM/EBCDIC/macintosh/ISO-2022/EUC/Shift_JIS/Chinese entries; RFC 2978; Oracle JDK Standard Charset Names (https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html).
+# IBMxxx values use the IANA canonical names; MacRoman/MacCyrillic/etc. and x-Mac* use the Oracle JDK names/aliases; double-byte and Chinese names use IANA/JDK canonical spellings.
+name	type	value	strFormat
+IBM437	String	IBM437	
+IBM850	String	IBM850	
+IBM852	String	IBM852	
+IBM855	String	IBM855	
+IBM857	String	IBM857	
+IBM860	String	IBM860	
+IBM861	String	IBM861	
+IBM862	String	IBM862	
+IBM863	String	IBM863	
+IBM864	String	IBM864	
+IBM865	String	IBM865	
+IBM866	String	IBM866	
+IBM869	String	IBM869	
+IBM037	String	IBM037	
+IBM500	String	IBM500	
+IBM1047	String	IBM1047	
+MAC_ROMAN	String	MacRoman	
+MAC_CYRILLIC	String	MacCyrillic	
+MAC_GREEK	String	MacGreek	
+MAC_TURKISH	String	MacTurkish	
+MAC_CENTRAL_EUROPE	String	MacCentralEurope	
+X_MAC_ROMAN	String	x-MacRoman	
+X_MAC_CYRILLIC	String	x-MacCyrillic	
+ISO_2022_CN	String	ISO-2022-CN	
+ISO_2022_CN_EXT	String	ISO-2022-CN-EXT	
+ISO_2022_JP	String	ISO-2022-JP	
+ISO_2022_JP_2	String	ISO-2022-JP-2	
+ISO_2022_KR	String	ISO-2022-KR	
+EUC_CN	String	euc-cn	
+EUC_JP	String	EUC-JP	
+EUC_KR	String	EUC-KR	
+EUC_TW	String	EUC-TW	
+SHIFT_JIS	String	Shift_JIS	
+WINDOWS_31J	String	windows-31j	
+GB2312	String	GB2312	
+GBK	String	GBK	
+GB18030	String	GB18030	
+BIG5	String	Big5	
+BIG5_HKSCS	String	Big5-HKSCS	

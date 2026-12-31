@@ -1,0 +1,23 @@
+# Source: WHATWG HTML Living Standard (tags/entities), CSS Syntax Module Level 3 (identifiers/colors), ECMAScript identifiers, RFC 2397 (data URI), RFC 4648 (Base64).
+# https://html.spec.whatwg.org/ ; https://www.w3.org/TR/css-syntax-3/ ; https://www.rfc-editor.org/rfc/rfc2397
+name	type	value	strFormat
+HTML_TAG	String	<[^>]+>	
+HTML_OPEN_TAG	String	<([a-zA-Z][a-zA-Z0-9]*)\\b[^>]*>	
+HTML_CLOSE_TAG	String	</([a-zA-Z][a-zA-Z0-9]*)\\s*>	
+HTML_ATTRIBUTE	String	([a-zA-Z_:][-a-zA-Z0-9_:.]*)\\s*=\\s*(?:"([^"]*)"|'([^']*)'|([^\\s"'=<>`]+))	
+CSS_HEX_COLOR_3	String	^#([0-9a-fA-F]{3})$	
+CSS_HEX_COLOR_4	String	^#([0-9a-fA-F]{4})$	
+CSS_HEX_COLOR_6	String	^#([0-9a-fA-F]{6})$	
+CSS_HEX_COLOR_8	String	^#([0-9a-fA-F]{8})$	
+CSS_HEX_COLOR	String	^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$	
+CSS_IDENTIFIER	String	-?[_a-zA-Z][_a-zA-Z0-9-]*	
+CSS_CLASS_SELECTOR	String	\\.[A-Za-z_][A-Za-z0-9_-]*	
+JS_IDENTIFIER	String	[$_\\p{L}][$_\\p{L}\\p{N}]*	
+JS_IDENTIFIER_ASCII	String	[$_A-Za-z][$_A-Za-z0-9]*	
+HTML_ENTITY	String	&(?:#\\d+|#x[0-9a-fA-F]+|[a-zA-Z][a-zA-Z0-9]*);	
+BASE64	String	(?:[A-Za-z0-9+/]{4})*(?:[A-Za-z0-9+/]{2}==|[A-Za-z0-9+/]{3}=)?	
+BASE64_URL_SAFE	String	(?:[A-Za-z0-9_-]{4})*(?:[A-Za-z0-9_-]{2}==|[A-Za-z0-9_-]{3}=)?	
+BASE64_DATA_URI	String	^data:([\\w/+.-]+);base64,([A-Za-z0-9+/]*={0,2})$	
+HEX_COLOR	String	^#(?:[0-9a-fA-F]{3}|[0-9a-fA-F]{4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$	
+HEX_STRING	String	^[0-9a-fA-F]+$	
+DATA_URI	String	^data:([\\w/+.-]+)(?:;[\\w=.-]+)*(?:;base64)?,.*$	

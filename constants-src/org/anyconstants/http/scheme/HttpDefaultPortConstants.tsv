@@ -1,0 +1,27 @@
+# Source: IANA Service Name and Transport Protocol Port Number Registry; RFC 6455 §4.1 (ws/wss)
+# URL: https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml
+# URL: https://www.rfc-editor.org/rfc/rfc6455.html#section-4.1
+# Section/table: Service Name and Transport Protocol Port Number Registry (service-name entries)
+name	type	value	strFormat
+HTTP	int	80	dec
+HTTPS	int	443	dec
+FTP	int	21	dec
+FTPS	int	990	dec
+SFTP	int	22	dec
+SSH	int	22	dec
+TELNET	int	23	dec
+SMTP	int	25	dec
+SMTPS	int	465	dec
+IMAP	int	143	dec
+IMAPS	int	993	dec
+POP3	int	110	dec
+POP3S	int	995	dec
+LDAP	int	389	dec
+LDAPS	int	636	dec
+MYSQL	int	3306	dec
+POSTGRESQL	int	5432	dec
+REDIS	int	6379	dec
+MONGODB	int	27017	dec
+WS	int	80	dec
+WSS	int	443	dec
+RTSP	int	554	dec

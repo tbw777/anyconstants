@@ -1,0 +1,12 @@
+# Source: IANA Character Sets registry (https://www.iana.org/assignments/character-sets/character-sets-1.csv), windows-1250..windows-1258 entries; RFC 2978; Oracle JDK Standard Charset Names (https://docs.oracle.com/javase/8/docs/technotes/guides/intl/encoding.doc.html).
+# Values are the IANA canonical names of the Windows code page charsets.
+name	type	value	strFormat
+WINDOWS_1250	String	windows-1250	
+WINDOWS_1251	String	windows-1251	
+WINDOWS_1252	String	windows-1252	
+WINDOWS_1253	String	windows-1253	
+WINDOWS_1254	String	windows-1254	
+WINDOWS_1255	String	windows-1255	
+WINDOWS_1256	String	windows-1256	
+WINDOWS_1257	String	windows-1257	
+WINDOWS_1258	String	windows-1258	

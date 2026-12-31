@@ -1,0 +1,16 @@
+# Source: https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+# Section: Standard Options for Java (-agentlib, -agentpath, -javaagent, -D)
+name	type	value	strFormat
+AGENTLIB	String	-agentlib:	
+AGENTPATH	String	-agentpath:	
+JAVAAGENT	String	-javaagent:	
+AGENTLIB_JDWP	String	-agentlib:jdwp	
+JDWP_TRANSPORT_DT_SOCKET	String	transport=dt_socket	
+JDWP_SERVER_YES	String	server=y	
+JDWP_SUSPEND_NO	String	suspend=n	
+JDWP_SUSPEND_YES	String	suspend=y	
+JDWP_ADDRESS	String	address=	
+# Source: JDK 8 java man page, JDWP and HPROF agents; OpenJDK 8 hotspot/src/share/vm/runtime/globals.hpp (OnOutOfMemoryError)
+# Section: -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=... (JDWP agent); HPROF agent option
+# Note: AGENTLIB_HPROF is a JDK 8-era agent; HPROF was removed in later JDKs.
+AGENTLIB_HPROF	String	-agentlib:hprof	

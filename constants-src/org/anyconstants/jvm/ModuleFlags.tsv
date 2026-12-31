@@ -1,0 +1,13 @@
+# Source: Oracle Java launcher module options; JEP 261 (Java 9 Module System) and java tool reference.
+# https://openjdk.org/jeps/261 ; https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html
+name	type	value	strFormat
+ADD_MODULES	String	--add-modules=	
+ADD_EXPORTS	String	--add-exports=	
+ADD_OPENS	String	--add-opens=	
+ADD_READS	String	--add-reads=	
+LIMIT_MODULES	String	--limit-modules=	
+PATCH_MODULE	String	--patch-module=	
+UPGRADE_MODULE_PATH	String	--upgrade-module-path	
+MODULE_PATH	String	--module-path	
+SHOW_MODULE_RESOLUTION	String	--show-module-resolution	
+ENABLE_NATIVE_ACCESS	String	--enable-native-access=	

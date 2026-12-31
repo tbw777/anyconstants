@@ -1,0 +1,21 @@
+# Source: mathematical constants (ISO 80000-2, NIST Digital Library of Mathematical Functions, standard IEEE 754 values).
+# https://dlmf.nist.gov/ ; https://oeis.org/ ; values are exact mathematical constants rounded to double.
+name	type	value	strFormat
+PI	double	3.141592653589793	
+E	double	2.718281828459045	
+SQRT_2	double	1.4142135623730951	
+SQRT_3	double	1.7320508075688772	
+SQRT_5	double	2.23606797749979	
+SQRT_10	double	3.1622776601683795	
+LN_2	double	0.6931471805599453	
+LN_10	double	2.302585092994046	
+LOG_2_E	double	1.4426950408889634	
+LOG_10_E	double	0.43429448190325176	
+PHI	double	1.618033988749895	
+EULER_MASCHERONI	double	0.5772156649015329	
+CATALAN	double	0.915965594177219	
+APERY	double	1.2020569031595942	
+FEIGENBAUM_DELTA	double	4.66920160910299	
+FEIGENBAUM_ALPHA	double	2.5029078750958926	
+GOLDEN_RATIO	double	1.618033988749895	
+SILVER_RATIO	double	2.414213562373095	
